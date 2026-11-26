@@ -2,6 +2,11 @@
 
 Historical record, not an active agenda. The 2026-10-06 research reset remains in force. This compact digest routes to durable evidence; [the full pre-compaction log](../../archive/history-compaction-2026-11-23/session-change-log.md) preserves every original entry, run ID, and verification caveat.
 
+## 2026-11-25 — Backtest panel size presets
+
+Added persisted Normal/Compact sizing. Replaced the faulty fit-to-screen cap with exact 160px/80px lower panels and pinned the price chart while lower panels scroll, following Destin's eight-panel screenshot and scrolling constraint. Browser measurements verified both heights and pinned scrolling; Destin confirmed the behavior. Added outside-click dismissal for chart toolbar menus and verified inside/outside clicks and menu switching. TypeScript/whitespace checks passed. Implementation committed as `7c29b5ba`; not pushed. See [[engineering/backtest-chart-panels]].
+
+
 ## 2026-11-24 — Sizing verified through MCP and committed
 
 Six BTC daily saved backtests completed; all 4,386 candle decisions reconciled within execution tolerances, and Carver's 1%/100% allocation pair matched exactly. Committed code as `06a380bf`; no push. Run IDs and scope: [[engineering/bounded-ema-history#MCP sizing verification and commit — 2026-11-24]].

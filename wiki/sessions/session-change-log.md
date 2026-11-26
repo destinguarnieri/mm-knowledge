@@ -2,6 +2,34 @@
 
 Historical record, not an active agenda. The 2026-10-06 research reset remains in force. This compact digest routes to durable evidence; [the full pre-compaction log](../../archive/history-compaction-2026-11-23/session-change-log.md) preserves every original entry, run ID, and verification caveat.
 
+## 2026-11-26 — First four labeled long intervals
+
+Committed standalone execution and its pyramid control in mm_v04 at `ccd6b92b`. Saved full flat/long replays, reconciled time at cap and fill-free stretches in all four boxes, and recorded the entry-age and last-fill-age hypotheses. Verified the effective fixed-clip setting in the browser. The PNG helper's signal-row limit is documented. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Standalone directional execution]].
+
+## 2026-11-26 — Autonomous side selection in production v1
+
+Clarified the production milestone, recorded the frozen probe-level idea and compared marginal scores with actual clip earnings. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Standalone directional execution]].
+
+## 2026-11-26 — Standalone execution experiment decisions
+
+Closed the underwater timer as a standalone short-reset trigger for the tested BTC setup. Recorded the disposition of the other execution experiments and the proposed hand-labeled side replay. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Experiment decisions]].
+
+## 2026-11-26 — Basis-improving adds and inventory value
+
+Saved a matched BTC minute replay with a basis-improvement filter and four observational marginal-value signals. Recorded wait sensitivity and market features around long-winning shadow windows. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Standalone directional execution]].
+
+## 2026-11-26 — Static accumulation pyramid
+
+Added an opt-in, linearly increasing clip schedule and compared it with equal clips over the same BTC minute bars. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Standalone directional execution]].
+
+## 2026-11-26 — Static Opposite Bid inventory panels
+
+Added opening utilization, directional cap reference and post-fill gap to the static example. Synthetic long and short sequences reached the cap after ten equal-price adds. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Standalone directional execution]].
+
+## 2026-11-25 — Opposite Bid research objectives
+
+Destin distinguished a matched trend execution overlay from a standalone policy that takes a direction, builds inventory in small increments and seeks to return to flat. Recorded separate benchmarks, success criteria and the verification status of the early static example. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Two research questions]].
+
 ## 2026-11-25 — Backtest panel size presets
 
 Added persisted Normal/Compact sizing. Replaced the faulty fit-to-screen cap with exact 160px/80px lower panels and pinned the price chart while lower panels scroll, following Destin's eight-panel screenshot and scrolling constraint. Browser measurements verified both heights and pinned scrolling; Destin confirmed the behavior. Added outside-click dismissal for chart toolbar menus and verified inside/outside clicks and menu switching. TypeScript/whitespace checks passed. Implementation committed as `7c29b5ba`; not pushed. See [[engineering/backtest-chart-panels]].

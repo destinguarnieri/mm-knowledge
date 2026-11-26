@@ -4,10 +4,10 @@ Status: in progress
 
 Compacted: 2026-11-23. These are the latest **recorded** states, not a fresh code/runtime audit or an instruction to resume every topic. Follow the current request; [[goals|Goals]] owns selected outcomes. Recheck code, branches, migrations, and ticket status before relying on older observations.
 
-## Opposite Bid Trend — recorded 2026-11-24
+## Opposite Bid Trend — recorded 2026-11-26
 
-- Code checkpoint `7258a969` adds the direction-only Example EMA 10/200 selector. It reproduced all 2,308 processed scores from the volatility-targeted BTC daily Example. The closeout ran 37 focused offline checks successfully. Historical EMA Opposite Bid execution performance is still unmeasured.
-- Pickup is to choose the target risk size within the cap and sketch how distance from it changes the add and distribution fractions on eligible candles. The strategy note holds the urgency drawing, saved Example comparisons, and capture measures.
+- **Overlay** Compare direct-sized Example with forecast-sized Opposite Bid on matched settings. The UNI 4H pair and its inventory-gap diagnostic are recorded in the strategy note.
+- **Standalone** Code commit `ccd6b92b` packages the fixed/pyramid clips, basis gate, inventory and marginal-value observations, and hand-labeled signal windows. Full BTC 1m comparisons and the four intervals are in the strategy note. Short led in return and flat had the best Sharpe and shallowest drawdown. Repeated longs finished every box at cap. Pickup for autonomous side selection is to inspect age since entry and last fill during local countertrends. EMAC 10/200 is a candidate comparison. The frozen-VWAP breakout is a separate idea. The original recalled 5m run ID is still open.
 - Context [[research/trading/opposite_bid_trend/opposite-bid-trend]].
 
 ## Chart snapshot MCP — recorded 2026-11-23

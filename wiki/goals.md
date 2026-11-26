@@ -8,9 +8,9 @@ Forward-looking outcomes selected by Destin. This page answers what we want to a
 
 ### Opposite Bid Trend research
 
-- **Outcome** Develop a prospective trend signal and empirically choose accumulation, distribution, and position sizing rules for Opposite Bid Trend.
-- **Done when** Backtest results for the combined signal and inventory policy support a continue or stop decision based on net return after costs and drawdown.
-- **State** Active, selected 2026-11-24. The completion checks are proposed.
+- **Trend execution overlay** Determine whether Opposite Bid execution improves a successful strategy. Judge the matched original and overlay on after-cost return and risk, including any change in exposure.
+- **Standalone directional execution** Determine whether small entries and full profit distributions can earn after costs with limited inventory risk and a prompt return to flat. Evaluate the complete inventory cycles and marked drawdowns on their own terms. Production v1 must choose its side autonomously from information available at decision time (clarified November 26).
+- **State** Distinct research objectives clarified by Destin on 2026-11-25. No numerical acceptance thresholds have been selected.
 - **Context** [[research/trading/opposite_bid_trend/opposite-bid-trend]]
 
 ## Entry format

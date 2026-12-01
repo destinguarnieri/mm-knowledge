@@ -1,0 +1,7 @@
+anchor,model,spec,validation_mae
+close,linear,range,2.665359376631988
+close,quantile,ema10,2.5445431751848178
+close,xgb,ema10+return,2.648180350278266
+mid,linear,ema10+return,2.846786446832448
+mid,quantile,ema10+return,2.7460217663528477
+mid,xgb,ema10+return,2.8491430946746235

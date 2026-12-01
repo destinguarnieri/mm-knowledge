@@ -1,0 +1,7 @@
+anchor,model,spec
+close,linear,range
+close,quantile,ema10
+close,xgb,ema10+return
+mid,linear,ema10+return
+mid,quantile,ema10+return
+mid,xgb,ema10+return

@@ -1,0 +1,10 @@
+{
+  "btc_history": "../btc-1m-20261130/sources.json",
+  "new_btc": {
+    "file": "BTCUSDT-1m-2026-11-29.zip",
+    "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-11-29.zip",
+    "checksum_url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-11-29.zip.CHECKSUM",
+    "sha256": "8db46196fd70665002c8b7ef8f341f38b8b749bbb58e292d85bd793fa1dcdc24"
+  },
+  "eth": "eth/sources.json"
+}

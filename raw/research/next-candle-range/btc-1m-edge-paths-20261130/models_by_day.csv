@@ -1,0 +1,871 @@
+split,date,edge,lead,spec,n,mae
+early,2026-11-01,low,1,ATR,1440,0.946131783
+early,2026-11-02,low,1,ATR,1440,2.11135528
+early,2026-11-03,low,1,ATR,1440,1.9499814
+early,2026-11-04,low,1,ATR,1440,2.80498211
+early,2026-11-05,low,1,ATR,1440,3.26194095
+early,2026-11-06,low,1,ATR,1440,2.72622593
+early,2026-11-07,low,1,ATR,1440,0.702559172
+early,2026-11-08,low,1,ATR,1440,1.35966917
+early,2026-11-09,low,1,ATR,1440,2.93211114
+early,2026-11-10,low,1,ATR,1440,2.74354912
+early,2026-11-11,low,1,ATR,1440,2.41747408
+early,2026-11-12,low,1,ATR,1440,2.72432749
+early,2026-11-13,low,1,ATR,1440,4.1223083
+early,2026-11-14,low,1,ATR,1425,4.92703353
+review,2026-11-15,low,1,ATR,1440,4.25922706
+review,2026-11-16,low,1,ATR,1440,3.34263806
+review,2026-11-17,low,1,ATR,1440,2.96969232
+review,2026-11-18,low,1,ATR,1440,3.09428355
+review,2026-11-19,low,1,ATR,1440,3.32609089
+review,2026-11-20,low,1,ATR,1440,4.65270939
+review,2026-11-21,low,1,ATR,1440,4.90729394
+review,2026-11-22,low,1,ATR,1440,3.31947919
+review,2026-11-23,low,1,ATR,1440,4.51525213
+review,2026-11-24,low,1,ATR,1440,4.05504687
+review,2026-11-25,low,1,ATR,1440,4.49201847
+review,2026-11-26,low,1,ATR,1440,2.58004044
+review,2026-11-27,low,1,ATR,1440,3.36787098
+review,2026-11-28,low,1,ATR,1425,2.11794433
+fresh,2026-11-29,low,1,ATR,1425,2.80281739
+early,2026-11-01,low,1,ATR + location,1440,0.945564761
+early,2026-11-02,low,1,ATR + location,1440,2.1110047
+early,2026-11-03,low,1,ATR + location,1440,1.94913611
+early,2026-11-04,low,1,ATR + location,1440,2.80238143
+early,2026-11-05,low,1,ATR + location,1440,3.26736117
+early,2026-11-06,low,1,ATR + location,1440,2.72456562
+early,2026-11-07,low,1,ATR + location,1440,0.704513386
+early,2026-11-08,low,1,ATR + location,1440,1.35999178
+early,2026-11-09,low,1,ATR + location,1440,2.93073309
+early,2026-11-10,low,1,ATR + location,1440,2.74741384
+early,2026-11-11,low,1,ATR + location,1440,2.41677965
+early,2026-11-12,low,1,ATR + location,1440,2.72643115
+early,2026-11-13,low,1,ATR + location,1440,4.1239525
+early,2026-11-14,low,1,ATR + location,1425,4.94807323
+review,2026-11-15,low,1,ATR + location,1440,4.26608715
+review,2026-11-16,low,1,ATR + location,1440,3.34329112
+review,2026-11-17,low,1,ATR + location,1440,2.97286921
+review,2026-11-18,low,1,ATR + location,1440,3.08950849
+review,2026-11-19,low,1,ATR + location,1440,3.32658131
+review,2026-11-20,low,1,ATR + location,1440,4.66560619
+review,2026-11-21,low,1,ATR + location,1440,4.92735078
+review,2026-11-22,low,1,ATR + location,1440,3.3255128
+review,2026-11-23,low,1,ATR + location,1440,4.5271634
+review,2026-11-24,low,1,ATR + location,1440,4.06034417
+review,2026-11-25,low,1,ATR + location,1440,4.50062903
+review,2026-11-26,low,1,ATR + location,1440,2.57968818
+review,2026-11-27,low,1,ATR + location,1440,3.37645335
+review,2026-11-28,low,1,ATR + location,1425,2.11830597
+fresh,2026-11-29,low,1,ATR + location,1425,2.80802723
+early,2026-11-01,low,1,+ ratio,1440,0.945665649
+early,2026-11-02,low,1,+ ratio,1440,2.1100557
+early,2026-11-03,low,1,+ ratio,1440,1.94933689
+early,2026-11-04,low,1,+ ratio,1440,2.80347859
+early,2026-11-05,low,1,+ ratio,1440,3.26872668
+early,2026-11-06,low,1,+ ratio,1440,2.72423656
+early,2026-11-07,low,1,+ ratio,1440,0.70436991
+early,2026-11-08,low,1,+ ratio,1440,1.35914312
+early,2026-11-09,low,1,+ ratio,1440,2.93058484
+early,2026-11-10,low,1,+ ratio,1440,2.74793692
+early,2026-11-11,low,1,+ ratio,1440,2.4166972
+early,2026-11-12,low,1,+ ratio,1440,2.72627981
+early,2026-11-13,low,1,+ ratio,1440,4.12325274
+early,2026-11-14,low,1,+ ratio,1425,4.94774772
+review,2026-11-15,low,1,+ ratio,1440,4.26752034
+review,2026-11-16,low,1,+ ratio,1440,3.34286896
+review,2026-11-17,low,1,+ ratio,1440,2.9722139
+review,2026-11-18,low,1,+ ratio,1440,3.08786804
+review,2026-11-19,low,1,+ ratio,1440,3.32438191
+review,2026-11-20,low,1,+ ratio,1440,4.6662731
+review,2026-11-21,low,1,+ ratio,1440,4.92619495
+review,2026-11-22,low,1,+ ratio,1440,3.32537691
+review,2026-11-23,low,1,+ ratio,1440,4.5266372
+review,2026-11-24,low,1,+ ratio,1440,4.05837171
+review,2026-11-25,low,1,+ ratio,1440,4.50013812
+review,2026-11-26,low,1,+ ratio,1440,2.57865888
+review,2026-11-27,low,1,+ ratio,1440,3.37734351
+review,2026-11-28,low,1,+ ratio,1425,2.11818355
+fresh,2026-11-29,low,1,+ ratio,1425,2.80506452
+early,2026-11-01,low,1,+ body,1440,0.945399203
+early,2026-11-02,low,1,+ body,1440,2.11166944
+early,2026-11-03,low,1,+ body,1440,1.9493539
+early,2026-11-04,low,1,+ body,1440,2.80252599
+early,2026-11-05,low,1,+ body,1440,3.26846574
+early,2026-11-06,low,1,+ body,1440,2.72372869
+early,2026-11-07,low,1,+ body,1440,0.704123632
+early,2026-11-08,low,1,+ body,1440,1.35959708
+early,2026-11-09,low,1,+ body,1440,2.93120637
+early,2026-11-10,low,1,+ body,1440,2.7476441
+early,2026-11-11,low,1,+ body,1440,2.41731805
+early,2026-11-12,low,1,+ body,1440,2.72739685
+early,2026-11-13,low,1,+ body,1440,4.12303363
+early,2026-11-14,low,1,+ body,1425,4.94910949
+review,2026-11-15,low,1,+ body,1440,4.26586297
+review,2026-11-16,low,1,+ body,1440,3.34405255
+review,2026-11-17,low,1,+ body,1440,2.97337583
+review,2026-11-18,low,1,+ body,1440,3.08921012
+review,2026-11-19,low,1,+ body,1440,3.32689092
+review,2026-11-20,low,1,+ body,1440,4.66857788
+review,2026-11-21,low,1,+ body,1440,4.92991013
+review,2026-11-22,low,1,+ body,1440,3.32663971
+review,2026-11-23,low,1,+ body,1440,4.52655023
+review,2026-11-24,low,1,+ body,1440,4.06037839
+review,2026-11-25,low,1,+ body,1440,4.50243135
+review,2026-11-26,low,1,+ body,1440,2.58010097
+review,2026-11-27,low,1,+ body,1440,3.37767476
+review,2026-11-28,low,1,+ body,1425,2.11773872
+fresh,2026-11-29,low,1,+ body,1425,2.80660876
+early,2026-11-01,low,1,+ body + ratio,1440,0.946106739
+early,2026-11-02,low,1,+ body + ratio,1440,2.11043508
+early,2026-11-03,low,1,+ body + ratio,1440,1.94901979
+early,2026-11-04,low,1,+ body + ratio,1440,2.80381058
+early,2026-11-05,low,1,+ body + ratio,1440,3.26856548
+early,2026-11-06,low,1,+ body + ratio,1440,2.72307301
+early,2026-11-07,low,1,+ body + ratio,1440,0.704314398
+early,2026-11-08,low,1,+ body + ratio,1440,1.35936209
+early,2026-11-09,low,1,+ body + ratio,1440,2.93086882
+early,2026-11-10,low,1,+ body + ratio,1440,2.74799493
+early,2026-11-11,low,1,+ body + ratio,1440,2.41697449
+early,2026-11-12,low,1,+ body + ratio,1440,2.72663815
+early,2026-11-13,low,1,+ body + ratio,1440,4.12288594
+early,2026-11-14,low,1,+ body + ratio,1425,4.94726908
+review,2026-11-15,low,1,+ body + ratio,1440,4.26727467
+review,2026-11-16,low,1,+ body + ratio,1440,3.34303481
+review,2026-11-17,low,1,+ body + ratio,1440,2.97279268
+review,2026-11-18,low,1,+ body + ratio,1440,3.08773449
+review,2026-11-19,low,1,+ body + ratio,1440,3.3241103
+review,2026-11-20,low,1,+ body + ratio,1440,4.66521676
+review,2026-11-21,low,1,+ body + ratio,1440,4.92644165
+review,2026-11-22,low,1,+ body + ratio,1440,3.3253278
+review,2026-11-23,low,1,+ body + ratio,1440,4.52541737
+review,2026-11-24,low,1,+ body + ratio,1440,4.05884238
+review,2026-11-25,low,1,+ body + ratio,1440,4.49906072
+review,2026-11-26,low,1,+ body + ratio,1440,2.57865145
+review,2026-11-27,low,1,+ body + ratio,1440,3.37724582
+review,2026-11-28,low,1,+ body + ratio,1425,2.11810939
+fresh,2026-11-29,low,1,+ body + ratio,1425,2.80484029
+early,2026-11-01,high,1,ATR,1440,1.02147732
+early,2026-11-02,high,1,ATR,1440,2.22603455
+early,2026-11-03,high,1,ATR,1440,2.18783899
+early,2026-11-04,high,1,ATR,1440,3.28321668
+early,2026-11-05,high,1,ATR,1440,3.04801982
+early,2026-11-06,high,1,ATR,1440,2.78480231
+early,2026-11-07,high,1,ATR,1440,0.680578468
+early,2026-11-08,high,1,ATR,1440,1.2799743
+early,2026-11-09,high,1,ATR,1440,3.11743712
+early,2026-11-10,high,1,ATR,1440,2.6725652
+early,2026-11-11,high,1,ATR,1440,2.58315038
+early,2026-11-12,high,1,ATR,1440,2.55662506
+early,2026-11-13,high,1,ATR,1440,3.66439778
+early,2026-11-14,high,1,ATR,1425,4.1028228
+review,2026-11-15,high,1,ATR,1440,4.85974613
+review,2026-11-16,high,1,ATR,1440,3.82070417
+review,2026-11-17,high,1,ATR,1440,3.3880516
+review,2026-11-18,high,1,ATR,1440,2.90089404
+review,2026-11-19,high,1,ATR,1440,3.55355944
+review,2026-11-20,high,1,ATR,1440,4.58974877
+review,2026-11-21,high,1,ATR,1440,5.19706695
+review,2026-11-22,high,1,ATR,1440,3.72527822
+review,2026-11-23,high,1,ATR,1440,4.52669134
+review,2026-11-24,high,1,ATR,1440,4.11048315
+review,2026-11-25,high,1,ATR,1440,4.80641369
+review,2026-11-26,high,1,ATR,1440,2.82551446
+review,2026-11-27,high,1,ATR,1440,3.39041356
+review,2026-11-28,high,1,ATR,1425,1.93332378
+fresh,2026-11-29,high,1,ATR,1425,2.99359471
+early,2026-11-01,high,1,ATR + location,1440,1.01750071
+early,2026-11-02,high,1,ATR + location,1440,2.21897886
+early,2026-11-03,high,1,ATR + location,1440,2.18817887
+early,2026-11-04,high,1,ATR + location,1440,3.27804822
+early,2026-11-05,high,1,ATR + location,1440,3.04771004
+early,2026-11-06,high,1,ATR + location,1440,2.78657972
+early,2026-11-07,high,1,ATR + location,1440,0.6811204
+early,2026-11-08,high,1,ATR + location,1440,1.27522353
+early,2026-11-09,high,1,ATR + location,1440,3.11611462
+early,2026-11-10,high,1,ATR + location,1440,2.66719547
+early,2026-11-11,high,1,ATR + location,1440,2.58419884
+early,2026-11-12,high,1,ATR + location,1440,2.55732052
+early,2026-11-13,high,1,ATR + location,1440,3.67032769
+early,2026-11-14,high,1,ATR + location,1425,4.10466624
+review,2026-11-15,high,1,ATR + location,1440,4.8711837
+review,2026-11-16,high,1,ATR + location,1440,3.82099207
+review,2026-11-17,high,1,ATR + location,1440,3.38958775
+review,2026-11-18,high,1,ATR + location,1440,2.89671678
+review,2026-11-19,high,1,ATR + location,1440,3.54798938
+review,2026-11-20,high,1,ATR + location,1440,4.58937894
+review,2026-11-21,high,1,ATR + location,1440,5.21144152
+review,2026-11-22,high,1,ATR + location,1440,3.72869305
+review,2026-11-23,high,1,ATR + location,1440,4.53003071
+review,2026-11-24,high,1,ATR + location,1440,4.11384096
+review,2026-11-25,high,1,ATR + location,1440,4.81132406
+review,2026-11-26,high,1,ATR + location,1440,2.82625369
+review,2026-11-27,high,1,ATR + location,1440,3.39166912
+review,2026-11-28,high,1,ATR + location,1425,1.92958804
+fresh,2026-11-29,high,1,ATR + location,1425,2.98549724
+early,2026-11-01,high,1,+ ratio,1440,1.01763497
+early,2026-11-02,high,1,+ ratio,1440,2.21810835
+early,2026-11-03,high,1,+ ratio,1440,2.18778059
+early,2026-11-04,high,1,+ ratio,1440,3.27657809
+early,2026-11-05,high,1,+ ratio,1440,3.04917367
+early,2026-11-06,high,1,+ ratio,1440,2.78783441
+early,2026-11-07,high,1,+ ratio,1440,0.681053929
+early,2026-11-08,high,1,+ ratio,1440,1.2748943
+early,2026-11-09,high,1,+ ratio,1440,3.11576238
+early,2026-11-10,high,1,+ ratio,1440,2.66812864
+early,2026-11-11,high,1,+ ratio,1440,2.58347266
+early,2026-11-12,high,1,+ ratio,1440,2.55687827
+early,2026-11-13,high,1,+ ratio,1440,3.67005699
+early,2026-11-14,high,1,+ ratio,1425,4.10261722
+review,2026-11-15,high,1,+ ratio,1440,4.87714867
+review,2026-11-16,high,1,+ ratio,1440,3.8228462
+review,2026-11-17,high,1,+ ratio,1440,3.39000104
+review,2026-11-18,high,1,+ ratio,1440,2.89645239
+review,2026-11-19,high,1,+ ratio,1440,3.54980917
+review,2026-11-20,high,1,+ ratio,1440,4.59315725
+review,2026-11-21,high,1,+ ratio,1440,5.21756315
+review,2026-11-22,high,1,+ ratio,1440,3.72970864
+review,2026-11-23,high,1,+ ratio,1440,4.53393985
+review,2026-11-24,high,1,+ ratio,1440,4.12112686
+review,2026-11-25,high,1,+ ratio,1440,4.81700663
+review,2026-11-26,high,1,+ ratio,1440,2.82564291
+review,2026-11-27,high,1,+ ratio,1440,3.39348784
+review,2026-11-28,high,1,+ ratio,1425,1.92969396
+fresh,2026-11-29,high,1,+ ratio,1425,2.98366343
+early,2026-11-01,high,1,+ body,1440,1.01730993
+early,2026-11-02,high,1,+ body,1440,2.21973108
+early,2026-11-03,high,1,+ body,1440,2.18814008
+early,2026-11-04,high,1,+ body,1440,3.27751325
+early,2026-11-05,high,1,+ body,1440,3.046198
+early,2026-11-06,high,1,+ body,1440,2.78933764
+early,2026-11-07,high,1,+ body,1440,0.679779544
+early,2026-11-08,high,1,+ body,1440,1.27374941
+early,2026-11-09,high,1,+ body,1440,3.11545138
+early,2026-11-10,high,1,+ body,1440,2.66699459
+early,2026-11-11,high,1,+ body,1440,2.58175906
+early,2026-11-12,high,1,+ body,1440,2.55445556
+early,2026-11-13,high,1,+ body,1440,3.66995087
+early,2026-11-14,high,1,+ body,1425,4.10567236
+review,2026-11-15,high,1,+ body,1440,4.87321007
+review,2026-11-16,high,1,+ body,1440,3.82306933
+review,2026-11-17,high,1,+ body,1440,3.38919883
+review,2026-11-18,high,1,+ body,1440,2.89832069
+review,2026-11-19,high,1,+ body,1440,3.54632616
+review,2026-11-20,high,1,+ body,1440,4.59006546
+review,2026-11-21,high,1,+ body,1440,5.21565467
+review,2026-11-22,high,1,+ body,1440,3.73077458
+review,2026-11-23,high,1,+ body,1440,4.530125
+review,2026-11-24,high,1,+ body,1440,4.11568527
+review,2026-11-25,high,1,+ body,1440,4.81422371
+review,2026-11-26,high,1,+ body,1440,2.82289417
+review,2026-11-27,high,1,+ body,1440,3.39070543
+review,2026-11-28,high,1,+ body,1425,1.92794384
+fresh,2026-11-29,high,1,+ body,1425,2.98537394
+early,2026-11-01,high,1,+ body + ratio,1440,1.01740982
+early,2026-11-02,high,1,+ body + ratio,1440,2.21989625
+early,2026-11-03,high,1,+ body + ratio,1440,2.18850129
+early,2026-11-04,high,1,+ body + ratio,1440,3.27836575
+early,2026-11-05,high,1,+ body + ratio,1440,3.04516037
+early,2026-11-06,high,1,+ body + ratio,1440,2.78873576
+early,2026-11-07,high,1,+ body + ratio,1440,0.680781273
+early,2026-11-08,high,1,+ body + ratio,1440,1.2749739
+early,2026-11-09,high,1,+ body + ratio,1440,3.11533923
+early,2026-11-10,high,1,+ body + ratio,1440,2.66935758
+early,2026-11-11,high,1,+ body + ratio,1440,2.58011325
+early,2026-11-12,high,1,+ body + ratio,1440,2.55353891
+early,2026-11-13,high,1,+ body + ratio,1440,3.66929585
+early,2026-11-14,high,1,+ body + ratio,1425,4.10427981
+review,2026-11-15,high,1,+ body + ratio,1440,4.87265003
+review,2026-11-16,high,1,+ body + ratio,1440,3.82283896
+review,2026-11-17,high,1,+ body + ratio,1440,3.39001181
+review,2026-11-18,high,1,+ body + ratio,1440,2.89745898
+review,2026-11-19,high,1,+ body + ratio,1440,3.5496538
+review,2026-11-20,high,1,+ body + ratio,1440,4.59146626
+review,2026-11-21,high,1,+ body + ratio,1440,5.21330732
+review,2026-11-22,high,1,+ body + ratio,1440,3.73238934
+review,2026-11-23,high,1,+ body + ratio,1440,4.5289209
+review,2026-11-24,high,1,+ body + ratio,1440,4.11912064
+review,2026-11-25,high,1,+ body + ratio,1440,4.81115183
+review,2026-11-26,high,1,+ body + ratio,1440,2.82326407
+review,2026-11-27,high,1,+ body + ratio,1440,3.38935116
+review,2026-11-28,high,1,+ body + ratio,1425,1.92896011
+fresh,2026-11-29,high,1,+ body + ratio,1425,2.98702493
+early,2026-11-01,low,5,ATR,1440,3.64845451
+early,2026-11-02,low,5,ATR,1440,7.14784202
+early,2026-11-03,low,5,ATR,1440,6.82529001
+early,2026-11-04,low,5,ATR,1440,10.4232808
+early,2026-11-05,low,5,ATR,1440,11.0367136
+early,2026-11-06,low,5,ATR,1440,8.3584313
+early,2026-11-07,low,5,ATR,1440,2.78667139
+early,2026-11-08,low,5,ATR,1440,5.11893783
+early,2026-11-09,low,5,ATR,1440,9.92064028
+early,2026-11-10,low,5,ATR,1440,9.71846175
+early,2026-11-11,low,5,ATR,1440,8.4641511
+early,2026-11-12,low,5,ATR,1440,8.69801504
+early,2026-11-13,low,5,ATR,1440,12.8471695
+early,2026-11-14,low,5,ATR,1425,15.2793877
+review,2026-11-15,low,5,ATR,1440,14.4772147
+review,2026-11-16,low,5,ATR,1440,11.6118869
+review,2026-11-17,low,5,ATR,1440,10.901839
+review,2026-11-18,low,5,ATR,1440,10.4798075
+review,2026-11-19,low,5,ATR,1440,12.0340789
+review,2026-11-20,low,5,ATR,1440,17.0528713
+review,2026-11-21,low,5,ATR,1440,16.1023572
+review,2026-11-22,low,5,ATR,1440,11.4349282
+review,2026-11-23,low,5,ATR,1440,15.7270282
+review,2026-11-24,low,5,ATR,1440,13.2165967
+review,2026-11-25,low,5,ATR,1440,15.2517408
+review,2026-11-26,low,5,ATR,1440,8.59472425
+review,2026-11-27,low,5,ATR,1440,10.5893355
+review,2026-11-28,low,5,ATR,1425,6.39289778
+fresh,2026-11-29,low,5,ATR,1425,9.66252143
+early,2026-11-01,low,5,ATR + location,1440,3.6519791
+early,2026-11-02,low,5,ATR + location,1440,7.14781532
+early,2026-11-03,low,5,ATR + location,1440,6.82792248
+early,2026-11-04,low,5,ATR + location,1440,10.4207131
+early,2026-11-05,low,5,ATR + location,1440,11.0502967
+early,2026-11-06,low,5,ATR + location,1440,8.3331439
+early,2026-11-07,low,5,ATR + location,1440,2.78578235
+early,2026-11-08,low,5,ATR + location,1440,5.12681835
+early,2026-11-09,low,5,ATR + location,1440,9.90550124
+early,2026-11-10,low,5,ATR + location,1440,9.71586833
+early,2026-11-11,low,5,ATR + location,1440,8.45421827
+early,2026-11-12,low,5,ATR + location,1440,8.69411311
+early,2026-11-13,low,5,ATR + location,1440,12.8440783
+early,2026-11-14,low,5,ATR + location,1425,15.2679214
+review,2026-11-15,low,5,ATR + location,1440,14.4675832
+review,2026-11-16,low,5,ATR + location,1440,11.6166837
+review,2026-11-17,low,5,ATR + location,1440,10.915024
+review,2026-11-18,low,5,ATR + location,1440,10.4944337
+review,2026-11-19,low,5,ATR + location,1440,12.0532458
+review,2026-11-20,low,5,ATR + location,1440,17.091185
+review,2026-11-21,low,5,ATR + location,1440,16.0987214
+review,2026-11-22,low,5,ATR + location,1440,11.4312029
+review,2026-11-23,low,5,ATR + location,1440,15.7282113
+review,2026-11-24,low,5,ATR + location,1440,13.2328963
+review,2026-11-25,low,5,ATR + location,1440,15.26095
+review,2026-11-26,low,5,ATR + location,1440,8.59412684
+review,2026-11-27,low,5,ATR + location,1440,10.5849647
+review,2026-11-28,low,5,ATR + location,1425,6.39128833
+fresh,2026-11-29,low,5,ATR + location,1425,9.66708646
+early,2026-11-01,low,5,+ ratio,1440,3.64992439
+early,2026-11-02,low,5,+ ratio,1440,7.14893764
+early,2026-11-03,low,5,+ ratio,1440,6.82981842
+early,2026-11-04,low,5,+ ratio,1440,10.3999569
+early,2026-11-05,low,5,+ ratio,1440,11.0724538
+early,2026-11-06,low,5,+ ratio,1440,8.33716216
+early,2026-11-07,low,5,+ ratio,1440,2.78280798
+early,2026-11-08,low,5,+ ratio,1440,5.12497938
+early,2026-11-09,low,5,+ ratio,1440,9.92561551
+early,2026-11-10,low,5,+ ratio,1440,9.70894116
+early,2026-11-11,low,5,+ ratio,1440,8.45402078
+early,2026-11-12,low,5,+ ratio,1440,8.69331666
+early,2026-11-13,low,5,+ ratio,1440,12.8545097
+early,2026-11-14,low,5,+ ratio,1425,15.2575156
+review,2026-11-15,low,5,+ ratio,1440,14.4620963
+review,2026-11-16,low,5,+ ratio,1440,11.6145858
+review,2026-11-17,low,5,+ ratio,1440,10.9114554
+review,2026-11-18,low,5,+ ratio,1440,10.4730348
+review,2026-11-19,low,5,+ ratio,1440,12.0491877
+review,2026-11-20,low,5,+ ratio,1440,17.0464403
+review,2026-11-21,low,5,+ ratio,1440,16.0833943
+review,2026-11-22,low,5,+ ratio,1440,11.4480817
+review,2026-11-23,low,5,+ ratio,1440,15.7313052
+review,2026-11-24,low,5,+ ratio,1440,13.2377438
+review,2026-11-25,low,5,+ ratio,1440,15.2521124
+review,2026-11-26,low,5,+ ratio,1440,8.59118108
+review,2026-11-27,low,5,+ ratio,1440,10.5714474
+review,2026-11-28,low,5,+ ratio,1425,6.39304738
+fresh,2026-11-29,low,5,+ ratio,1425,9.66320159
+early,2026-11-01,low,5,+ body,1440,3.64484553
+early,2026-11-02,low,5,+ body,1440,7.15154276
+early,2026-11-03,low,5,+ body,1440,6.82818957
+early,2026-11-04,low,5,+ body,1440,10.4281668
+early,2026-11-05,low,5,+ body,1440,11.0429629
+early,2026-11-06,low,5,+ body,1440,8.35085277
+early,2026-11-07,low,5,+ body,1440,2.78607013
+early,2026-11-08,low,5,+ body,1440,5.13462567
+early,2026-11-09,low,5,+ body,1440,9.91120026
+early,2026-11-10,low,5,+ body,1440,9.73962316
+early,2026-11-11,low,5,+ body,1440,8.45332657
+early,2026-11-12,low,5,+ body,1440,8.71610366
+early,2026-11-13,low,5,+ body,1440,12.8706132
+early,2026-11-14,low,5,+ body,1425,15.3155949
+review,2026-11-15,low,5,+ body,1440,14.4860544
+review,2026-11-16,low,5,+ body,1440,11.6068821
+review,2026-11-17,low,5,+ body,1440,10.9198592
+review,2026-11-18,low,5,+ body,1440,10.4934147
+review,2026-11-19,low,5,+ body,1440,12.0519845
+review,2026-11-20,low,5,+ body,1440,17.1273116
+review,2026-11-21,low,5,+ body,1440,16.1225191
+review,2026-11-22,low,5,+ body,1440,11.443933
+review,2026-11-23,low,5,+ body,1440,15.7229879
+review,2026-11-24,low,5,+ body,1440,13.2288623
+review,2026-11-25,low,5,+ body,1440,15.2472758
+review,2026-11-26,low,5,+ body,1440,8.60385469
+review,2026-11-27,low,5,+ body,1440,10.5862951
+review,2026-11-28,low,5,+ body,1425,6.39155479
+fresh,2026-11-29,low,5,+ body,1425,9.68005986
+early,2026-11-01,low,5,+ body + ratio,1440,3.64424176
+early,2026-11-02,low,5,+ body + ratio,1440,7.15602564
+early,2026-11-03,low,5,+ body + ratio,1440,6.83078612
+early,2026-11-04,low,5,+ body + ratio,1440,10.428713
+early,2026-11-05,low,5,+ body + ratio,1440,11.039995
+early,2026-11-06,low,5,+ body + ratio,1440,8.34638742
+early,2026-11-07,low,5,+ body + ratio,1440,2.78589197
+early,2026-11-08,low,5,+ body + ratio,1440,5.14197553
+early,2026-11-09,low,5,+ body + ratio,1440,9.91618316
+early,2026-11-10,low,5,+ body + ratio,1440,9.73888602
+early,2026-11-11,low,5,+ body + ratio,1440,8.45732433
+early,2026-11-12,low,5,+ body + ratio,1440,8.72161136
+early,2026-11-13,low,5,+ body + ratio,1440,12.8644362
+early,2026-11-14,low,5,+ body + ratio,1425,15.3060627
+review,2026-11-15,low,5,+ body + ratio,1440,14.4676554
+review,2026-11-16,low,5,+ body + ratio,1440,11.6082514
+review,2026-11-17,low,5,+ body + ratio,1440,10.9175845
+review,2026-11-18,low,5,+ body + ratio,1440,10.4968917
+review,2026-11-19,low,5,+ body + ratio,1440,12.0485258
+review,2026-11-20,low,5,+ body + ratio,1440,17.118216
+review,2026-11-21,low,5,+ body + ratio,1440,16.1241183
+review,2026-11-22,low,5,+ body + ratio,1440,11.4326688
+review,2026-11-23,low,5,+ body + ratio,1440,15.7155469
+review,2026-11-24,low,5,+ body + ratio,1440,13.2312025
+review,2026-11-25,low,5,+ body + ratio,1440,15.2497566
+review,2026-11-26,low,5,+ body + ratio,1440,8.59806047
+review,2026-11-27,low,5,+ body + ratio,1440,10.5834853
+review,2026-11-28,low,5,+ body + ratio,1425,6.39018907
+fresh,2026-11-29,low,5,+ body + ratio,1425,9.68690467
+early,2026-11-01,high,5,ATR,1440,3.7078237
+early,2026-11-02,high,5,ATR,1440,7.38407671
+early,2026-11-03,high,5,ATR,1440,7.11349198
+early,2026-11-04,high,5,ATR,1440,10.9213955
+early,2026-11-05,high,5,ATR,1440,10.4952363
+early,2026-11-06,high,5,ATR,1440,8.39332922
+early,2026-11-07,high,5,ATR,1440,2.62471054
+early,2026-11-08,high,5,ATR,1440,4.94568659
+early,2026-11-09,high,5,ATR,1440,10.0473341
+early,2026-11-10,high,5,ATR,1440,9.38347803
+early,2026-11-11,high,5,ATR,1440,8.76878551
+early,2026-11-12,high,5,ATR,1440,8.26619216
+early,2026-11-13,high,5,ATR,1440,12.1559618
+early,2026-11-14,high,5,ATR,1425,13.8700561
+review,2026-11-15,high,5,ATR,1440,15.1419044
+review,2026-11-16,high,5,ATR,1440,12.1169342
+review,2026-11-17,high,5,ATR,1440,11.4393364
+review,2026-11-18,high,5,ATR,1440,10.2979919
+review,2026-11-19,high,5,ATR,1440,12.2696917
+review,2026-11-20,high,5,ATR,1440,16.5570724
+review,2026-11-21,high,5,ATR,1440,16.3266678
+review,2026-11-22,high,5,ATR,1440,12.3078967
+review,2026-11-23,high,5,ATR,1440,15.8101396
+review,2026-11-24,high,5,ATR,1440,13.1545734
+review,2026-11-25,high,5,ATR,1440,15.6102679
+review,2026-11-26,high,5,ATR,1440,9.12346397
+review,2026-11-27,high,5,ATR,1440,10.6391506
+review,2026-11-28,high,5,ATR,1425,5.98556974
+fresh,2026-11-29,high,5,ATR,1425,9.9751499
+early,2026-11-01,high,5,ATR + location,1440,3.70522249
+early,2026-11-02,high,5,ATR + location,1440,7.38731114
+early,2026-11-03,high,5,ATR + location,1440,7.10957847
+early,2026-11-04,high,5,ATR + location,1440,10.9311695
+early,2026-11-05,high,5,ATR + location,1440,10.5060138
+early,2026-11-06,high,5,ATR + location,1440,8.3557607
+early,2026-11-07,high,5,ATR + location,1440,2.62304647
+early,2026-11-08,high,5,ATR + location,1440,4.94592666
+early,2026-11-09,high,5,ATR + location,1440,10.0446479
+early,2026-11-10,high,5,ATR + location,1440,9.37592247
+early,2026-11-11,high,5,ATR + location,1440,8.75034831
+early,2026-11-12,high,5,ATR + location,1440,8.24375146
+early,2026-11-13,high,5,ATR + location,1440,12.1468228
+early,2026-11-14,high,5,ATR + location,1425,13.8424914
+review,2026-11-15,high,5,ATR + location,1440,15.1005949
+review,2026-11-16,high,5,ATR + location,1440,12.1123795
+review,2026-11-17,high,5,ATR + location,1440,11.4442259
+review,2026-11-18,high,5,ATR + location,1440,10.2865282
+review,2026-11-19,high,5,ATR + location,1440,12.2789357
+review,2026-11-20,high,5,ATR + location,1440,16.5704568
+review,2026-11-21,high,5,ATR + location,1440,16.3161895
+review,2026-11-22,high,5,ATR + location,1440,12.3213257
+review,2026-11-23,high,5,ATR + location,1440,15.794784
+review,2026-11-24,high,5,ATR + location,1440,13.1252677
+review,2026-11-25,high,5,ATR + location,1440,15.613886
+review,2026-11-26,high,5,ATR + location,1440,9.1310821
+review,2026-11-27,high,5,ATR + location,1440,10.635635
+review,2026-11-28,high,5,ATR + location,1425,5.98213142
+fresh,2026-11-29,high,5,ATR + location,1425,9.98143415
+early,2026-11-01,high,5,+ ratio,1440,3.70594507
+early,2026-11-02,high,5,+ ratio,1440,7.38668258
+early,2026-11-03,high,5,+ ratio,1440,7.11110397
+early,2026-11-04,high,5,+ ratio,1440,10.9317346
+early,2026-11-05,high,5,+ ratio,1440,10.4955278
+early,2026-11-06,high,5,+ ratio,1440,8.35858326
+early,2026-11-07,high,5,+ ratio,1440,2.62235884
+early,2026-11-08,high,5,+ ratio,1440,4.94720433
+early,2026-11-09,high,5,+ ratio,1440,10.04549
+early,2026-11-10,high,5,+ ratio,1440,9.38374567
+early,2026-11-11,high,5,+ ratio,1440,8.75852714
+early,2026-11-12,high,5,+ ratio,1440,8.24905287
+early,2026-11-13,high,5,+ ratio,1440,12.1461323
+early,2026-11-14,high,5,+ ratio,1425,13.8356931
+review,2026-11-15,high,5,+ ratio,1440,15.0971856
+review,2026-11-16,high,5,+ ratio,1440,12.1095947
+review,2026-11-17,high,5,+ ratio,1440,11.4419714
+review,2026-11-18,high,5,+ ratio,1440,10.2934293
+review,2026-11-19,high,5,+ ratio,1440,12.2772938
+review,2026-11-20,high,5,+ ratio,1440,16.5734393
+review,2026-11-21,high,5,+ ratio,1440,16.3164084
+review,2026-11-22,high,5,+ ratio,1440,12.3211974
+review,2026-11-23,high,5,+ ratio,1440,15.7988316
+review,2026-11-24,high,5,+ ratio,1440,13.1421231
+review,2026-11-25,high,5,+ ratio,1440,15.6002222
+review,2026-11-26,high,5,+ ratio,1440,9.11734242
+review,2026-11-27,high,5,+ ratio,1440,10.6487415
+review,2026-11-28,high,5,+ ratio,1425,5.98113378
+fresh,2026-11-29,high,5,+ ratio,1425,9.98741205
+early,2026-11-01,high,5,+ body,1440,3.71048981
+early,2026-11-02,high,5,+ body,1440,7.39623183
+early,2026-11-03,high,5,+ body,1440,7.10773151
+early,2026-11-04,high,5,+ body,1440,10.9585905
+early,2026-11-05,high,5,+ body,1440,10.4629433
+early,2026-11-06,high,5,+ body,1440,8.3801646
+early,2026-11-07,high,5,+ body,1440,2.62332115
+early,2026-11-08,high,5,+ body,1440,4.9499781
+early,2026-11-09,high,5,+ body,1440,10.0430068
+early,2026-11-10,high,5,+ body,1440,9.40123086
+early,2026-11-11,high,5,+ body,1440,8.75136178
+early,2026-11-12,high,5,+ body,1440,8.26597356
+early,2026-11-13,high,5,+ body,1440,12.1500004
+early,2026-11-14,high,5,+ body,1425,13.8581252
+review,2026-11-15,high,5,+ body,1440,15.0981273
+review,2026-11-16,high,5,+ body,1440,12.0823921
+review,2026-11-17,high,5,+ body,1440,11.4312874
+review,2026-11-18,high,5,+ body,1440,10.2867499
+review,2026-11-19,high,5,+ body,1440,12.2782087
+review,2026-11-20,high,5,+ body,1440,16.5468314
+review,2026-11-21,high,5,+ body,1440,16.3449912
+review,2026-11-22,high,5,+ body,1440,12.329344
+review,2026-11-23,high,5,+ body,1440,15.7825088
+review,2026-11-24,high,5,+ body,1440,13.1413209
+review,2026-11-25,high,5,+ body,1440,15.5751374
+review,2026-11-26,high,5,+ body,1440,9.12483202
+review,2026-11-27,high,5,+ body,1440,10.6605286
+review,2026-11-28,high,5,+ body,1425,5.97883131
+fresh,2026-11-29,high,5,+ body,1425,10.0164237
+early,2026-11-01,high,5,+ body + ratio,1440,3.70849511
+early,2026-11-02,high,5,+ body + ratio,1440,7.39632104
+early,2026-11-03,high,5,+ body + ratio,1440,7.1061842
+early,2026-11-04,high,5,+ body + ratio,1440,10.9592549
+early,2026-11-05,high,5,+ body + ratio,1440,10.4581775
+early,2026-11-06,high,5,+ body + ratio,1440,8.37964935
+early,2026-11-07,high,5,+ body + ratio,1440,2.62216736
+early,2026-11-08,high,5,+ body + ratio,1440,4.9513809
+early,2026-11-09,high,5,+ body + ratio,1440,10.047965
+early,2026-11-10,high,5,+ body + ratio,1440,9.39674871
+early,2026-11-11,high,5,+ body + ratio,1440,8.75514748
+early,2026-11-12,high,5,+ body + ratio,1440,8.26828172
+early,2026-11-13,high,5,+ body + ratio,1440,12.1410563
+early,2026-11-14,high,5,+ body + ratio,1425,13.8541046
+review,2026-11-15,high,5,+ body + ratio,1440,15.0970856
+review,2026-11-16,high,5,+ body + ratio,1440,12.1021236
+review,2026-11-17,high,5,+ body + ratio,1440,11.4310517
+review,2026-11-18,high,5,+ body + ratio,1440,10.2975325
+review,2026-11-19,high,5,+ body + ratio,1440,12.2727425
+review,2026-11-20,high,5,+ body + ratio,1440,16.548648
+review,2026-11-21,high,5,+ body + ratio,1440,16.3428004
+review,2026-11-22,high,5,+ body + ratio,1440,12.3435142
+review,2026-11-23,high,5,+ body + ratio,1440,15.7707119
+review,2026-11-24,high,5,+ body + ratio,1440,13.1412685
+review,2026-11-25,high,5,+ body + ratio,1440,15.5809688
+review,2026-11-26,high,5,+ body + ratio,1440,9.12475627
+review,2026-11-27,high,5,+ body + ratio,1440,10.6416089
+review,2026-11-28,high,5,+ body + ratio,1425,5.9784365
+fresh,2026-11-29,high,5,+ body + ratio,1425,9.99821669
+early,2026-11-01,low,15,ATR,1440,6.95000711
+early,2026-11-02,low,15,ATR,1440,11.8554386
+early,2026-11-03,low,15,ATR,1440,12.4225876
+early,2026-11-04,low,15,ATR,1440,19.3897008
+early,2026-11-05,low,15,ATR,1440,20.3016003
+early,2026-11-06,low,15,ATR,1440,14.9219453
+early,2026-11-07,low,15,ATR,1440,4.80782873
+early,2026-11-08,low,15,ATR,1440,10.4216971
+early,2026-11-09,low,15,ATR,1440,17.6540052
+early,2026-11-10,low,15,ATR,1440,16.7992356
+early,2026-11-11,low,15,ATR,1440,15.0063835
+early,2026-11-12,low,15,ATR,1440,14.4507915
+early,2026-11-13,low,15,ATR,1440,23.8063862
+early,2026-11-14,low,15,ATR,1425,27.3365545
+review,2026-11-15,low,15,ATR,1440,27.6905382
+review,2026-11-16,low,15,ATR,1440,21.4276017
+review,2026-11-17,low,15,ATR,1440,20.4679712
+review,2026-11-18,low,15,ATR,1440,19.3473956
+review,2026-11-19,low,15,ATR,1440,22.6653021
+review,2026-11-20,low,15,ATR,1440,29.5113171
+review,2026-11-21,low,15,ATR,1440,28.4560695
+review,2026-11-22,low,15,ATR,1440,20.3062311
+review,2026-11-23,low,15,ATR,1440,26.777132
+review,2026-11-24,low,15,ATR,1440,23.5968595
+review,2026-11-25,low,15,ATR,1440,26.8013856
+review,2026-11-26,low,15,ATR,1440,15.9388556
+review,2026-11-27,low,15,ATR,1440,19.7485001
+review,2026-11-28,low,15,ATR,1425,10.4572047
+fresh,2026-11-29,low,15,ATR,1425,18.3272172
+early,2026-11-01,low,15,ATR + location,1440,6.95062941
+early,2026-11-02,low,15,ATR + location,1440,11.8310883
+early,2026-11-03,low,15,ATR + location,1440,12.4123939
+early,2026-11-04,low,15,ATR + location,1440,19.3929599
+early,2026-11-05,low,15,ATR + location,1440,20.2834284
+early,2026-11-06,low,15,ATR + location,1440,14.8931035
+early,2026-11-07,low,15,ATR + location,1440,4.80296308
+early,2026-11-08,low,15,ATR + location,1440,10.4550532
+early,2026-11-09,low,15,ATR + location,1440,17.6227149
+early,2026-11-10,low,15,ATR + location,1440,16.7489573
+early,2026-11-11,low,15,ATR + location,1440,14.9916858
+early,2026-11-12,low,15,ATR + location,1440,14.4084934
+early,2026-11-13,low,15,ATR + location,1440,23.8186193
+early,2026-11-14,low,15,ATR + location,1425,27.4020555
+review,2026-11-15,low,15,ATR + location,1440,27.6875678
+review,2026-11-16,low,15,ATR + location,1440,21.4327968
+review,2026-11-17,low,15,ATR + location,1440,20.4801393
+review,2026-11-18,low,15,ATR + location,1440,19.3564496
+review,2026-11-19,low,15,ATR + location,1440,22.6877988
+review,2026-11-20,low,15,ATR + location,1440,29.5627943
+review,2026-11-21,low,15,ATR + location,1440,28.4615487
+review,2026-11-22,low,15,ATR + location,1440,20.3467187
+review,2026-11-23,low,15,ATR + location,1440,26.8000029
+review,2026-11-24,low,15,ATR + location,1440,23.5320934
+review,2026-11-25,low,15,ATR + location,1440,26.7200453
+review,2026-11-26,low,15,ATR + location,1440,15.9571098
+review,2026-11-27,low,15,ATR + location,1440,19.7463458
+review,2026-11-28,low,15,ATR + location,1425,10.4329366
+fresh,2026-11-29,low,15,ATR + location,1425,18.3279101
+early,2026-11-01,low,15,+ ratio,1440,6.9477859
+early,2026-11-02,low,15,+ ratio,1440,11.8238292
+early,2026-11-03,low,15,+ ratio,1440,12.4053628
+early,2026-11-04,low,15,+ ratio,1440,19.3834456
+early,2026-11-05,low,15,+ ratio,1440,20.2812885
+early,2026-11-06,low,15,+ ratio,1440,14.8918181
+early,2026-11-07,low,15,+ ratio,1440,4.80531648
+early,2026-11-08,low,15,+ ratio,1440,10.4463796
+early,2026-11-09,low,15,+ ratio,1440,17.6129253
+early,2026-11-10,low,15,+ ratio,1440,16.7480847
+early,2026-11-11,low,15,+ ratio,1440,14.9922813
+early,2026-11-12,low,15,+ ratio,1440,14.418637
+early,2026-11-13,low,15,+ ratio,1440,23.8319499
+early,2026-11-14,low,15,+ ratio,1425,27.3730048
+review,2026-11-15,low,15,+ ratio,1440,27.6765245
+review,2026-11-16,low,15,+ ratio,1440,21.4378354
+review,2026-11-17,low,15,+ ratio,1440,20.461927
+review,2026-11-18,low,15,+ ratio,1440,19.3493691
+review,2026-11-19,low,15,+ ratio,1440,22.6709482
+review,2026-11-20,low,15,+ ratio,1440,29.5388869
+review,2026-11-21,low,15,+ ratio,1440,28.4265821
+review,2026-11-22,low,15,+ ratio,1440,20.3337121
+review,2026-11-23,low,15,+ ratio,1440,26.7796733
+review,2026-11-24,low,15,+ ratio,1440,23.5245315
+review,2026-11-25,low,15,+ ratio,1440,26.7159501
+review,2026-11-26,low,15,+ ratio,1440,15.9540302
+review,2026-11-27,low,15,+ ratio,1440,19.7403166
+review,2026-11-28,low,15,+ ratio,1425,10.4304027
+fresh,2026-11-29,low,15,+ ratio,1425,18.318075
+early,2026-11-01,low,15,+ body,1440,6.94772587
+early,2026-11-02,low,15,+ body,1440,11.8499581
+early,2026-11-03,low,15,+ body,1440,12.4252329
+early,2026-11-04,low,15,+ body,1440,19.3999535
+early,2026-11-05,low,15,+ body,1440,20.2986278
+early,2026-11-06,low,15,+ body,1440,14.8919941
+early,2026-11-07,low,15,+ body,1440,4.79703153
+early,2026-11-08,low,15,+ body,1440,10.4732594
+early,2026-11-09,low,15,+ body,1440,17.6465682
+early,2026-11-10,low,15,+ body,1440,16.7426372
+early,2026-11-11,low,15,+ body,1440,14.9868346
+early,2026-11-12,low,15,+ body,1440,14.4194204
+early,2026-11-13,low,15,+ body,1440,23.8087814
+early,2026-11-14,low,15,+ body,1425,27.4786131
+review,2026-11-15,low,15,+ body,1440,27.6591146
+review,2026-11-16,low,15,+ body,1440,21.4373215
+review,2026-11-17,low,15,+ body,1440,20.484998
+review,2026-11-18,low,15,+ body,1440,19.3769772
+review,2026-11-19,low,15,+ body,1440,22.6760208
+review,2026-11-20,low,15,+ body,1440,29.6518608
+review,2026-11-21,low,15,+ body,1440,28.4710567
+review,2026-11-22,low,15,+ body,1440,20.3279385
+review,2026-11-23,low,15,+ body,1440,26.8297746
+review,2026-11-24,low,15,+ body,1440,23.5018029
+review,2026-11-25,low,15,+ body,1440,26.6573164
+review,2026-11-26,low,15,+ body,1440,15.9711465
+review,2026-11-27,low,15,+ body,1440,19.7674557
+review,2026-11-28,low,15,+ body,1425,10.4203569
+fresh,2026-11-29,low,15,+ body,1425,18.3368551
+early,2026-11-01,low,15,+ body + ratio,1440,6.94566151
+early,2026-11-02,low,15,+ body + ratio,1440,11.8428618
+early,2026-11-03,low,15,+ body + ratio,1440,12.4187337
+early,2026-11-04,low,15,+ body + ratio,1440,19.3873617
+early,2026-11-05,low,15,+ body + ratio,1440,20.3220629
+early,2026-11-06,low,15,+ body + ratio,1440,14.8937387
+early,2026-11-07,low,15,+ body + ratio,1440,4.79911156
+early,2026-11-08,low,15,+ body + ratio,1440,10.4657909
+early,2026-11-09,low,15,+ body + ratio,1440,17.6224618
+early,2026-11-10,low,15,+ body + ratio,1440,16.7457638
+early,2026-11-11,low,15,+ body + ratio,1440,14.9852971
+early,2026-11-12,low,15,+ body + ratio,1440,14.4153615
+early,2026-11-13,low,15,+ body + ratio,1440,23.8286921
+early,2026-11-14,low,15,+ body + ratio,1425,27.4507502
+review,2026-11-15,low,15,+ body + ratio,1440,27.6848181
+review,2026-11-16,low,15,+ body + ratio,1440,21.4462377
+review,2026-11-17,low,15,+ body + ratio,1440,20.4914077
+review,2026-11-18,low,15,+ body + ratio,1440,19.3766488
+review,2026-11-19,low,15,+ body + ratio,1440,22.6792624
+review,2026-11-20,low,15,+ body + ratio,1440,29.6342697
+review,2026-11-21,low,15,+ body + ratio,1440,28.4757812
+review,2026-11-22,low,15,+ body + ratio,1440,20.3245156
+review,2026-11-23,low,15,+ body + ratio,1440,26.8366852
+review,2026-11-24,low,15,+ body + ratio,1440,23.5191931
+review,2026-11-25,low,15,+ body + ratio,1440,26.6804135
+review,2026-11-26,low,15,+ body + ratio,1440,15.9611051
+review,2026-11-27,low,15,+ body + ratio,1440,19.7443122
+review,2026-11-28,low,15,+ body + ratio,1425,10.4183033
+fresh,2026-11-29,low,15,+ body + ratio,1425,18.3344233
+early,2026-11-01,high,15,ATR,1440,6.9861643
+early,2026-11-02,high,15,ATR,1440,12.0520896
+early,2026-11-03,high,15,ATR,1440,12.7713125
+early,2026-11-04,high,15,ATR,1440,19.9136881
+early,2026-11-05,high,15,ATR,1440,19.1892822
+early,2026-11-06,high,15,ATR,1440,14.6737784
+early,2026-11-07,high,15,ATR,1440,4.59213287
+early,2026-11-08,high,15,ATR,1440,9.81367226
+early,2026-11-09,high,15,ATR,1440,17.5931314
+early,2026-11-10,high,15,ATR,1440,16.2296358
+early,2026-11-11,high,15,ATR,1440,15.393787
+early,2026-11-12,high,15,ATR,1440,13.8095925
+early,2026-11-13,high,15,ATR,1440,22.48153
+early,2026-11-14,high,15,ATR,1425,24.8161805
+review,2026-11-15,high,15,ATR,1440,27.9971059
+review,2026-11-16,high,15,ATR,1440,21.3839612
+review,2026-11-17,high,15,ATR,1440,20.5854356
+review,2026-11-18,high,15,ATR,1440,18.626445
+review,2026-11-19,high,15,ATR,1440,22.590368
+review,2026-11-20,high,15,ATR,1440,28.3500783
+review,2026-11-21,high,15,ATR,1440,28.6195707
+review,2026-11-22,high,15,ATR,1440,21.0108391
+review,2026-11-23,high,15,ATR,1440,26.8485751
+review,2026-11-24,high,15,ATR,1440,22.9455819
+review,2026-11-25,high,15,ATR,1440,26.9052248
+review,2026-11-26,high,15,ATR,1440,16.1929944
+review,2026-11-27,high,15,ATR,1440,19.7772298
+review,2026-11-28,high,15,ATR,1425,9.7947268
+fresh,2026-11-29,high,15,ATR,1425,18.4289101
+early,2026-11-01,high,15,ATR + location,1440,6.99020577
+early,2026-11-02,high,15,ATR + location,1440,12.0367477
+early,2026-11-03,high,15,ATR + location,1440,12.755072
+early,2026-11-04,high,15,ATR + location,1440,19.9036132
+early,2026-11-05,high,15,ATR + location,1440,19.1851654
+early,2026-11-06,high,15,ATR + location,1440,14.6526669
+early,2026-11-07,high,15,ATR + location,1440,4.58294451
+early,2026-11-08,high,15,ATR + location,1440,9.8621278
+early,2026-11-09,high,15,ATR + location,1440,17.5727237
+early,2026-11-10,high,15,ATR + location,1440,16.190871
+early,2026-11-11,high,15,ATR + location,1440,15.4010233
+early,2026-11-12,high,15,ATR + location,1440,13.757841
+early,2026-11-13,high,15,ATR + location,1440,22.4389359
+early,2026-11-14,high,15,ATR + location,1425,24.8345325
+review,2026-11-15,high,15,ATR + location,1440,28.0437371
+review,2026-11-16,high,15,ATR + location,1440,21.3816964
+review,2026-11-17,high,15,ATR + location,1440,20.6282735
+review,2026-11-18,high,15,ATR + location,1440,18.6253208
+review,2026-11-19,high,15,ATR + location,1440,22.6013014
+review,2026-11-20,high,15,ATR + location,1440,28.3786312
+review,2026-11-21,high,15,ATR + location,1440,28.6522375
+review,2026-11-22,high,15,ATR + location,1440,21.0277355
+review,2026-11-23,high,15,ATR + location,1440,26.8598472
+review,2026-11-24,high,15,ATR + location,1440,22.8156029
+review,2026-11-25,high,15,ATR + location,1440,26.8165861
+review,2026-11-26,high,15,ATR + location,1440,16.2310061
+review,2026-11-27,high,15,ATR + location,1440,19.7751627
+review,2026-11-28,high,15,ATR + location,1425,9.77895173
+fresh,2026-11-29,high,15,ATR + location,1425,18.4436738
+early,2026-11-01,high,15,+ ratio,1440,6.99090967
+early,2026-11-02,high,15,+ ratio,1440,12.0317762
+early,2026-11-03,high,15,+ ratio,1440,12.7535854
+early,2026-11-04,high,15,+ ratio,1440,19.8906571
+early,2026-11-05,high,15,+ ratio,1440,19.1596063
+early,2026-11-06,high,15,+ ratio,1440,14.6417322
+early,2026-11-07,high,15,+ ratio,1440,4.57938499
+early,2026-11-08,high,15,+ ratio,1440,9.84935666
+early,2026-11-09,high,15,+ ratio,1440,17.5646391
+early,2026-11-10,high,15,+ ratio,1440,16.1988033
+early,2026-11-11,high,15,+ ratio,1440,15.4046632
+early,2026-11-12,high,15,+ ratio,1440,13.7519587
+early,2026-11-13,high,15,+ ratio,1440,22.4414302
+early,2026-11-14,high,15,+ ratio,1425,24.863883
+review,2026-11-15,high,15,+ ratio,1440,28.0613185
+review,2026-11-16,high,15,+ ratio,1440,21.3781614
+review,2026-11-17,high,15,+ ratio,1440,20.6370054
+review,2026-11-18,high,15,+ ratio,1440,18.6141827
+review,2026-11-19,high,15,+ ratio,1440,22.6051113
+review,2026-11-20,high,15,+ ratio,1440,28.4042639
+review,2026-11-21,high,15,+ ratio,1440,28.6326808
+review,2026-11-22,high,15,+ ratio,1440,21.0183436
+review,2026-11-23,high,15,+ ratio,1440,26.8616424
+review,2026-11-24,high,15,+ ratio,1440,22.8303066
+review,2026-11-25,high,15,+ ratio,1440,26.8053015
+review,2026-11-26,high,15,+ ratio,1440,16.2377675
+review,2026-11-27,high,15,+ ratio,1440,19.7976669
+review,2026-11-28,high,15,+ ratio,1425,9.77418353
+fresh,2026-11-29,high,15,+ ratio,1425,18.4385641
+early,2026-11-01,high,15,+ body,1440,6.9880799
+early,2026-11-02,high,15,+ body,1440,12.0434085
+early,2026-11-03,high,15,+ body,1440,12.7545616
+early,2026-11-04,high,15,+ body,1440,19.9214307
+early,2026-11-05,high,15,+ body,1440,19.174817
+early,2026-11-06,high,15,+ body,1440,14.6415396
+early,2026-11-07,high,15,+ body,1440,4.58476436
+early,2026-11-08,high,15,+ body,1440,9.87595772
+early,2026-11-09,high,15,+ body,1440,17.5710884
+early,2026-11-10,high,15,+ body,1440,16.1608055
+early,2026-11-11,high,15,+ body,1440,15.4013247
+early,2026-11-12,high,15,+ body,1440,13.7556966
+early,2026-11-13,high,15,+ body,1440,22.3924172
+early,2026-11-14,high,15,+ body,1425,24.8910607
+review,2026-11-15,high,15,+ body,1440,28.0337718
+review,2026-11-16,high,15,+ body,1440,21.380956
+review,2026-11-17,high,15,+ body,1440,20.6612866
+review,2026-11-18,high,15,+ body,1440,18.6531638
+review,2026-11-19,high,15,+ body,1440,22.5948906
+review,2026-11-20,high,15,+ body,1440,28.4311591
+review,2026-11-21,high,15,+ body,1440,28.6427001
+review,2026-11-22,high,15,+ body,1440,21.0079003
+review,2026-11-23,high,15,+ body,1440,26.912401
+review,2026-11-24,high,15,+ body,1440,22.7980505
+review,2026-11-25,high,15,+ body,1440,26.7224824
+review,2026-11-26,high,15,+ body,1440,16.2345323
+review,2026-11-27,high,15,+ body,1440,19.7790377
+review,2026-11-28,high,15,+ body,1425,9.75543613
+fresh,2026-11-29,high,15,+ body,1425,18.4305447
+early,2026-11-01,high,15,+ body + ratio,1440,6.99225921
+early,2026-11-02,high,15,+ body + ratio,1440,12.0368152
+early,2026-11-03,high,15,+ body + ratio,1440,12.7546798
+early,2026-11-04,high,15,+ body + ratio,1440,19.9104392
+early,2026-11-05,high,15,+ body + ratio,1440,19.1811602
+early,2026-11-06,high,15,+ body + ratio,1440,14.6498194
+early,2026-11-07,high,15,+ body + ratio,1440,4.5813976
+early,2026-11-08,high,15,+ body + ratio,1440,9.8746526
+early,2026-11-09,high,15,+ body + ratio,1440,17.5468967
+early,2026-11-10,high,15,+ body + ratio,1440,16.1693015
+early,2026-11-11,high,15,+ body + ratio,1440,15.4038449
+early,2026-11-12,high,15,+ body + ratio,1440,13.7617633
+early,2026-11-13,high,15,+ body + ratio,1440,22.433578
+early,2026-11-14,high,15,+ body + ratio,1425,24.9212499
+review,2026-11-15,high,15,+ body + ratio,1440,28.0541989
+review,2026-11-16,high,15,+ body + ratio,1440,21.3693568
+review,2026-11-17,high,15,+ body + ratio,1440,20.6615138
+review,2026-11-18,high,15,+ body + ratio,1440,18.661586
+review,2026-11-19,high,15,+ body + ratio,1440,22.578887
+review,2026-11-20,high,15,+ body + ratio,1440,28.4628801
+review,2026-11-21,high,15,+ body + ratio,1440,28.6420533
+review,2026-11-22,high,15,+ body + ratio,1440,21.0197597
+review,2026-11-23,high,15,+ body + ratio,1440,26.9241244
+review,2026-11-24,high,15,+ body + ratio,1440,22.7930541
+review,2026-11-25,high,15,+ body + ratio,1440,26.7122365
+review,2026-11-26,high,15,+ body + ratio,1440,16.2314361
+review,2026-11-27,high,15,+ body + ratio,1440,19.7876337
+review,2026-11-28,high,15,+ body + ratio,1425,9.76088081
+fresh,2026-11-29,high,15,+ body + ratio,1425,18.4364386

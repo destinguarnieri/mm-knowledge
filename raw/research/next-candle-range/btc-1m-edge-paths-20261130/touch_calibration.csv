@@ -1,0 +1,625 @@
+split,lead,edge,spec,bin_low,n,mean_prediction,observed
+early,1,high,Training rate,0.4,20145,0.52267176,0.512980889
+early,1,high,Distance / ATR,0,3883,0.110319274,0.10172547
+early,1,high,Distance / ATR,0.2,4755,0.300236772,0.29022082
+early,1,high,Distance / ATR,0.4,4499,0.501081574,0.516559235
+early,1,high,Distance / ATR,0.6,3179,0.681809459,0.784523435
+early,1,high,Distance / ATR,0.8,3829,0.949921756,0.977017498
+early,1,high,+ volatility,0,4094,0.107383787,0.108207132
+early,1,high,+ volatility,0.2,4426,0.298678434,0.287844555
+early,1,high,+ volatility,0.4,3769,0.498036671,0.488458477
+early,1,high,+ volatility,0.6,3642,0.697139003,0.752059308
+early,1,high,+ volatility,0.8,4214,0.945448576,0.957997152
+early,1,high,+ ratio only,0,3998,0.120029178,0.103801901
+early,1,high,+ ratio only,0.2,4986,0.301912584,0.299237866
+early,1,high,+ ratio only,0.4,4302,0.495812853,0.537192004
+early,1,high,+ ratio only,0.6,3196,0.687544552,0.792866083
+early,1,high,+ ratio only,0.8,3663,0.95813333,0.977886978
+early,1,high,+ range regime,0,4148,0.116168888,0.108727097
+early,1,high,+ range regime,0.2,4673,0.297619426,0.294243527
+early,1,high,+ range regime,0.4,3681,0.497502881,0.505840804
+early,1,high,+ range regime,0.6,3459,0.694229936,0.755998844
+early,1,high,+ range regime,0.8,4184,0.946319764,0.963432122
+early,1,high,+ candle body,0,4391,0.113360405,0.113413801
+early,1,high,+ candle body,0.2,4476,0.297697615,0.304736372
+early,1,high,+ candle body,0.4,3598,0.499312881,0.504168983
+early,1,high,+ candle body,0.6,3403,0.697723458,0.749632677
+early,1,high,+ candle body,0.8,4277,0.945043169,0.960252513
+review,1,high,Training rate,0.4,20145,0.52267176,0.476842889
+review,1,high,Distance / ATR,0,3621,0.123968812,0.0941728804
+review,1,high,Distance / ATR,0.2,5738,0.299941181,0.285465319
+review,1,high,Distance / ATR,0.4,5647,0.499972249,0.570214273
+review,1,high,Distance / ATR,0.6,2918,0.655366179,0.772446881
+review,1,high,Distance / ATR,0.8,2221,0.93293775,0.969383161
+review,1,high,+ volatility,0,4246,0.109631692,0.105982101
+review,1,high,+ volatility,0.2,4690,0.298260103,0.28891258
+review,1,high,+ volatility,0.4,4357,0.499683069,0.525131972
+review,1,high,+ volatility,0.6,3778,0.695513045,0.695870831
+review,1,high,+ volatility,0.8,3074,0.919296056,0.938191282
+review,1,high,+ ratio only,0,3743,0.132583511,0.0959123698
+review,1,high,+ ratio only,0.2,5919,0.301171587,0.297516472
+review,1,high,+ ratio only,0.4,5388,0.495568327,0.583704529
+review,1,high,+ ratio only,0.6,2985,0.675586158,0.767169179
+review,1,high,+ ratio only,0.8,2110,0.942674476,0.972037915
+review,1,high,+ range regime,0,4380,0.118130831,0.108447489
+review,1,high,+ range regime,0.2,4951,0.298070321,0.299737427
+review,1,high,+ range regime,0.4,4232,0.499478798,0.539461248
+review,1,high,+ range regime,0.6,3619,0.695768522,0.712075159
+review,1,high,+ range regime,0.8,2963,0.923458847,0.940600742
+review,1,high,+ candle body,0,4476,0.115863347,0.108579088
+review,1,high,+ candle body,0.2,4859,0.297629256,0.306441655
+review,1,high,+ candle body,0.4,4165,0.500466348,0.535894358
+review,1,high,+ candle body,0.6,3601,0.696852053,0.707581227
+review,1,high,+ candle body,0.8,3044,0.921305759,0.936596583
+fresh,1,high,Training rate,0.4,1425,0.52267176,0.485614035
+fresh,1,high,Distance / ATR,0,242,0.111993301,0.0661157025
+fresh,1,high,Distance / ATR,0.2,378,0.302139738,0.291005291
+fresh,1,high,Distance / ATR,0.4,379,0.505776359,0.509234828
+fresh,1,high,Distance / ATR,0.6,214,0.675081776,0.76635514
+fresh,1,high,Distance / ATR,0.8,212,0.942944159,0.985849057
+fresh,1,high,+ volatility,0,252,0.10399483,0.0595238095
+fresh,1,high,+ volatility,0.2,345,0.298453413,0.295652174
+fresh,1,high,+ volatility,0.4,310,0.500730974,0.483870968
+fresh,1,high,+ volatility,0.6,249,0.688997501,0.678714859
+fresh,1,high,+ volatility,0.8,269,0.927255098,0.951672862
+fresh,1,high,+ ratio only,0,247,0.126733553,0.0728744939
+fresh,1,high,+ ratio only,0.2,412,0.306582451,0.296116505
+fresh,1,high,+ ratio only,0.4,368,0.501199226,0.532608696
+fresh,1,high,+ ratio only,0.6,191,0.688102171,0.795811518
+fresh,1,high,+ ratio only,0.8,207,0.947371928,0.985507246
+fresh,1,high,+ range regime,0,247,0.116727906,0.0607287449
+fresh,1,high,+ range regime,0.2,387,0.298481408,0.291989664
+fresh,1,high,+ range regime,0.4,309,0.505227752,0.508090615
+fresh,1,high,+ range regime,0.6,222,0.692525921,0.716216216
+fresh,1,high,+ range regime,0.8,260,0.929197829,0.953846154
+fresh,1,high,+ candle body,0,268,0.117711911,0.0708955224
+fresh,1,high,+ candle body,0.2,365,0.297779689,0.295890411
+fresh,1,high,+ candle body,0.4,313,0.507034528,0.50798722
+fresh,1,high,+ candle body,0.6,223,0.699407828,0.726457399
+fresh,1,high,+ candle body,0.8,256,0.931596384,0.953125
+eth,1,high,Training rate,0.4,21585,0.52267176,0.473708594
+eth,1,high,Distance / ATR,0,3565,0.122490754,0.0917251052
+eth,1,high,Distance / ATR,0.2,6332,0.302685915,0.290113708
+eth,1,high,Distance / ATR,0.4,6381,0.499700474,0.557592854
+eth,1,high,Distance / ATR,0.6,3771,0.669138082,0.801378945
+eth,1,high,Distance / ATR,0.8,1536,0.971680257,0.964192708
+eth,1,high,+ volatility,0,4347,0.108315086,0.108350587
+eth,1,high,+ volatility,0.2,5030,0.299799562,0.296819085
+eth,1,high,+ volatility,0.4,4828,0.499565855,0.495857498
+eth,1,high,+ volatility,0.6,4357,0.698819268,0.713564379
+eth,1,high,+ volatility,0.8,3023,0.913179683,0.912338736
+eth,1,high,+ ratio only,0,3676,0.132846151,0.0886833515
+eth,1,high,+ ratio only,0.2,6536,0.303637686,0.299724602
+eth,1,high,+ ratio only,0.4,6109,0.496990681,0.57390735
+eth,1,high,+ ratio only,0.6,3672,0.681208949,0.789488017
+eth,1,high,+ ratio only,0.8,1592,0.967350951,0.96419598
+eth,1,high,+ range regime,0,4502,0.117767041,0.105508663
+eth,1,high,+ range regime,0.2,5337,0.299727758,0.309724564
+eth,1,high,+ range regime,0.4,4683,0.500003678,0.517403374
+eth,1,high,+ range regime,0.6,4219,0.698761204,0.727897606
+eth,1,high,+ range regime,0.8,2844,0.919326911,0.915260197
+eth,1,high,+ candle body,0,4579,0.116462672,0.108975759
+eth,1,high,+ candle body,0.2,5280,0.299392316,0.312878788
+eth,1,high,+ candle body,0.4,4572,0.500368877,0.514654418
+eth,1,high,+ candle body,0.6,4182,0.698496509,0.720468675
+eth,1,high,+ candle body,0.8,2972,0.917347443,0.911170929
+early,1,low,Training rate,0.4,20145,0.524408173,0.531447009
+early,1,low,Distance / ATR,0,3819,0.110430199,0.107357947
+early,1,low,Distance / ATR,0.2,4373,0.299313542,0.294534644
+early,1,low,Distance / ATR,0.4,4518,0.500789231,0.522797698
+early,1,low,Distance / ATR,0.6,3386,0.680386712,0.79001772
+early,1,low,Distance / ATR,0.8,4049,0.943539088,0.980735984
+early,1,low,+ volatility,0,3957,0.106584585,0.110184483
+early,1,low,+ volatility,0.2,4115,0.296139902,0.286998785
+early,1,low,+ volatility,0.4,3680,0.497867739,0.491576087
+early,1,low,+ volatility,0.6,3814,0.694873887,0.750393288
+early,1,low,+ volatility,0.8,4579,0.940297826,0.964839485
+early,1,low,+ ratio only,0,3951,0.121571204,0.112376614
+early,1,low,+ ratio only,0.2,4595,0.30041676,0.299238303
+early,1,low,+ ratio only,0.4,4380,0.496479005,0.539497717
+early,1,low,+ ratio only,0.6,3352,0.688286531,0.815334129
+early,1,low,+ ratio only,0.8,3867,0.952454027,0.980346522
+early,1,low,+ range regime,0,4110,0.118720456,0.11459854
+early,1,low,+ range regime,0.2,4250,0.295368484,0.295058824
+early,1,low,+ range regime,0.4,3598,0.49745935,0.506948305
+early,1,low,+ range regime,0.6,3601,0.691923249,0.758955846
+early,1,low,+ range regime,0.8,4586,0.939711232,0.964675098
+early,1,low,+ candle body,0,4207,0.113618596,0.119800333
+early,1,low,+ candle body,0.2,4202,0.296156393,0.290813898
+early,1,low,+ candle body,0.4,3562,0.498537882,0.518528916
+early,1,low,+ candle body,0.6,3524,0.695110835,0.750567537
+early,1,low,+ candle body,0.8,4650,0.939206361,0.96516129
+review,1,low,Training rate,0.4,20145,0.524408173,0.496599653
+review,1,low,Distance / ATR,0,3371,0.121169812,0.0975971522
+review,1,low,Distance / ATR,0.2,5333,0.302697103,0.288393025
+review,1,low,Distance / ATR,0.4,5630,0.500921824,0.554529307
+review,1,low,Distance / ATR,0.6,3178,0.6542969,0.772183763
+review,1,low,Distance / ATR,0.8,2633,0.931575514,0.972654766
+review,1,low,+ volatility,0,3836,0.106473315,0.106882169
+review,1,low,+ volatility,0.2,4244,0.300020366,0.287464656
+review,1,low,+ volatility,0.4,4230,0.497581617,0.488888889
+review,1,low,+ volatility,0.6,4024,0.697264584,0.685884692
+review,1,low,+ volatility,0.8,3811,0.918841993,0.930464445
+review,1,low,+ ratio only,0,3513,0.132493273,0.0959294051
+review,1,low,+ ratio only,0.2,5476,0.302242754,0.300401753
+review,1,low,+ ratio only,0.4,5372,0.495716296,0.570364855
+review,1,low,+ ratio only,0.6,3288,0.674870591,0.76946472
+review,1,low,+ ratio only,0.8,2496,0.942057163,0.97275641
+review,1,low,+ range regime,0,3971,0.117691132,0.108285067
+review,1,low,+ range regime,0.2,4483,0.29803746,0.296230203
+review,1,low,+ range regime,0.4,4118,0.498729021,0.507527926
+review,1,low,+ range regime,0.6,3818,0.697886543,0.696437926
+review,1,low,+ range regime,0.8,3755,0.919765744,0.931291611
+review,1,low,+ candle body,0,3998,0.110376469,0.105802901
+review,1,low,+ candle body,0.2,4460,0.297891203,0.300672646
+review,1,low,+ candle body,0.4,4049,0.499160513,0.506050877
+review,1,low,+ candle body,0.6,3865,0.697996145,0.694437257
+review,1,low,+ candle body,0.8,3773,0.920424756,0.929499072
+fresh,1,low,Training rate,0.4,1425,0.524408173,0.473684211
+fresh,1,low,Distance / ATR,0,263,0.114109552,0.072243346
+fresh,1,low,Distance / ATR,0.2,327,0.304658276,0.241590214
+fresh,1,low,Distance / ATR,0.4,357,0.499636586,0.478991597
+fresh,1,low,Distance / ATR,0.6,250,0.671876506,0.728
+fresh,1,low,Distance / ATR,0.8,228,0.943577304,0.98245614
+fresh,1,low,+ volatility,0,276,0.105854942,0.0688405797
+fresh,1,low,+ volatility,0.2,283,0.303010591,0.236749117
+fresh,1,low,+ volatility,0.4,309,0.497166367,0.44012945
+fresh,1,low,+ volatility,0.6,259,0.704971873,0.640926641
+fresh,1,low,+ volatility,0.8,298,0.926240467,0.963087248
+fresh,1,low,+ ratio only,0,261,0.125636495,0.0689655172
+fresh,1,low,+ ratio only,0.2,359,0.303847964,0.264623955
+fresh,1,low,+ ratio only,0.4,352,0.491471702,0.497159091
+fresh,1,low,+ ratio only,0.6,229,0.687551575,0.729257642
+fresh,1,low,+ ratio only,0.8,224,0.948655323,0.982142857
+fresh,1,low,+ range regime,0,270,0.117268609,0.0777777778
+fresh,1,low,+ range regime,0.2,319,0.300328717,0.24137931
+fresh,1,low,+ range regime,0.4,289,0.495297079,0.44982699
+fresh,1,low,+ range regime,0.6,258,0.703342276,0.651162791
+fresh,1,low,+ range regime,0.8,289,0.928735276,0.965397924
+fresh,1,low,+ candle body,0,274,0.111582843,0.0766423358
+fresh,1,low,+ candle body,0.2,312,0.298304627,0.240384615
+fresh,1,low,+ candle body,0.4,291,0.494183527,0.439862543
+fresh,1,low,+ candle body,0.6,268,0.704635154,0.682835821
+fresh,1,low,+ candle body,0.8,280,0.932749791,0.957142857
+eth,1,low,Training rate,0.4,21585,0.524408173,0.481260134
+eth,1,low,Distance / ATR,0,3508,0.122461556,0.0949258837
+eth,1,low,Distance / ATR,0.2,5862,0.304170394,0.279085636
+eth,1,low,Distance / ATR,0.4,6428,0.500435214,0.53795893
+eth,1,low,Distance / ATR,0.6,4006,0.668448358,0.803295057
+eth,1,low,Distance / ATR,0.8,1781,0.964610514,0.978663672
+eth,1,low,+ volatility,0,4090,0.10641324,0.104400978
+eth,1,low,+ volatility,0.2,4590,0.300575232,0.273202614
+eth,1,low,+ volatility,0.4,4638,0.497407809,0.472401897
+eth,1,low,+ volatility,0.6,4656,0.699716946,0.685781787
+eth,1,low,+ volatility,0.8,3611,0.910507757,0.9202437
+eth,1,low,+ ratio only,0,3619,0.134249897,0.0917380492
+eth,1,low,+ ratio only,0.2,6089,0.304078884,0.293808507
+eth,1,low,+ ratio only,0.4,6169,0.497372641,0.553412222
+eth,1,low,+ ratio only,0.6,3868,0.681880055,0.789813857
+eth,1,low,+ ratio only,0.8,1840,0.961372394,0.977173913
+eth,1,low,+ range regime,0,4260,0.118314688,0.104929577
+eth,1,low,+ range regime,0.2,4857,0.299218307,0.291537986
+eth,1,low,+ range regime,0.4,4472,0.497662014,0.484794275
+eth,1,low,+ range regime,0.6,4467,0.699419619,0.694425789
+eth,1,low,+ range regime,0.8,3529,0.911978402,0.922357608
+eth,1,low,+ candle body,0,4297,0.110745784,0.10658599
+eth,1,low,+ candle body,0.2,4803,0.299034742,0.293150115
+eth,1,low,+ candle body,0.4,4389,0.49800627,0.481886535
+eth,1,low,+ candle body,0.6,4488,0.698388455,0.689393939
+eth,1,low,+ candle body,0.8,3608,0.910608268,0.918237251
+early,5,high,Training rate,0.6,20145,0.738716212,0.727872921
+early,5,high,Distance / ATR,0,293,0.129740638,0.160409556
+early,5,high,Distance / ATR,0.2,1199,0.322371699,0.348623853
+early,5,high,Distance / ATR,0.4,3715,0.514220521,0.506325707
+early,5,high,Distance / ATR,0.6,7030,0.706771821,0.702702703
+early,5,high,Distance / ATR,0.8,7908,0.91089537,0.932852807
+early,5,high,+ volatility,0,249,0.132673592,0.176706827
+early,5,high,+ volatility,0.2,1406,0.323339083,0.352062589
+early,5,high,+ volatility,0.4,3707,0.512895635,0.512813596
+early,5,high,+ volatility,0.6,6304,0.704208409,0.694003807
+early,5,high,+ volatility,0.8,8479,0.915330044,0.925580847
+early,5,high,+ ratio only,0,95,0.142309289,0.136842105
+early,5,high,+ ratio only,0.2,1278,0.32918106,0.3114241
+early,5,high,+ ratio only,0.4,3898,0.512514198,0.508209338
+early,5,high,+ ratio only,0.6,7228,0.706158229,0.70807969
+early,5,high,+ ratio only,0.8,7646,0.913852731,0.935521841
+early,5,high,+ range regime,0,112,0.140069047,0.125
+early,5,high,+ range regime,0.2,1372,0.330574637,0.327988338
+early,5,high,+ range regime,0.4,3931,0.512341488,0.511574663
+early,5,high,+ range regime,0.6,6443,0.702980498,0.699984479
+early,5,high,+ range regime,0.8,8287,0.915958715,0.926511403
+early,5,high,+ candle body,0,132,0.142557956,0.128787879
+early,5,high,+ candle body,0.2,1314,0.327307517,0.328006088
+early,5,high,+ candle body,0.4,3977,0.5134293,0.510435001
+early,5,high,+ candle body,0.6,6474,0.702953772,0.701884461
+early,5,high,+ candle body,0.8,8248,0.918161063,0.926406402
+review,5,high,Training rate,0.6,20145,0.738716212,0.711392405
+review,5,high,Distance / ATR,0,109,0.143622773,0.19266055
+review,5,high,Distance / ATR,0.2,928,0.328146524,0.3125
+review,5,high,Distance / ATR,0.4,4183,0.51930149,0.486492948
+review,5,high,Distance / ATR,0.6,8714,0.708005145,0.721138398
+review,5,high,Distance / ATR,0.8,6211,0.884474747,0.917887619
+review,5,high,+ volatility,0,240,0.137332886,0.179166667
+review,5,high,+ volatility,0.2,1325,0.322811374,0.35245283
+review,5,high,+ volatility,0.4,4051,0.512669212,0.511478647
+review,5,high,+ volatility,0.6,7090,0.705731376,0.709873061
+review,5,high,+ volatility,0.8,7439,0.90008077,0.902809517
+review,5,high,+ ratio only,0,20,0.159667115,0
+review,5,high,+ ratio only,0.2,875,0.341207725,0.292571429
+review,5,high,+ ratio only,0.4,4366,0.516816717,0.48236372
+review,5,high,+ ratio only,0.6,8843,0.707046521,0.726676467
+review,5,high,+ ratio only,0.8,6041,0.89030073,0.917563317
+review,5,high,+ range regime,0,88,0.154370076,0.113636364
+review,5,high,+ range regime,0.2,1295,0.332145281,0.325868726
+review,5,high,+ range regime,0.4,4360,0.511711378,0.509633028
+review,5,high,+ range regime,0.6,7180,0.704388242,0.716713092
+review,5,high,+ range regime,0.8,7222,0.900664607,0.904320133
+review,5,high,+ candle body,0,89,0.155414562,0.0898876404
+review,5,high,+ candle body,0.2,1196,0.330581302,0.321906355
+review,5,high,+ candle body,0.4,4390,0.512681322,0.507289294
+review,5,high,+ candle body,0.6,7235,0.704607734,0.713752592
+review,5,high,+ candle body,0.8,7235,0.901770199,0.904906704
+fresh,5,high,Training rate,0.6,1425,0.738716212,0.712982456
+fresh,5,high,Distance / ATR,0,23,0.145527479,0.260869565
+fresh,5,high,Distance / ATR,0.2,66,0.316861969,0.333333333
+fresh,5,high,Distance / ATR,0.4,254,0.520761615,0.456692913
+fresh,5,high,Distance / ATR,0.6,576,0.709287154,0.706597222
+fresh,5,high,Distance / ATR,0.8,506,0.89799068,0.918972332
+fresh,5,high,+ volatility,0,30,0.13159185,0.166666667
+fresh,5,high,+ volatility,0.2,65,0.30917237,0.384615385
+fresh,5,high,+ volatility,0.4,257,0.51506965,0.46692607
+fresh,5,high,+ volatility,0.6,502,0.705495873,0.705179283
+fresh,5,high,+ volatility,0.8,571,0.905644994,0.896672504
+fresh,5,high,+ ratio only,0,3,0.0878466022,0
+fresh,5,high,+ ratio only,0.2,70,0.314646735,0.3
+fresh,5,high,+ ratio only,0.4,272,0.518668195,0.477941176
+fresh,5,high,+ ratio only,0.6,612,0.709076899,0.704248366
+fresh,5,high,+ ratio only,0.8,468,0.904963099,0.927350427
+fresh,5,high,+ range regime,0,10,0.137685597,0.1
+fresh,5,high,+ range regime,0.2,73,0.306082759,0.342465753
+fresh,5,high,+ range regime,0.4,262,0.513687803,0.473282443
+fresh,5,high,+ range regime,0.6,526,0.701100911,0.69391635
+fresh,5,high,+ range regime,0.8,554,0.905297532,0.90433213
+fresh,5,high,+ candle body,0,9,0.133477686,0.111111111
+fresh,5,high,+ candle body,0.2,74,0.30977837,0.310810811
+fresh,5,high,+ candle body,0.4,261,0.516043131,0.482758621
+fresh,5,high,+ candle body,0.6,536,0.701409427,0.692164179
+fresh,5,high,+ candle body,0.8,545,0.908146485,0.908256881
+eth,5,high,Training rate,0.6,21585,0.738716212,0.718878851
+eth,5,high,Distance / ATR,0,123,0.141918082,0.12195122
+eth,5,high,Distance / ATR,0.2,936,0.327446239,0.321581197
+eth,5,high,Distance / ATR,0.4,4165,0.520700338,0.506122449
+eth,5,high,Distance / ATR,0.6,9869,0.708636219,0.722261627
+eth,5,high,Distance / ATR,0.8,6492,0.876949011,0.918823167
+eth,5,high,+ volatility,0,284,0.135280258,0.204225352
+eth,5,high,+ volatility,0.2,1356,0.321803313,0.357669617
+eth,5,high,+ volatility,0.4,4059,0.513731539,0.532397142
+eth,5,high,+ volatility,0.6,7837,0.705330228,0.711496746
+eth,5,high,+ volatility,0.8,8049,0.896065465,0.899117903
+eth,5,high,+ ratio only,0,28,0.138328827,0
+eth,5,high,+ ratio only,0.2,875,0.343267064,0.294857143
+eth,5,high,+ ratio only,0.4,4390,0.518838049,0.504100228
+eth,5,high,+ ratio only,0.6,9936,0.70821353,0.725946055
+eth,5,high,+ ratio only,0.8,6356,0.882337513,0.917715544
+eth,5,high,+ range regime,0,84,0.142316184,0.0952380952
+eth,5,high,+ range regime,0.2,1365,0.330615192,0.328937729
+eth,5,high,+ range regime,0.4,4391,0.512792597,0.530175359
+eth,5,high,+ range regime,0.6,8008,0.704610506,0.717282717
+eth,5,high,+ range regime,0.8,7737,0.896785094,0.903192452
+eth,5,high,+ candle body,0,79,0.143906772,0.101265823
+eth,5,high,+ candle body,0.2,1279,0.329446663,0.326035966
+eth,5,high,+ candle body,0.4,4423,0.5145573,0.527470043
+eth,5,high,+ candle body,0.6,7953,0.704318379,0.715327549
+eth,5,high,+ candle body,0.8,7851,0.89747576,0.900522226
+early,5,low,Training rate,0.6,20145,0.739422353,0.743459916
+early,5,low,Distance / ATR,0,270,0.134571417,0.233333333
+early,5,low,Distance / ATR,0.2,1206,0.32137856,0.330016584
+early,5,low,Distance / ATR,0.4,3600,0.51507035,0.52
+early,5,low,Distance / ATR,0.6,6858,0.70848057,0.719889181
+early,5,low,Distance / ATR,0.8,8211,0.910184472,0.938618926
+early,5,low,+ volatility,0,245,0.13466187,0.224489796
+early,5,low,+ volatility,0.2,1335,0.319707221,0.343820225
+early,5,low,+ volatility,0.4,3626,0.51330114,0.525648097
+early,5,low,+ volatility,0.6,5969,0.705563677,0.703970514
+early,5,low,+ volatility,0.8,8970,0.915434331,0.931438127
+early,5,low,+ ratio only,0,99,0.148326706,0.161616162
+early,5,low,+ ratio only,0.2,1177,0.330190554,0.314358539
+early,5,low,+ ratio only,0.4,3837,0.513453825,0.512118843
+early,5,low,+ ratio only,0.6,7127,0.707327864,0.722744493
+early,5,low,+ ratio only,0.8,7905,0.914172975,0.945604048
+early,5,low,+ range regime,0,116,0.150847772,0.163793103
+early,5,low,+ range regime,0.2,1220,0.326075939,0.32704918
+early,5,low,+ range regime,0.4,3949,0.511661691,0.516586478
+early,5,low,+ range regime,0.6,6031,0.703899688,0.708837672
+early,5,low,+ range regime,0.8,8829,0.915901067,0.933741081
+early,5,low,+ candle body,0,109,0.14339789,0.155963303
+early,5,low,+ candle body,0.2,1223,0.324750031,0.326246934
+early,5,low,+ candle body,0.4,3983,0.513407338,0.517951293
+early,5,low,+ candle body,0.6,6046,0.703919716,0.710387033
+early,5,low,+ candle body,0.8,8784,0.916990402,0.933857013
+review,5,low,Training rate,0.6,20145,0.739422353,0.731397369
+review,5,low,Distance / ATR,0,130,0.139746484,0.123076923
+review,5,low,Distance / ATR,0.2,881,0.327182964,0.312145289
+review,5,low,Distance / ATR,0.4,3760,0.518663446,0.51037234
+review,5,low,Distance / ATR,0.6,8597,0.708622147,0.728626265
+review,5,low,Distance / ATR,0.8,6777,0.887598035,0.923712557
+review,5,low,+ volatility,0,256,0.128455638,0.15234375
+review,5,low,+ volatility,0.2,1150,0.320131679,0.369565217
+review,5,low,+ volatility,0.4,3600,0.513248348,0.520555556
+review,5,low,+ volatility,0.6,6754,0.707491457,0.711726384
+review,5,low,+ volatility,0.8,8385,0.905441457,0.905068575
+review,5,low,+ ratio only,0,37,0.147050936,0.108108108
+review,5,low,+ ratio only,0.2,789,0.339542729,0.280101394
+review,5,low,+ ratio only,0.4,3987,0.518294302,0.503887635
+review,5,low,+ ratio only,0.6,8727,0.707758938,0.734272946
+review,5,low,+ ratio only,0.8,6605,0.894447113,0.922331567
+review,5,low,+ range regime,0,111,0.146706042,0.108108108
+review,5,low,+ range regime,0.2,1080,0.327685345,0.323148148
+review,5,low,+ range regime,0.4,3967,0.513758435,0.519032014
+review,5,low,+ range regime,0.6,6743,0.706726587,0.719709328
+review,5,low,+ range regime,0.8,8244,0.906180533,0.905021834
+review,5,low,+ candle body,0,113,0.143339889,0.10619469
+review,5,low,+ candle body,0.2,1085,0.324348552,0.334562212
+review,5,low,+ candle body,0.4,3904,0.515652865,0.515881148
+review,5,low,+ candle body,0.6,6800,0.706478487,0.718235294
+review,5,low,+ candle body,0.8,8243,0.905462932,0.905131627
+fresh,5,low,Training rate,0.6,1425,0.739422353,0.703859649
+fresh,5,low,Distance / ATR,0,21,0.12631988,0.142857143
+fresh,5,low,Distance / ATR,0.2,71,0.32111225,0.309859155
+fresh,5,low,Distance / ATR,0.4,252,0.514498815,0.452380952
+fresh,5,low,Distance / ATR,0.6,547,0.709669067,0.694698355
+fresh,5,low,Distance / ATR,0.8,534,0.899788075,0.906367041
+fresh,5,low,+ volatility,0,22,0.097385017,0.181818182
+fresh,5,low,+ volatility,0.2,83,0.316906534,0.325301205
+fresh,5,low,+ volatility,0.4,249,0.512951754,0.46184739
+fresh,5,low,+ volatility,0.6,469,0.711656866,0.665245203
+fresh,5,low,+ volatility,0.8,602,0.912825882,0.905315615
+fresh,5,low,+ ratio only,0,8,0.125008903,0
+fresh,5,low,+ ratio only,0.2,75,0.33681283,0.306666667
+fresh,5,low,+ ratio only,0.4,259,0.516985358,0.444015444
+fresh,5,low,+ ratio only,0.6,582,0.707020647,0.695876289
+fresh,5,low,+ ratio only,0.8,501,0.907856021,0.918163673
+fresh,5,low,+ range regime,0,12,0.120371928,0
+fresh,5,low,+ range regime,0.2,78,0.3284394,0.333333333
+fresh,5,low,+ range regime,0.4,263,0.513891015,0.448669202
+fresh,5,low,+ range regime,0.6,478,0.708095794,0.673640167
+fresh,5,low,+ range regime,0.8,594,0.913192811,0.904040404
+fresh,5,low,+ candle body,0,10,0.108411238,0
+fresh,5,low,+ candle body,0.2,77,0.316576543,0.324675325
+fresh,5,low,+ candle body,0.4,269,0.515053694,0.442379182
+fresh,5,low,+ candle body,0.6,477,0.709633604,0.677148847
+fresh,5,low,+ candle body,0.8,592,0.911921176,0.905405405
+eth,5,low,Training rate,0.6,21585,0.739422353,0.728005559
+eth,5,low,Distance / ATR,0,120,0.133392178,0.133333333
+eth,5,low,Distance / ATR,0.2,930,0.328135161,0.32688172
+eth,5,low,Distance / ATR,0.4,3934,0.520338773,0.512963904
+eth,5,low,Distance / ATR,0.6,9726,0.709280959,0.724141476
+eth,5,low,Distance / ATR,0.8,6875,0.878538218,0.921163636
+eth,5,low,+ volatility,0,264,0.127657687,0.189393939
+eth,5,low,+ volatility,0.2,1265,0.319260473,0.366798419
+eth,5,low,+ volatility,0.4,3887,0.513367759,0.53357345
+eth,5,low,+ volatility,0.6,7416,0.708188598,0.70671521
+eth,5,low,+ volatility,0.8,8753,0.899941435,0.900834
+eth,5,low,+ ratio only,0,42,0.138189807,0.142857143
+eth,5,low,+ ratio only,0.2,778,0.342795712,0.296915167
+eth,5,low,+ ratio only,0.4,4188,0.519200807,0.505969436
+eth,5,low,+ ratio only,0.6,9870,0.708587901,0.727760892
+eth,5,low,+ ratio only,0.8,6707,0.885489642,0.920679887
+eth,5,low,+ range regime,0,93,0.140544448,0.129032258
+eth,5,low,+ range regime,0.2,1164,0.326644813,0.329896907
+eth,5,low,+ range regime,0.4,4297,0.5117197,0.528973703
+eth,5,low,+ range regime,0.6,7417,0.706506463,0.710529864
+eth,5,low,+ range regime,0.8,8614,0.900352919,0.902600418
+eth,5,low,+ candle body,0,109,0.147266451,0.137614679
+eth,5,low,+ candle body,0.2,1180,0.326894575,0.33559322
+eth,5,low,+ candle body,0.4,4205,0.51332136,0.527942925
+eth,5,low,+ candle body,0.6,7524,0.70695492,0.709861776
+eth,5,low,+ candle body,0.8,8567,0.899920854,0.903700245
+early,15,high,Training rate,0.8,20145,0.846582161,0.830776868
+early,15,high,Distance / ATR,0,30,0.148876541,0.133333333
+early,15,high,Distance / ATR,0.2,189,0.325768883,0.37037037
+early,15,high,Distance / ATR,0.4,939,0.528051274,0.558040469
+early,15,high,Distance / ATR,0.6,5484,0.725080939,0.710612691
+early,15,high,Distance / ATR,0.8,13503,0.907922935,0.906539288
+early,15,high,+ volatility,0,24,0.131008039,0.208333333
+early,15,high,+ volatility,0.2,152,0.334573891,0.361842105
+early,15,high,+ volatility,0.4,1070,0.532735651,0.552336449
+early,15,high,+ volatility,0.6,5518,0.722132999,0.712758246
+early,15,high,+ volatility,0.8,13381,0.913139091,0.908153352
+early,15,high,+ ratio only,0,7,0.161227555,0.142857143
+early,15,high,+ ratio only,0.2,94,0.327426756,0.340425532
+early,15,high,+ ratio only,0.4,923,0.527851885,0.524377031
+early,15,high,+ ratio only,0.6,5670,0.721737683,0.708112875
+early,15,high,+ ratio only,0.8,13451,0.906912493,0.907293138
+early,15,high,+ range regime,0,13,0.134956969,0.0769230769
+early,15,high,+ range regime,0.2,96,0.330971508,0.28125
+early,15,high,+ range regime,0.4,1001,0.536102791,0.539460539
+early,15,high,+ range regime,0.6,5729,0.721328905,0.713737127
+early,15,high,+ range regime,0.8,13306,0.91220507,0.907785961
+early,15,high,+ candle body,0,13,0.137855078,0.153846154
+early,15,high,+ candle body,0.2,86,0.332482537,0.313953488
+early,15,high,+ candle body,0.4,947,0.537010118,0.526927138
+early,15,high,+ candle body,0.6,5810,0.724750279,0.711359725
+early,15,high,+ candle body,0.8,13289,0.912267251,0.908646249
+review,15,high,Training rate,0.8,20145,0.846582161,0.829833706
+review,15,high,Distance / ATR,0,2,0.136204202,0
+review,15,high,Distance / ATR,0.2,77,0.337766673,0.337662338
+review,15,high,Distance / ATR,0.4,667,0.536707215,0.524737631
+review,15,high,Distance / ATR,0.6,6188,0.729972413,0.713154493
+review,15,high,Distance / ATR,0.8,13211,0.889240495,0.90288396
+review,15,high,+ volatility,0,15,0.148822392,0.133333333
+review,15,high,+ volatility,0.2,149,0.328110062,0.422818792
+review,15,high,+ volatility,0.4,1045,0.528656888,0.571291866
+review,15,high,+ volatility,0.6,6155,0.722814262,0.726726239
+review,15,high,+ volatility,0.8,12781,0.902082427,0.906188874
+review,15,high,+ ratio only,0,1,0.154284402,0
+review,15,high,+ ratio only,0.2,25,0.357658244,0.2
+review,15,high,+ ratio only,0.4,608,0.543271694,0.516447368
+review,15,high,+ ratio only,0.6,6389,0.727716108,0.712474566
+review,15,high,+ ratio only,0.8,13122,0.88955647,0.902758726
+review,15,high,+ range regime,0,3,0.140928464,0
+review,15,high,+ range regime,0.2,89,0.335923696,0.348314607
+review,15,high,+ range regime,0.4,1005,0.539685325,0.556218905
+review,15,high,+ range regime,0.6,6441,0.72267744,0.72892408
+review,15,high,+ range regime,0.8,12607,0.901267902,0.906797811
+review,15,high,+ candle body,0,2,0.111079139,0
+review,15,high,+ candle body,0.2,74,0.331124811,0.337837838
+review,15,high,+ candle body,0.4,873,0.536994176,0.5395189
+review,15,high,+ candle body,0.6,6515,0.724277835,0.726630852
+review,15,high,+ candle body,0.8,12681,0.901153573,0.905843388
+fresh,15,high,Training rate,0.8,1425,0.846582161,0.832280702
+fresh,15,high,Distance / ATR,0,2,0.0726978063,0
+fresh,15,high,Distance / ATR,0.2,13,0.356514886,0.230769231
+fresh,15,high,Distance / ATR,0.4,54,0.512059921,0.62962963
+fresh,15,high,Distance / ATR,0.6,383,0.730473406,0.694516971
+fresh,15,high,Distance / ATR,0.8,973,0.897750427,0.907502569
+fresh,15,high,+ volatility,0,2,0.0244245266,0
+fresh,15,high,+ volatility,0.2,22,0.336957544,0.409090909
+fresh,15,high,+ volatility,0.4,61,0.522233458,0.590163934
+fresh,15,high,+ volatility,0.6,385,0.728837853,0.709090909
+fresh,15,high,+ volatility,0.8,955,0.905644395,0.908900524
+fresh,15,high,+ ratio only,0,2,0.120650895,0
+fresh,15,high,+ ratio only,0.2,2,0.383786717,0
+fresh,15,high,+ ratio only,0.4,56,0.516543357,0.535714286
+fresh,15,high,+ ratio only,0.6,403,0.730330393,0.699751861
+fresh,15,high,+ ratio only,0.8,962,0.896729453,0.908523909
+fresh,15,high,+ range regime,0,2,0.0548998889,0
+fresh,15,high,+ range regime,0.2,10,0.355454371,0.3
+fresh,15,high,+ range regime,0.4,67,0.519020479,0.567164179
+fresh,15,high,+ range regime,0.6,399,0.730019081,0.714285714
+fresh,15,high,+ range regime,0.8,947,0.903829962,0.90813094
+fresh,15,high,+ candle body,0,2,0.0524377828,0
+fresh,15,high,+ candle body,0.2,6,0.35073594,0.166666667
+fresh,15,high,+ candle body,0.4,65,0.51575163,0.584615385
+fresh,15,high,+ candle body,0.6,411,0.733639866,0.705596107
+fresh,15,high,+ candle body,0.8,941,0.903984789,0.910733262
+eth,15,high,Training rate,0.8,21585,0.846582161,0.833634468
+eth,15,high,Distance / ATR,0,8,0.129423511,0.25
+eth,15,high,Distance / ATR,0.2,70,0.329041087,0.271428571
+eth,15,high,Distance / ATR,0.4,708,0.53574662,0.514124294
+eth,15,high,Distance / ATR,0.6,6321,0.732536162,0.721721247
+eth,15,high,Distance / ATR,0.8,14478,0.885448933,0.901160381
+eth,15,high,+ volatility,0,27,0.129587771,0.111111111
+eth,15,high,+ volatility,0.2,156,0.324524581,0.448717949
+eth,15,high,+ volatility,0.4,1103,0.526582035,0.545784225
+eth,15,high,+ volatility,0.6,6390,0.725000197,0.74084507
+eth,15,high,+ volatility,0.8,13909,0.900054224,0.904809835
+eth,15,high,+ ratio only,0,3,0.127963834,0
+eth,15,high,+ ratio only,0.2,26,0.326648414,0.115384615
+eth,15,high,+ ratio only,0.4,622,0.544860265,0.493569132
+eth,15,high,+ ratio only,0.6,6564,0.730249708,0.720901889
+eth,15,high,+ ratio only,0.8,14370,0.886003794,0.901322199
+eth,15,high,+ range regime,0,8,0.112482328,0.25
+eth,15,high,+ range regime,0.2,91,0.328287085,0.318681319
+eth,15,high,+ range regime,0.4,1005,0.535214127,0.536318408
+eth,15,high,+ range regime,0.6,6796,0.724099354,0.742495586
+eth,15,high,+ range regime,0.8,13685,0.899024459,0.904493972
+eth,15,high,+ candle body,0,8,0.111662395,0.25
+eth,15,high,+ candle body,0.2,69,0.321408952,0.275362319
+eth,15,high,+ candle body,0.4,916,0.534346605,0.527292576
+eth,15,high,+ candle body,0.6,6807,0.725539429,0.739385926
+eth,15,high,+ candle body,0.8,13785,0.899076646,0.903663402
+early,15,low,Training rate,0.8,20145,0.844648955,0.847406304
+early,15,low,Distance / ATR,0,20,0.165610928,0.45
+early,15,low,Distance / ATR,0.2,169,0.328665706,0.431952663
+early,15,low,Distance / ATR,0.4,931,0.525848705,0.581095596
+early,15,low,Distance / ATR,0.6,5445,0.724515621,0.724334252
+early,15,low,Distance / ATR,0.8,13580,0.909716105,0.920765832
+early,15,low,+ volatility,0,20,0.144991052,0.25
+early,15,low,+ volatility,0.2,155,0.335506912,0.380645161
+early,15,low,+ volatility,0.4,1065,0.528609998,0.607511737
+early,15,low,+ volatility,0.6,5411,0.721988949,0.723895768
+early,15,low,+ volatility,0.8,13494,0.916756706,0.922113532
+early,15,low,+ ratio only,0,2,0.187567028,0.5
+early,15,low,+ ratio only,0.2,91,0.329024156,0.373626374
+early,15,low,+ ratio only,0.4,913,0.533056366,0.562979189
+early,15,low,+ ratio only,0.6,5604,0.723926483,0.724125625
+early,15,low,+ ratio only,0.8,13535,0.908644928,0.920871814
+early,15,low,+ range regime,0,6,0.1543201,0.166666667
+early,15,low,+ range regime,0.2,106,0.338195631,0.377358491
+early,15,low,+ range regime,0.4,974,0.530823576,0.578028747
+early,15,low,+ range regime,0.6,5667,0.721936646,0.725780836
+early,15,low,+ range regime,0.8,13392,0.91638128,0.922491039
+early,15,low,+ candle body,0,6,0.160198165,0.166666667
+early,15,low,+ candle body,0.2,83,0.336653852,0.337349398
+early,15,low,+ candle body,0.4,947,0.529496907,0.581837381
+early,15,low,+ candle body,0.6,5730,0.722808995,0.722164049
+early,15,low,+ candle body,0.8,13379,0.916700496,0.923312654
+review,15,low,Training rate,0.8,20145,0.844648955,0.840258129
+review,15,low,Distance / ATR,0,8,0.139775424,0.125
+review,15,low,Distance / ATR,0.2,84,0.338844652,0.321428571
+review,15,low,Distance / ATR,0.4,660,0.537928127,0.548484848
+review,15,low,Distance / ATR,0.6,5849,0.730938746,0.727645751
+review,15,low,Distance / ATR,0.8,13544,0.892658228,0.906748376
+review,15,low,+ volatility,0,25,0.132332354,0.36
+review,15,low,+ volatility,0.2,177,0.326173869,0.389830508
+review,15,low,+ volatility,0.4,966,0.528863671,0.564182195
+review,15,low,+ volatility,0.6,5544,0.723746657,0.739177489
+review,15,low,+ volatility,0.8,13433,0.908607648,0.908657783
+review,15,low,+ ratio only,0,4,0.174187979,0
+review,15,low,+ ratio only,0.2,29,0.335948425,0.379310345
+review,15,low,+ ratio only,0.4,590,0.542555607,0.518644068
+review,15,low,+ ratio only,0.6,6014,0.730164092,0.725640173
+review,15,low,+ ratio only,0.8,13508,0.893511397,0.906573882
+review,15,low,+ range regime,0,8,0.137411839,0.125
+review,15,low,+ range regime,0.2,112,0.334138377,0.366071429
+review,15,low,+ range regime,0.4,943,0.532559059,0.554612937
+review,15,low,+ range regime,0.6,5805,0.725557333,0.737295435
+review,15,low,+ range regime,0.8,13277,0.909158534,0.909994728
+review,15,low,+ candle body,0,7,0.13347137,0
+review,15,low,+ candle body,0.2,109,0.337698496,0.376146789
+review,15,low,+ candle body,0.4,874,0.529001374,0.561784897
+review,15,low,+ candle body,0.6,5773,0.726657138,0.733414169
+review,15,low,+ candle body,0.8,13382,0.908419088,0.908758033
+fresh,15,low,Training rate,0.8,1425,0.844648955,0.821052632
+fresh,15,low,Distance / ATR,0,3,0.13612317,0
+fresh,15,low,Distance / ATR,0.2,12,0.322763404,0.0833333333
+fresh,15,low,Distance / ATR,0.4,62,0.533939584,0.661290323
+fresh,15,low,Distance / ATR,0.6,383,0.729086966,0.652741514
+fresh,15,low,Distance / ATR,0.8,965,0.901416535,0.90984456
+fresh,15,low,+ volatility,0,8,0.121060053,0
+fresh,15,low,+ volatility,0.2,11,0.33018751,0.454545455
+fresh,15,low,+ volatility,0.4,64,0.525952343,0.609375
+fresh,15,low,+ volatility,0.6,366,0.721639399,0.655737705
+fresh,15,low,+ volatility,0.8,976,0.911124623,0.907786885
+fresh,15,low,+ ratio only,0,2,0.162948998,0
+fresh,15,low,+ ratio only,0.2,6,0.329288446,0
+fresh,15,low,+ ratio only,0.4,59,0.5411696,0.627118644
+fresh,15,low,+ ratio only,0.6,400,0.729792206,0.655
+fresh,15,low,+ ratio only,0.8,958,0.900426988,0.909185804
+fresh,15,low,+ range regime,0,3,0.131377199,0
+fresh,15,low,+ range regime,0.2,9,0.292413558,0
+fresh,15,low,+ range regime,0.4,65,0.532851273,0.615384615
+fresh,15,low,+ range regime,0.6,383,0.725836556,0.660574413
+fresh,15,low,+ range regime,0.8,965,0.911482436,0.90880829
+fresh,15,low,+ candle body,0,2,0.100182172,0
+fresh,15,low,+ candle body,0.2,11,0.305169122,0.0909090909
+fresh,15,low,+ candle body,0.4,60,0.531550722,0.633333333
+fresh,15,low,+ candle body,0.6,378,0.723530307,0.661375661
+fresh,15,low,+ candle body,0.8,974,0.910170484,0.904517454
+eth,15,low,Training rate,0.8,21585,0.844648955,0.841834607
+eth,15,low,Distance / ATR,0,12,0.144891088,0.0833333333
+eth,15,low,Distance / ATR,0.2,66,0.324614437,0.333333333
+eth,15,low,Distance / ATR,0.4,680,0.535756633,0.552941176
+eth,15,low,Distance / ATR,0.6,6256,0.732429183,0.729379795
+eth,15,low,Distance / ATR,0.8,14571,0.887754053,0.906526663
+eth,15,low,+ volatility,0,36,0.122123913,0.305555556
+eth,15,low,+ volatility,0.2,173,0.328758414,0.387283237
+eth,15,low,+ volatility,0.4,1067,0.526391704,0.597000937
+eth,15,low,+ volatility,0.6,6029,0.723220562,0.741748217
+eth,15,low,+ volatility,0.8,14280,0.905641191,0.909243697
+eth,15,low,+ ratio only,0,4,0.144801165,0
+eth,15,low,+ ratio only,0.2,35,0.320932842,0.342857143
+eth,15,low,+ ratio only,0.4,578,0.545962926,0.531141869
+eth,15,low,+ ratio only,0.6,6434,0.731851441,0.727074915
+eth,15,low,+ ratio only,0.8,14534,0.888825678,0.906426311
+eth,15,low,+ range regime,0,12,0.137378688,0.0833333333
+eth,15,low,+ range regime,0.2,111,0.332566062,0.351351351
+eth,15,low,+ range regime,0.4,1036,0.532727471,0.579150579
+eth,15,low,+ range regime,0.6,6283,0.724299974,0.741843069
+eth,15,low,+ range regime,0.8,14143,0.90615739,0.909990808
+eth,15,low,+ candle body,0,11,0.13703449,0.0909090909
+eth,15,low,+ candle body,0.2,101,0.334484493,0.366336634
+eth,15,low,+ candle body,0.4,963,0.528469682,0.573208723
+eth,15,low,+ candle body,0.6,6285,0.725316852,0.740015911
+eth,15,low,+ candle body,0.8,14225,0.90565953,0.908963093

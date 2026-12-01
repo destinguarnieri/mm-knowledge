@@ -32,6 +32,53 @@ Purpose: capture potentially valuable trading ideas without interrupting funded 
 - **Observation:** assuming ascending ranks, buys persistently low-ranked volatility-adjusted losers and shorts high-ranked winners. Average ranks first, then negate; do not average raw ratios before ranking.
 - **Pickup:** confirm log-return and volatility definitions, rank direction/ties, rolling warmup/NaN rules, universe, timeframe, and causal execution timing. Windows count bars, not necessarily days. Source: user-provided expression; operator implementation not supplied.
 
+### AI-20261124-01 — Aggregated taker flow
+
+- **Captured:** 2026-11-24
+- **Status:** inbox; untested
+- **Observation:** Aggregated taker flow across venues, shown over 1m, 5m, 15m, and 1h windows, with a 1h breakdown by USD order size. Saved for later consideration at Destin's request.
+- **Screenshot detail:** “ALL VENUES” taker-flow readouts: 1m 39%, 5m 47%, 15m 41%, 1h 41%. Order-size share of volume: <25K 28%, 25K–100K 24%, 100K–500K 25%, ≥500K 23%.
+- **Source context:** User-provided screenshot; asset, source platform, venue coverage, and the exact definition of the taker-flow percentages are unspecified.
+- **Evidence:** Original screenshot preserved below.
+
+![Aggregated taker flow across all venues and 1h order-size volume shares](../../../../raw/research/alpha-inbox/2026-11-24-aggregated-taker-flow.png)
+
+### AI-20261125-01 — Residual momentum
+
+- **Captured:** 2026-11-25
+- **Status:** inbox; untested
+- **Observation:** Rank the top 25 Hyperliquid perpetuals on residual momentum every Monday. Regress each coin’s daily returns on BTC over 60 days, strip out the beta, sum what remains over 15 days, and divide by 30-day volatility.
+- **Trade expression:** Long the top fifth only (5 of 25).
+- **Timing constraint:** The ranking reads only daily closes from before entry.
+- **Source:** Destin's idea supplied in chat.
+- **Pickup:** Define how the top 25 are selected, regression/intercept and residual construction, whether volatility uses raw or residual returns, and Monday entry time/timezone, weighting, and exit rules before testing.
+
+### AI-20261125-02 — Trade intensity
+
+- **Captured:** 2026-11-25
+- **Status:** inbox; untested
+- **Observation:** Estimates how traded volume varies with distance from the midprice. Listens to order-book trade events, matches each trade to the latest recorded midprice strictly before it, and groups traded amounts by absolute price distance over a rolling sample buffer (default 30 populated timestamp buckets). Fits `volume(distance) = alpha * exp(-kappa * distance)`: alpha sets the fitted volume level at zero distance; kappa controls how quickly it falls with distance. Outputs both parameters and retains the previous values when fitting fails.
+- **Interpretation:** A volume-versus-distance feature that could inform quoting research. This implementation pools both sides and fits summed trade amounts, without normalizing by elapsed time; it does not directly measure trades per second or provide a directional trading rule.
+- **Documentation:** [QuantPyLib intensity](https://quantpylib.hangukquant.com/hft/stats/?h=intensity#quantpylib.hft.stats.intensity), signature `intensity(lob_timestamps, lob_mids, trades, alpha_0=0, kappa_0=0)`. The description supplied by Destin uses historical LOB timestamps, midprices, and trades to fit `A = alpha * exp(-kappa * delta)`, where A is trade amount, alpha is scale, kappa is decay rate, and delta is distance from midprice. It associates larger kappa with higher liquidity and tighter spreads; retain this as the source's interpretation, not a validated trading claim.
+- **Source:** Destin supplied the documentation-to-code reference: [Hummingbot trading_intensity.pyx at commit f111d1c](https://github.com/hummingbot/hummingbot/blob/f111d1c90de9189ee4e2de3f7e7c56d8f6f2b1cf/hummingbot/strategy/__utils__/trailing_indicators/trading_intensity.pyx#L28). The saved implementation is Cython (`cdef`/`cimport`, C++ build directives) with Hummingbot dependencies; QuantPyLib's function signature is separate from this event-driven class interface. Original paste, including its title, preserved unchanged as text.
+- **File:** [Trade intensity source](../../../../raw/research/alpha-inbox/2026-11-25-trade-intensity-source.txt).
+
+### AI-20261129-01 — Orderbook breakout
+
+- **Status:** Untested observation
+- **Observation:** For much of the 5-minute chart, green bids sat just below price and red asks just above it. When price broke below the green band, it snapped lower in one large candle. The next several candles traded below the old band.
+- **Trade idea:** Look for an aggressive entry in the direction of the break as price leaves the band. The screenshot shows the short side.
+
+![Five-minute order book heatmap showing price breaking below the green bid band](../../../../raw/research/alpha-inbox/2026-11-29-orderbook-breakout.png)
+
+### AI-20261129-02 — VD divergence
+
+- **Status:** Untested hypothesis
+- **Observation:** Volume delta (VD) is buyer-initiated volume minus seller-initiated volume within one candle. Divergence occurs when that candle closes red with positive VD or green with negative VD.
+- **Prediction:** This disagreement on a completed candle predicts the next candle’s return. Whether that return tends to follow the sign of VD or the direction of the price candle is open.
+
+![Hyperliquid Delta Volume histogram showing per-candle VD](../../../../raw/research/alpha-inbox/2026-11-29-vd-divergence.png)
+
 ### AI-YYYYMMDD-01 — Short descriptive name
 
 - **Captured:** YYYY-MM-DD

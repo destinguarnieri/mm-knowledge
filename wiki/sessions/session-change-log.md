@@ -2,21 +2,125 @@
 
 Historical record, not an active agenda. The 2026-10-06 research reset remains in force. This compact digest routes to durable evidence; [the full pre-compaction log](../../archive/history-compaction-2026-11-23/session-change-log.md) preserves every original entry, run ID, and verification caveat.
 
+## 2026-12-01 — Stateful Custom ADX backtest signal
+
+The standalone ADX strategy now preserves its raw signal history across rolling candle windows. See [[engineering/bounded-ema-history#Stateful Custom ADX backtest signal — 2026-12-01|implementation and parity checks]].
+
+## 2026-12-01 — Opposite Bid trend execution controls
+
+Moved inventory targeting, profit buffer and accumulation/distribution fractions into Trade Config and enabled the static example’s pyramid and average-entry rules in both trend modes. Older run settings load in the new fields. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Implementation status|strategy notes]].
+
 ## 2026-12-01 — Research journal implemented
 
 Built the approved [[projects/research-journal|research journal v1]] with highlights, immutable history, versioned/idempotent writes, evidence links and MCP/UI access. Verified with disposable PostgreSQL, MCP tests and mocked browser workflows. Subsequently applied the explicitly authorized Alembic migration to local `localhost:5432/app`; verified revision, tables, triggers and unique constraints read-only. No services were restarted; Destin will restart Codex after another task finishes. Existing studies are unchanged.
 
-## 2026-12-01 — Stateful Custom ADX backtest signal
+## 2026-12-01 — Shared regression slope repaired
 
-The standalone ADX strategy now preserves its raw signal history across rolling candle windows. See [[engineering/bounded-ema-history#Stateful Custom ADX backtest signal — 2026-12-01|implementation and parity checks]].
+Replaced the rolling TA-Lib calculation in log-price and signed slope. The original BTC EMA200/3 failure now matches centered least squares with either history length. The [[research/trading/next-candle-range/next-candle-range#Dual ATR inputs, slope fit and acceleration|archived fit audit]] records the eight-speed verification.
+
+## 2026-12-01 — Static and Dynamic Opposite Bid workflows
+
+Separated controlled execution replays from market-driven signal runs and recorded the ETH timeframe observations. The existing trend overlay keeps its matched-strategy benchmark. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Static]] and [[research/trading/opposite_bid_trend/opposite-bid-trend#Dynamic]].
+
+## 2026-11-30 — Standalone vault dashboard built
+
+Built and browser-verified [[projects/mm-vaults|MM Vaults]] with directory-wide dollar metrics and sampled drawdowns for 9,480 HyperCore vaults. Recorded the alpha research and direct proprietary allocation objectives, six-month coverage findings, and independent verification of a competing allocator’s holdings.
+
+## 2026-11-30 — Range drift clarified
+
+Recorded the [[research/trading/next-candle-range/next-candle-range#Drift of the highs and lows over time|endpoint trajectory question]] after the midpoint review. Added the provisional [[research/trading/next-candle-range/body-and-range-edge-paths|candle body, range ratio and edge paths]] study with a BTC day and ETH replication, a geometric control and a fixed-level probability update. Recorded the [[research/trading/next-candle-range/next-candle-range#Realized range drift in BPS|two midpoint measurements]] with a verified BTC candle where their signs differ. Scored the [[research/trading/next-candle-range/next-candle-range#Slope inputs for midpoint-to-midpoint drift|close, HL2 and HLC3 slope inputs]] on the same next-midpoint target. Added the [[research/trading/next-candle-range/next-candle-range#Close location and the next midpoint|interactive close-location review]] with two-observation raw and VWAP slopes.
+
+## 2026-11-30 — Dual ATR and slope fit evaluated
+
+Saved the [[research/trading/next-candle-range/next-candle-range#Dual ATR inputs, slope fit and acceleration|dual ATR and slope-fit study]] with a numerical reproduction, lag profile and matched acceleration / multiple-speed forecasts. Marked `lr_slope` with a FIXME and recorded the acceptance check for the pending repair.
+
+## 2026-11-30 — Approved BTC 1m band scored
+
+Saved the [[research/trading/next-candle-range/next-candle-range#Approved BTC 1m band results · 2026-11-30|approved BTC 1m band results]], including matched-width slope tests, three fitted model comparisons and coverage after small and large candles.
+
+## 2026-11-30 — ATR range definition
+
+Updated the default band to close ± one ATR (two ATRs wide) for ATR(1) and Wilder ATR(14). Saved the [[research/trading/next-candle-range/next-candle-range#BTC 1m ATR chart review|matched chart and replay]].
+
+## 2026-11-30 — BTC 1m endpoint pilot completed
+
+Saved the forecast comparison, quantile coverage and candle overlay in the [[research/trading/next-candle-range/next-candle-range#BTC 1m pilot · 2026-11-30|next-candle range study]].
+
+## 2026-11-30 — Next-candle range forecast framed
+
+Opened the [[research/trading/next-candle-range/next-candle-range|next-candle range study]] with current close as primary anchor and slope comparisons ahead of longer horizons.
+
+## 2026-11-29 — Chronicle Queue added to infrastructure review
+
+Added the eighth reference and linked it from Yenwood’s step 9 in the [[projects/open-source-infrastructure|trading infrastructure review]].
+
+## 2026-11-29 — Infrastructure inventory complete
+
+Added LiquidityMapperFast to the [[projects/open-source-infrastructure|trading infrastructure review]] for terminal charting and potential alpha inputs. All seven items are captured for deeper review.
+
+## 2026-11-29 — Passivbot strategy candidates
+
+Added two Passivbot strategies and the v8.1.0 default sizing behavior to the [[projects/open-source-infrastructure|trading infrastructure review]].
+
+## 2026-11-29 — Tread.fi execution configuration
+
+Added Tread.fi’s documented OEMS settings as a design reference in the [[projects/open-source-infrastructure|trading infrastructure review]].
+
+## 2026-11-29 — Bullet XYZ Rust market maker
+
+Added Bullet’s live implementation alongside Yenwood in the [[projects/open-source-infrastructure|trading infrastructure review]], with source pointers for quote pricing and replacement.
+
+## 2026-11-29 — Yenwood HFT tutorial
+
+Added Yenwood’s tutorial to the [[projects/open-source-infrastructure|trading infrastructure review]] as a step-by-step engineering reference. Destin wants all 15 practices compared with MM. QuantPyLib is a candidate for step 14, building the simulator.
+
+## 2026-11-28 — Trading infrastructure review
+
+Destin chose to capture all candidates at a high level before reviewing each in depth. The [[projects/open-source-infrastructure|trading infrastructure review]] records 0xArchive’s Rust engine as a reference or potential fork. Its commercial data service is optional. QuantPyLib joins the list as a paid-source HFT and portfolio simulation reference.
+
+## 2026-11-28 — EMA slope study parked
+
+Filed the visual window comparison in the [[research/trading/ema-slope/ema-slope|EMA slope study]]. Vanilla EMAC 10/200 is the active production-candidate track.
+
+## 2026-11-28 — ETH slope retreat comparison
+
+Saved five matched ETH 4H controls and variants. Destin parked 90 as a retreat threshold and retained 85 as a candidate. November supplied the first armed move in the two-asset comparison that ended the sample without reaching 94. See [[research/trading/emac-cross-10-200/emac-cross-10-200#From plain EMAC to slope-based profit capture — 2026-11-28]].
+
+## 2026-11-28 — Compressed slope threshold and research history
+
+Saved the matched BTC 4H sensitivity replay and the six-way comparison isolating trim schedule and retreat behavior, identified the retreat plus lockout in two episodes, and consolidated the experimental sequence, including the superseded chart and untested branches. See [[research/trading/emac-cross-10-200/emac-cross-10-200#From plain EMAC to slope-based profit capture — 2026-11-28]].
+
+## 2026-11-28 — First plain EMAC slope exit replay
+
+Registered the dedicated backtest identity and saved a parity control and favorable-extreme exit replay. See [[research/trading/emac-cross-10-200/emac-cross-10-200#BTC 4H first full exit at a favorable slope extreme — 2026-11-28]].
+
+## 2026-11-28 — BTC 15m extended-window result and reversal diagnostics
+
+Saved the authorized frozen 34,752-candle run online with full artifacts. Short-window performance did not persist; price/MA cross diagnostics identify a descriptive reversal-loss association, not a validated exit rule. Recorded Destin's ratchet/invalidation discussion and preserved the baseline without changes. See [[research/trading/emac-cross-10-200/emac-cross-10-200#Longer window and cross-stat diagnostics — 2026-11-28]].
+
+## 2026-11-28 — Full accumulation retained, further work deferred
+
+Completed matched BTC/ETH controls and target-filling variants online with full artifacts. Results differed from UNI: higher return and Sharpe, with deeper drawdown. Recorded Destin's three-part profit-capture assessment and instruction to stop this branch for today; reversal/adaptive scale-out research remains possible v2 work. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Trend execution overlay]].
+
+## 2026-11-27 — Dedicated plain EMAC strategy
+
+Copied Example into `ema/emac_10_200.py` with independent registration and unchanged behavior/defaults. Fourteen offline registry checks and identity-normalized source comparison passed. Recorded the production objective, timeframe preference and separate trend/standalone execution pickup. No historical runs or live operations. See [[research/trading/emac-cross-10-200/emac-cross-10-200#Dedicated strategy and next comparison — 2026-11-27]].
 
 ## 2026-11-26 — First four labeled long intervals
 
 Committed standalone execution and its pyramid control in mm_v04 at `ccd6b92b`. Saved full flat/long replays, reconciled time at cap and fill-free stretches in all four boxes, and recorded the entry-age and last-fill-age hypotheses. Verified the effective fixed-clip setting in the browser. The PNG helper's signal-row limit is documented. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Standalone directional execution]].
 
+## 2026-11-26 — Line and arrow drawing tools
+
+Added chart-anchored Line and Arrow tools with local persistence, selection, Undo/Delete/Clear, and a fix for candle repainting during selection. Browser checks and TypeScript passed; uncommitted. See [[engineering/backtest-chart-panels#Line and arrow drawings — 2026-11-26]].
+
 ## 2026-11-26 — Autonomous side selection in production v1
 
 Clarified the production milestone, recorded the frozen probe-level idea and compared marginal scores with actual clip earnings. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Standalone directional execution]].
+
+## 2026-11-26 — Hide lower chart panels
+
+Added a persisted None preset that hides lower panes without clearing panel selections; restoring Normal/Compact brings back the same eight panels. Browser hide/reload/restore checks and TypeScript passed. Uncommitted follow-up to `7c29b5ba`. See [[engineering/backtest-chart-panels#Hide lower panels — 2026-11-26]].
 
 ## 2026-11-26 — Standalone execution experiment decisions
 
@@ -42,6 +146,17 @@ Destin distinguished a matched trend execution overlay from a standalone policy 
 
 Added persisted Normal/Compact sizing. Replaced the faulty fit-to-screen cap with exact 160px/80px lower panels and pinned the price chart while lower panels scroll, following Destin's eight-panel screenshot and scrolling constraint. Browser measurements verified both heights and pinned scrolling; Destin confirmed the behavior. Added outside-click dismissal for chart toolbar menus and verified inside/outside clicks and menu switching. TypeScript/whitespace checks passed. Implementation committed as `7c29b5ba`; not pushed. See [[engineering/backtest-chart-panels]].
 
+## 2026-11-25 — Closing inventory versus forecast target
+
+Added a post-execution gap signal and compared buffered and unbuffered UNI replays. Destin favored the February exit and wants to understand the preceding buildup. See [[research/trading/opposite_bid_trend/opposite-bid-trend#February distribution streak and flat inventory]].
+
+## 2026-11-25 — Forecast-sized Opposite Bid target
+
+Added opt-in forecast sizing with buffered risk trims and saved the matched UNI 4H comparison. Clarified the utility-derived target idea. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Forecast-sized target and reversal risk]].
+
+## 2026-11-25 — Opposite Bid inventory chart signal
+
+Added pre-decision inventory as a percent of the active cap and reconciled it on the UNI four-hour fixed-fraction replay. See [[research/trading/opposite_bid_trend/opposite-bid-trend#UNI fixed-fraction replay]].
 
 ## 2026-11-24 — Sizing verified through MCP and committed
 

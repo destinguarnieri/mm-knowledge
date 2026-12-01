@@ -15,3 +15,17 @@ Verification: in-app browser measurements with the eight panels from Destin's sc
 ## Toolbar dismissal — 2026-11-25
 
 Draw, Indicators, and Panels use one toolbar-scoped document pointer listener to close open details menus on outside clicks, including switching to another menu. Clicks inside a menu keep it open. Native Candles/Indicators select controls retain browser dismissal behavior. Verified inside clicks, outside clicks, and switching menus in the in-app browser; TypeScript and whitespace checks passed. Destin separately confirmed the pinned-price/lower-panel scrolling behavior above as perfect.
+
+## Hide lower panels — 2026-11-26
+
+Added None beside Normal and Compact. None hides all lower panes (including optional volume/trade count) and the signal-settings footer, allowing price to fill the chart. It preserves the selected panel IDs, their order, colors, and volume preference. Switching back to Normal/Compact restores the selection at 160/80px. None persists under the existing `btPaneSize:v1` key. The old bulk None action is now labelled Clear selection to distinguish clearing checkbox preferences from temporarily hiding panes. Entering/leaving None rebuilds the chart like other pane-layout changes; Normal/Compact size switches still update the existing chart.
+
+Verified in the in-app browser: None leaves only the price pane and time axis; it persists across reload; Normal restores the same eight selected panes at 160px and Compact at 80px. TypeScript and whitespace checks passed. This follow-up is uncommitted.
+
+## Line and arrow drawings — 2026-11-26
+
+The Draw menu now includes Line and Arrow. Drag on the price pane to create a segment, click it with the matching tool active to select it, and use Delete/Backspace or the menu Delete action to remove it. Undo removes the latest drawing of the active type; Clear removes that type. Escape cancels a draft or selection. Endpoints are stored as chart time/price coordinates, so drawings follow the chart view. The arrowhead points toward the drag endpoint.
+
+`ChartLineDrawing.ts` renders both types as a series primitive. Browser storage `btChartLines:v1:<asset_id>:<tf_sec>` retains up to 200 drawings per market/timeframe, with validation on load. Primitive changes also refresh time-scale views to prevent the installed chart library from leaving the candle canvas blank during selection.
+
+Verified line and arrow creation, reload persistence, selection, arrow Undo, and keyboard deletion in the in-app browser. Test drawings were removed and Draw returned to None. Frontend TypeScript passed. Changes remain uncommitted.

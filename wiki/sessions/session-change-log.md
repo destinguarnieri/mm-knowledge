@@ -2,6 +2,10 @@
 
 Historical record, not an active agenda. The 2026-10-06 research reset remains in force. This compact digest routes to durable evidence; [the full pre-compaction log](../../archive/history-compaction-2026-11-23/session-change-log.md) preserves every original entry, run ID, and verification caveat.
 
+## 2026-12-01 — Stateful Custom ADX backtest signal
+
+The standalone ADX strategy now preserves its raw signal history across rolling candle windows. See [[engineering/bounded-ema-history#Stateful Custom ADX backtest signal — 2026-12-01|implementation and parity checks]].
+
 ## 2026-11-26 — First four labeled long intervals
 
 Committed standalone execution and its pyramid control in mm_v04 at `ccd6b92b`. Saved full flat/long replays, reconciled time at cap and fill-free stretches in all four boxes, and recorded the entry-age and last-fill-age hypotheses. Verified the effective fixed-clip setting in the browser. The PNG helper's signal-row limit is documented. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Standalone directional execution]].

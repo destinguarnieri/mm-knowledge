@@ -309,6 +309,14 @@ Cloned the lightweight example into `backend/app/backtest/strategies/custom_adx.
 Custom ADX follow-up — 2026-11-17: strategy now computes S_A = signed_strength * agreement as processor input, superseding signed_strength alone. Output remains custom_adx_processed only, signal_version=2; no indicators/raw emission. Undefined zero-strength agreement is retained until shared signal processing. Eight offline strategy checks (including mixed-direction SMA/RMA) and scoped lint pass.
 
 
+### Stateful Custom ADX backtest signal — 2026-12-01
+
+The standalone `custom_adx` strategy seeds from its first candle window and advances directional movement and DX smoothing once per subsequent candle for each asset and timeframe. It retains the selected raw signal (`signed_strength` or `s_a`, default `s_a`) up to the effective engine window cap for shared signal processing. The strategy emits `custom_adx_processed` version 3. Opposite Bid Trend still uses the batch indicator.
+
+Each stream retains the previous high and low and two one-value Wilder smoothers. RMA output smoothing adds two one-value smoothers. SMA output smoothing keeps up to `smooth_length - 1` prior observations per directional leg between updates. The backtest engine supplies ordered, once-per-candle delivery.
+
+On synthetic full-engine replays with 400/400 periods, 801 warmup bars and a 252-bar min-max lookback, all 2,184 scored values matched scaling the uninterrupted batch series within 2.5e-13 for RMA signed strength and SMA S_A.
+
 ### Candle inventory ADX features and sizing — 2026-11-19
 
 Status: in progress

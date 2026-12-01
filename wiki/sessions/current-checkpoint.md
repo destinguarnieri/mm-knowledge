@@ -4,6 +4,10 @@ Status: in progress
 
 Compacted: 2026-11-23. These are the latest **recorded** states, not a fresh code/runtime audit or an instruction to resume every topic. Follow the current request; [[goals|Goals]] owns selected outcomes. Recheck code, branches, migrations, and ticket status before relying on older observations.
 
+## Research journal — 2026-12-01
+
+The [[projects/research-journal#Collaborator configuration authorized — 2026-12-01|research journal v1]] is live-verified after Destin's backend reload. MCP can read, append to and update browser-created items using the authorized journal collaborator setting; retry deduplication also passed. Both synthetic test items are done, blockers cleared, and the MCP runbook reflects the verified workflow. Existing Markdown research has not been migrated.
+
 ## Opposite Bid Trend — recorded 2026-11-26
 
 - **Overlay** Compare direct-sized Example with forecast-sized Opposite Bid on matched settings. The UNI 4H pair and its inventory-gap diagnostic are recorded in the strategy note.

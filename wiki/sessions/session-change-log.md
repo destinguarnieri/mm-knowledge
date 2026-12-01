@@ -2,6 +2,10 @@
 
 Historical record, not an active agenda. The 2026-10-06 research reset remains in force. This compact digest routes to durable evidence; [the full pre-compaction log](../../archive/history-compaction-2026-11-23/session-change-log.md) preserves every original entry, run ID, and verification caveat.
 
+## 2026-12-01 — Research journal implemented
+
+Built the approved [[projects/research-journal|research journal v1]] with highlights, immutable history, versioned/idempotent writes, evidence links and MCP/UI access. Verified with disposable PostgreSQL, MCP tests and mocked browser workflows. Subsequently applied the explicitly authorized Alembic migration to local `localhost:5432/app`; verified revision, tables, triggers and unique constraints read-only. No services were restarted; Destin will restart Codex after another task finishes. Existing studies are unchanged.
+
 ## 2026-12-01 — Stateful Custom ADX backtest signal
 
 The standalone ADX strategy now preserves its raw signal history across rolling candle windows. See [[engineering/bounded-ema-history#Stateful Custom ADX backtest signal — 2026-12-01|implementation and parity checks]].

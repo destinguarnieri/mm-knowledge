@@ -2,6 +2,8 @@
 
 Status: in progress
 
+Proposed next version: [[research-journal-v2|Research Journal v2 specification]].
+
 ## Approved scope — 2026-12-01
 
 Destin approved a research-only work journal, not an engineering task tracker. The

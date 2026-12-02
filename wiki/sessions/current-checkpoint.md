@@ -4,9 +4,11 @@ Status: in progress
 
 Compacted: 2026-11-23. These are the latest **recorded** states, not a fresh code/runtime audit or an instruction to resume every topic. Follow the current request; [[goals|Goals]] owns selected outcomes. Recheck code, branches, migrations, and ticket status before relying on older observations.
 
-## Research journal — 2026-12-01
+## Research journal — 2026-12-02
 
-The [[projects/research-journal#Collaborator configuration authorized — 2026-12-01|research journal v1]] is live-verified after Destin's backend reload. MCP can read, append to and update browser-created items using the authorized journal collaborator setting; retry deduplication also passed. Both synthetic test items are done, blockers cleared, and the MCP runbook reflects the verified workflow. Existing Markdown research has not been migrated.
+Entry Tags and Topics are live in the local application database at revision `aac92e4f680d`. The running frontend serves the label fields and filters. A fresh authenticated MCP connection listed the vocabulary and searched by topic across studies. An already-open Codex chat may still have the older tool catalog. Existing entries start with empty lists.
+
+The [[projects/research-journal-v2|v2 journal]] is rolled out on the local application database. The frontend serves v2 and authenticated MCP overview, history and exact search passed. The Opposite Bid pilot preview resolved all 39 saved-run references. Destin removed the dedicated adoption workflow. Agents can bring research over with the regular journal tools on request. The [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=b5b54962-5dc1-45f1-b141-08efe7dd1ef6) now contains the two Static findings “Flatline action labels, November 26” and “Underwater wait sensitivity and long labels”, copied from the raw experiment journal and verified by reading both entries back. Semantic indexing remains pending.
 
 ## MM Vaults — 2026-11-30
 

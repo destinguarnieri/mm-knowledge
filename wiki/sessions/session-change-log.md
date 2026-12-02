@@ -2,6 +2,12 @@
 
 Historical record, not an active agenda. The 2026-10-06 research reset remains in force. This compact digest routes to durable evidence; [the full pre-compaction log](../../archive/history-compaction-2026-11-23/session-change-log.md) preserves every original entry, run ID, and verification caveat.
 
+## 2026-12-02 — Research Journal v2 scope
+
+Destin added independent entry Tags and Topics for cross-study discovery and requested vocabulary lookup before agents introduce a new term. The local rollout applied revision `aac92e4f680d` and verified both JSONB columns and GIN indexes, the frontend components, and authenticated vocabulary and topic search through a fresh MCP connection.
+
+The [[projects/research-journal-v2|v2 spec]] puts searchable cloud-backed studies and complete agent retrieval first, followed by comparisons and focused charts. Adopted content is independent of the local wiki. Image storage is deferred. Both milestones then landed in the working tree. Disposable PostgreSQL and isolated browser checks covered the Opposite Bid adoption and evidence workflows. The local application database then advanced to `c931eb72da64` with both studies and all 12 events preserved. Live MCP reads and exact search passed. Destin then removed the dedicated adoption workflow in favor of agent-led transfers through normal journal tools. The [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=b5b54962-5dc1-45f1-b141-08efe7dd1ef6) now contains the two Static findings “Flatline action labels, November 26” and “Underwater wait sensitivity and long labels”, copied from the raw experiment journal and verified by reading both entries back.
+
 ## 2026-12-01 — Stateful Custom ADX backtest signal
 
 The standalone ADX strategy now preserves its raw signal history across rolling candle windows. See [[engineering/bounded-ema-history#Stateful Custom ADX backtest signal — 2026-12-01|implementation and parity checks]].

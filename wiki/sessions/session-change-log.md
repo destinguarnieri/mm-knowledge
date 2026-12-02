@@ -2,11 +2,19 @@
 
 Historical record, not an active agenda. The 2026-10-06 research reset remains in force. This compact digest routes to durable evidence; [the full pre-compaction log](../../archive/history-compaction-2026-11-23/session-change-log.md) preserves every original entry, run ID, and verification caveat.
 
+## 2026-12-02 — Journal schema and Opposite Bid transfer
+
+Destin approved the [[projects/research-journal-schema|current journal schema]] with typed related documents, comparisons, pins, finding reviews, and entry chart references. The local application database advanced to `8c0f61ac9375`. Disposable database checks exercised the populated migration and authenticated MCP workflows.
+
+The [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=e1aa4599-dfcf-575a-ac79-357e03d99823) was transferred using the regular journal tools and verified afterward. It contains 7 sections, 29 entries, 54 distinct saved-run IDs, 3 documents, 1 comparison, 1 focused chart, 4 finding reviews and 2 overview pins. The full source Markdown is one of the related documents. The [[research/trading/opposite_bid_trend/opposite-bid-trend|wiki source]] is historical.
+
 ## 2026-12-02 — Research Journal v2 scope
+
+The [[projects/research-journal-v2|journal]] now supports tags and topics on studies as well as individual entries. Agents can filter the study list directly and reuse vocabulary from either level.
 
 Destin added independent entry Tags and Topics for cross-study discovery and requested vocabulary lookup before agents introduce a new term. The local rollout applied revision `aac92e4f680d` and verified both JSONB columns and GIN indexes, the frontend components, and authenticated vocabulary and topic search through a fresh MCP connection.
 
-The [[projects/research-journal-v2|v2 spec]] puts searchable cloud-backed studies and complete agent retrieval first, followed by comparisons and focused charts. Adopted content is independent of the local wiki. Image storage is deferred. Both milestones then landed in the working tree. Disposable PostgreSQL and isolated browser checks covered the Opposite Bid adoption and evidence workflows. The local application database then advanced to `c931eb72da64` with both studies and all 12 events preserved. Live MCP reads and exact search passed. Destin then removed the dedicated adoption workflow in favor of agent-led transfers through normal journal tools. The [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=b5b54962-5dc1-45f1-b141-08efe7dd1ef6) now contains the two Static findings “Flatline action labels, November 26” and “Underwater wait sensitivity and long labels”, copied from the raw experiment journal and verified by reading both entries back.
+The [[projects/research-journal-v2|v2 spec]] puts searchable cloud-backed studies and complete agent retrieval first, followed by comparisons and focused charts. Adopted content is independent of the local wiki. Image storage is deferred. Both milestones then landed in the working tree. Disposable PostgreSQL and isolated browser checks covered the Opposite Bid adoption and evidence workflows. The local application database then advanced to `c931eb72da64` with both studies and all 12 events preserved. Live MCP reads and exact search passed. Destin then removed the dedicated adoption workflow in favor of agent-led transfers through normal journal tools. An earlier local pilot study (`b5b54962-5dc1-45f1-b141-08efe7dd1ef6`) held the two Static findings “Flatline action labels, November 26” and “Underwater wait sensitivity and long labels”, copied from the raw experiment journal and verified by reading both entries back.
 
 ## 2026-12-01 — Stateful Custom ADX backtest signal
 

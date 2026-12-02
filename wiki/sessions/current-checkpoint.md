@@ -6,9 +6,9 @@ Compacted: 2026-11-23. These are the latest **recorded** states, not a fresh cod
 
 ## Research journal — 2026-12-02
 
-Entry Tags and Topics are live in the local application database at revision `aac92e4f680d`. The running frontend serves the label fields and filters. A fresh authenticated MCP connection listed the vocabulary and searched by topic across studies. An already-open Codex chat may still have the older tool catalog. Existing entries start with empty lists.
+The local application database is on `8c0f61ac9375`. The [[projects/research-journal-schema|journal schema]], API, frontend and MCP support structured documents, comparisons, pins, finding reviews and focused charts.
 
-The [[projects/research-journal-v2|v2 journal]] is rolled out on the local application database. The frontend serves v2 and authenticated MCP overview, history and exact search passed. The Opposite Bid pilot preview resolved all 39 saved-run references. Destin removed the dedicated adoption workflow. Agents can bring research over with the regular journal tools on request. The [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=b5b54962-5dc1-45f1-b141-08efe7dd1ef6) now contains the two Static findings “Flatline action labels, November 26” and “Underwater wait sensitivity and long labels”, copied from the raw experiment journal and verified by reading both entries back. Semantic indexing remains pending.
+Resume Opposite Bid research in the [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=e1aa4599-dfcf-575a-ac79-357e03d99823). The verified transfer contains 7 sections, 29 entries, 54 distinct saved-run IDs, 3 documents, 1 comparison, 1 focused chart, 4 finding reviews and 2 overview pins. The [[research/trading/opposite_bid_trend/opposite-bid-trend|wiki note]] preserves the original source.
 
 ## MM Vaults — 2026-11-30
 

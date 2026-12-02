@@ -1,6 +1,8 @@
 # Opposite Bid Trend
 
-Status: in progress
+Status: superseded
+
+Historical source. The research was transferred to the [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=e1aa4599-dfcf-575a-ac79-357e03d99823) on December 2, 2026. Continue the study and update its findings in the journal. This note preserves the original narrative, saved-run references and caveats.
 
 Working name: Opposite Bid Trend (formerly Candle Inventory)
 
@@ -79,7 +81,7 @@ Four hand-labeled countertrend windows gave the strategy permission to go long o
 
 #### Raw experiment journal
 
-The [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=b5b54962-5dc1-45f1-b141-08efe7dd1ef6) holds the current journal copies of the flatline action labels and underwater wait sensitivity entries below.
+The [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=e1aa4599-dfcf-575a-ac79-357e03d99823) includes the flatline action labels and underwater wait sensitivity entries reproduced below.
 
 **BTC hourly static short, 2026-11-26.** Saved run `cebca99a-480e-42ea-af91-d1316f94d2b1` used a constant −1 signal on 240 Hyperliquid hourly BTC candles from November 5 through November 14, 2026 (UTC). It added 10% of cap per qualifying candle and took full profit exits, with equity compounding, 5 bps each in fees and slippage, and a 10 bps additional profit floor. The ten-day run had an annualized Sharpe of 8.94. From the retained closing positions, 26 inventory cycles returned to flat, with a median duration of 4 hours and a longest of 40 hours. One new short remained open on the final candle. This is a verified hourly reference for Destin’s lower-timeframe comparison.
 

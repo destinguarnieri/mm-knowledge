@@ -2,11 +2,15 @@
 
 Historical record, not an active agenda. The 2026-10-06 research reset remains in force. This compact digest routes to durable evidence; [the full pre-compaction log](../../archive/history-compaction-2026-11-23/session-change-log.md) preserves every original entry, run ID, and verification caveat.
 
+## 2026-12-03 — Opposite Bid study review
+
+Updated the study overview and Dynamic findings, added related-document summaries to section reads, and verified the [[projects/research-journal-v2|journal handoff]] against study version 43.
+
 ## 2026-12-02 — Journal schema and Opposite Bid transfer
 
 Destin approved the [[projects/research-journal-schema|current journal schema]] with typed related documents, comparisons, pins, finding reviews, and entry chart references. The local application database advanced to `8c0f61ac9375`. Disposable database checks exercised the populated migration and authenticated MCP workflows.
 
-The [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=e1aa4599-dfcf-575a-ac79-357e03d99823) was transferred using the regular journal tools and verified afterward. It contains 7 sections, 29 entries, 54 distinct saved-run IDs, 3 documents, 1 comparison, 1 focused chart, 4 finding reviews and 2 overview pins. The full source Markdown is one of the related documents. The [[research/trading/opposite_bid_trend/opposite-bid-trend|wiki source]] is historical.
+The [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=e1aa4599-dfcf-575a-ac79-357e03d99823) was transferred using the regular journal tools and verified afterward. After consolidation it contains two sections (Static and Dynamic), 29 entries, 54 distinct saved-run IDs, 8 documents, 1 comparison, 1 focused chart, 4 finding reviews and 2 overview pins. The full source Markdown is one of the related documents. The [[research/trading/opposite_bid_trend/opposite-bid-trend|wiki source]] is historical.
 
 ## 2026-12-02 — Research Journal v2 scope
 
@@ -16,9 +20,13 @@ Destin added independent entry Tags and Topics for cross-study discovery and req
 
 The [[projects/research-journal-v2|v2 spec]] puts searchable cloud-backed studies and complete agent retrieval first, followed by comparisons and focused charts. Adopted content is independent of the local wiki. Image storage is deferred. Both milestones then landed in the working tree. Disposable PostgreSQL and isolated browser checks covered the Opposite Bid adoption and evidence workflows. The local application database then advanced to `c931eb72da64` with both studies and all 12 events preserved. Live MCP reads and exact search passed. Destin then removed the dedicated adoption workflow in favor of agent-led transfers through normal journal tools. An earlier local pilot study (`b5b54962-5dc1-45f1-b141-08efe7dd1ef6`) held the two Static findings “Flatline action labels, November 26” and “Underwater wait sensitivity and long labels”, copied from the raw experiment journal and verified by reading both entries back.
 
+## 2026-12-01 — Custom ADX forecast volatility comparison
+
+Custom ADX now emits both forecasts and can trade either. The volatility fields live on StrategySignalConfig, and Signal Vol uses the structured volatility controls in Backtest Config. The matched ETHUSDT comparison and saved run IDs are in [[engineering/bounded-ema-history#Custom ADX forecast volatility normalization — 2026-12-01|the ADX implementation notes]].
+
 ## 2026-12-01 — Stateful Custom ADX backtest signal
 
-The standalone ADX strategy now preserves its raw signal history across rolling candle windows. See [[engineering/bounded-ema-history#Stateful Custom ADX backtest signal — 2026-12-01|implementation and parity checks]].
+The standalone ADX and Opposite Bid Trend strategies now preserve ADX history across rolling candle windows. The ten historical Opposite Bid references are flagged for matched replay in [[research/trading/opposite_bid_trend/opposite-bid-trend#Stateful ADX replay pending — 2026-12-01|the research note]]. See [[engineering/bounded-ema-history#Stateful Custom ADX backtest signal — 2026-12-01|implementation and parity checks]].
 
 ## 2026-12-01 — Opposite Bid trend execution controls
 

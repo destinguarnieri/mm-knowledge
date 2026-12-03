@@ -152,7 +152,15 @@ This supports the strategy's central premise in the selected regime: **get the d
 
 Use a market-derived signal to choose direction on each decision candle. For direction-only runs, the signal selects the side and Opposite Bid manages inventory. For forecast-sized overlays, compare against the original strategy on matched signal and sizing settings. Keep a dynamic baseline when borrowing a rule from Static so its effect can be measured with the changing signal.
 
+### Stateful ADX replay pending — 2026-12-01
+
+Opposite Bid now seeds signed ADX from the first candle window and carries its smoothing state forward per asset and interval. The ten saved ADX runs below used the earlier rolling-window calculation. Treat their returns, Sharpes, drawdowns, short/flat behavior, asset rankings and timeframe conclusions as historical until matched replays establish which carry over. The reported ETH 4H ADX example still needs a run ID. The static-side and EMAC studies use independent signals.
+
+For pickup, replay the four ETH timeframe controls, the two 20-day BTC/ETH short references, the three 50-day weekly-sizing runs and the earlier HYPE control on their saved settings and scored dates. Compare processed signal side and neutral bars alongside net return, Sharpe and max drawdown. Keep the original run IDs beside the new ones.
+
 ### Hourly ADX — profitable on all three assets
+
+**Historical results from rolling-window ADX.** Stateful replay is pending for all six hourly references in this section.
 
 BTC and ETH each earned over 7% net on the same 20-day short/flat signal settings, with annualized Sharpes above 10. On the longer 50-day window, all three assets finished profitable after costs. HYPE led that group with **13.70% net return and a 3.00 Sharpe**.
 
@@ -170,6 +178,8 @@ BTC and ETH each earned over 7% net on the same 20-day short/flat signal setting
 All rows used hourly Binance USD-M candles and modeled 5 bps each for fees and slippage. The 20-day window falls inside the 50-day window.
 
 ### ETH ADX and timeframe tuning — 2026-12-01
+
+**Historical results from rolling-window ADX.** Production candidacy and timeframe tuning await the four matched stateful replays.
 
 **ETH reached a 2.75 Sharpe on 1H and 2.83 on 30m with fixed-fraction execution.** The table shows two comparisons. July–November tests what happened when the hourly settings went straight onto half-hour candles. September–November tests the slower ADX settings at the same 1% clip sizes.
 

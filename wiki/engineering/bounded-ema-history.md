@@ -311,11 +311,19 @@ Custom ADX follow-up — 2026-11-17: strategy now computes S_A = signed_strength
 
 ### Stateful Custom ADX backtest signal — 2026-12-01
 
-The standalone `custom_adx` strategy seeds from its first candle window and advances directional movement and DX smoothing once per subsequent candle for each asset and timeframe. It retains the selected raw signal (`signed_strength` or `s_a`, default `s_a`) up to the effective engine window cap for shared signal processing. The strategy emits `custom_adx_processed` version 3. Opposite Bid Trend still uses the batch indicator.
+The standalone `custom_adx` strategy seeds from its first candle window and advances directional movement and DX smoothing once per subsequent candle for each asset and timeframe. It retains the selected raw signal (`signed_strength` or `s_a`, default `s_a`) up to the effective engine window cap for shared signal processing. The strategy emits `custom_adx_processed` version 3. Opposite Bid Trend also uses the per-stream state with `s_a` and emits signal version 6 for ADX.
 
 Each stream retains the previous high and low and two one-value Wilder smoothers. RMA output smoothing adds two one-value smoothers. SMA output smoothing keeps up to `smooth_length - 1` prior observations per directional leg between updates. The backtest engine supplies ordered, once-per-candle delivery.
 
 On synthetic full-engine replays with 400/400 periods, 801 warmup bars and a 252-bar min-max lookback, all 2,184 scored values matched scaling the uninterrupted batch series within 2.5e-13 for RMA signed strength and SMA S_A.
+
+### Custom ADX forecast volatility normalization — 2026-12-01
+
+The standalone backtest strategy emits two version 4 signal series on every scored candle. `custom_adx_processed` applies the existing processor to the selected ADX signal. `custom_adx_vol_normalized_processed` first divides each raw observation by that candle’s blended per-bar return volatility. A separate `SIGNAL_VOL` estimator and a normalized history bounded by the effective candle window are maintained per asset and timeframe. `SIG_VOL_NORMALIZE` selects which processed series drives orders and defaults to false.
+
+For a matched ETHUSDT hourly comparison, baseline run `52801a27-966e-481c-a194-25cc31236c4b` reproduced saved run `b3be69d2-a01f-4ae0-8456-bce65b2ffa57`. Normalized run `9578a9e5-29bf-4ed8-83eb-41ad8c5ee537` used the same 200/200 RMA S_A, 500-bar affine scaling, centered log-return volatility with a 35-bar span and a 70/30 blend with its 200-bar trailing mean, 20% annual target, equity compounding and 5 bps each for fees and slippage. Both runs scored August 1 through November 30, 2026 UTC after 501 warmup bars. Forecast normalization narrowed the full-window target overshoot and reduced net return; rolling target tracking and other markets were outside this comparison.
+
+For the Carver-style forecast calibration comparison, Destin specified absolute scaling. Only the absolute scaler uses `SIG_SCALAR=0.5` as the target magnitude. On the same ETHUSDT candles and settings, saved run `be64b8e9-513a-42e4-966b-5a412539352f` traded the baseline forecast and `11bc7360-3494-4904-95e0-7350469c7eaf` traded the volatility-normalized forecast. Both exceeded the annual volatility target by a similar amount. Forecast normalization slightly increased the overshoot in this pair. The improvement in the earlier affine comparison depended on the choice of scaler.
 
 ### Candle inventory ADX features and sizing — 2026-11-19
 
@@ -354,7 +362,7 @@ Verification: 122 focused offline checks pass (including eight new reusable-comp
 
 ### Optional signal-volatility normalization — 2026-11-23
 
-Destin selected a separate boolean that preserves the volatility settings. Shared `VolatilitySignalConfig` in dto/strategy.py extends StrategySignalConfig with `SIG_VOL_NORMALIZE` (default true) and `SIGNAL_VOL`; MultiEwmacConfig adopts it. Strategies without a wired normalization path continue using their existing config bases, so their schemas do not advertise an inactive control. This shared opt-in config supersedes MultiEwmacConfig's direct base-class inheritance described above.
+Destin selected a separate boolean that preserves the volatility settings. As of 2026-12-01, `StrategySignalConfig` declares `SIG_VOL_NORMALIZE` and `SIGNAL_VOL` directly. The shared switch defaults to false. MultiEwmacConfig overrides it to true for compatibility. Custom ADX and Multi EWMAC implement the configurable forecast normalization. The Backtest Config panel uses the same schema-driven fields as trade volatility to edit Signal Vol, including when an older saved configuration omits the setting.
 
 EwmacForecast checks the switch before normalizing each spread. False retains raw price-unit EMA spreads, allocates no signal-volatility estimator, and excludes its spans from forecast warmup. True preserves the existing price-unit normalization and zero/unavailable-volatility behavior. Both paths retain one SIG_SCALE_LOOKBACK-bounded history per pair and apply the same subsequent signal processing. Position targeting and adjustment remain independent. Configuration is fixed during each forecast instance's lifetime.
 

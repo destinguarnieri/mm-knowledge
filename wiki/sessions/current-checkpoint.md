@@ -8,7 +8,7 @@ Compacted: 2026-11-23. These are the latest **recorded** states, not a fresh cod
 
 The local application database is on `8c0f61ac9375`. The [[projects/research-journal-schema|journal schema]], API, frontend and MCP support structured documents, comparisons, pins, finding reviews and focused charts.
 
-Resume Opposite Bid research in the [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=e1aa4599-dfcf-575a-ac79-357e03d99823). The verified transfer contains 7 sections, 29 entries, 54 distinct saved-run IDs, 3 documents, 1 comparison, 1 focused chart, 4 finding reviews and 2 overview pins. The [[research/trading/opposite_bid_trend/opposite-bid-trend|wiki note]] preserves the original source.
+Resume Opposite Bid research in the [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=e1aa4599-dfcf-575a-ac79-357e03d99823). The study has two sections (Static with 15 entries and Dynamic with 14), 54 distinct saved-run IDs, 8 documents, 1 comparison, 1 focused chart, 4 finding reviews and 2 overview pins. The [[research/trading/opposite_bid_trend/opposite-bid-trend|wiki note]] preserves the original source.
 
 ## MM Vaults — 2026-11-30
 
@@ -35,7 +35,7 @@ First-pass coverage of the eight references in the [[projects/open-source-infras
 
 ## Opposite Bid Trend — recorded 2026-12-01
 
-- **Dynamic** ETH signed ADX is the direction-only reference for tuning lookback and clips by timeframe. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Dynamic]] for the verified 1H and 30m runs and the reported 4H result.
+- **Dynamic** ETH signed ADX is the direction-only reference for tuning lookback and clips by timeframe. See [[research/trading/opposite_bid_trend/opposite-bid-trend#Dynamic]] for the historical 1H and 30m runs and the reported 4H result. Opposite Bid now uses stateful ADX. The ten identified ADX baselines await matched replay.
 - **Overlay** Compare direct-sized Example with forecast-sized Opposite Bid on matched settings. The UNI 4H pair and its inventory-gap diagnostic are recorded in the strategy note.
 - **Static** Code commit `ccd6b92b` packages the fixed/pyramid clips, basis gate, inventory and marginal-value observations, and hand-labeled signal windows. Full BTC 1m comparisons and the four intervals are in the strategy note. Short led in return and flat had the best Sharpe and shallowest drawdown. Repeated longs finished every box at cap. Pickup for autonomous side selection is to inspect age since entry and last fill during local countertrends. EMAC 10/200 is a candidate comparison. The frozen-VWAP breakout is a separate idea. The original recalled 5m run ID is still open.
 - Context [[research/trading/opposite_bid_trend/opposite-bid-trend]].

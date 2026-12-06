@@ -49,7 +49,7 @@ This is the standard Money Machine research protocol. An agent that returns a ve
 
 ## 4. Naive P_Max
 
-**Naive P_Max** is P_Max computed on price alone, ignoring the actor's effect on the market. It is the correct model whenever participation is small enough that impact is negligible.
+**Naive P_Max** is P_Max computed on price alone, ignoring the actor's effect on the market. It applies when the intended size can execute at the assumed price and time with negligible impact.
 
 ### 4.1 It requires a stated resolution
 
@@ -101,7 +101,7 @@ At 1bp round-trip cost the same asset optimizes near 8 seconds. At 100% annualiz
 
 ### 4.3 Policy efficiency compounds into speed
 
-Because `Δt* ∝ 1/φ²`, doubling capture efficiency reduces the optimal timeframe by a factor of four. Timeframes that were cost-dominated become viable once the exit policy improves.
+Because `Δt* ∝ 1/φ²`, doubling capture efficiency reduces the optimal timeframe by a factor of four. Timeframes that were cost-dominated become viable once the execution policy improves.
 
 This has a practical ordering consequence: **improve φ before buying speed.** Infrastructure purchased ahead of policy efficiency operates below its own cost floor.
 
@@ -142,16 +142,14 @@ This makes capture ratio a hard number rather than a philosophical quantity, and
 
 ## 6. P_Max proper — the volume ceiling
 
-Naive P_Max assumes the actor can trade any size at the observed price. A real participant cannot: they are bounded by market volume, and their own trading moves price against them.
+Naive P_Max assumes the actor can trade the intended size at the observed price. A participation cap limits the actor to a fraction of market volume in a time slice. Within that cap, the actor chooses how to execute each order.
 
-Two distinct constraints, often conflated:
-
-- **participation cap** — an actor can be at most some fraction of volume in a time slice. A hard wall on throughput.
-- **market impact** — trading moves price adversely, degrading realized fills. A slope, not a wall.
+- **Take liquidity.** The actor crosses the spread for immediate execution. Consuming more depth can worsen the average execution price. Sections 6.2–6.4 model the resulting size-dependent impact.
+- **Provide liquidity.** The actor posts a resting limit order at a chosen price. The order can fill fully, partially, or expire unfilled. Sections 6.5–6.6 model how much size executes while the opportunity remains.
 
 ### 6.1 P_Max stops being scale-free
 
-Naive P_Max is expressed as a return and is therefore independent of capital. Once volume enters, **P_Max becomes a concave function of deployed capital.** This is the quantity that determines whether a strategy is worth building — not whether it has edge, but how large it can become before it stops working.
+Naive P_Max is expressed as a return and is therefore independent of capital. Once execution depends on size, the question becomes how much additional profit each additional unit of capital can capture. The impact model below gives a concave profit curve. For a resting quote, the shape depends on which additional units fill and what those fills earn.
 
 ### 6.2 Impact is resolution-independent, size-dependent
 
@@ -177,7 +175,7 @@ Substituting `c_eff` into §4.2, in the regime where impact dominates fees:
 
 **Optimal timeframe scales linearly with size relative to market volume.** Double the position, halve the speed. The theory reproduces a known structural fact — large funds trade slower than small ones — from first principles, and establishes that position size and trading frequency cannot be chosen independently.
 
-### 6.4 Capacity
+### 6.4 Capacity when taking liquidity
 
 Gross scales linearly in `Q`. Impact cost scales as `Q^(3/2)` — more size per trip, and each trip more expensive:
 
@@ -185,7 +183,27 @@ Gross scales linearly in `Q`. Impact cost scales as `Q^(3/2)` — more size per 
 net(Q)  =  a·Q  −  b·Q^(3/2)         →         Q*  =  4a² / 9b²
 ```
 
-An interior optimum in size. Past `Q*`, the actor pays the market more than it extracts. This is the strategy's **capacity**.
+An interior optimum in size. Past `Q*`, the marginal impact cost exceeds the marginal gross profit. This is the strategy's **capacity**.
+
+### 6.5 Fill rate when providing liquidity
+
+For a resting quote of size `Q > 0`, let `H` be the time until the opportunity expires and `F_H` the quantity filled by then. Define fill rate here as the fraction of quoted size executed by that deadline.
+
+```
+fill rate = F_H / Q          0 ≤ F_H ≤ Q
+```
+
+A bid for 100 units that fills 30 before the price rises captures the move on 30 units. A bid that never fills earns zero on the move, even with perfect foresight. The distribution of `F_H` depends on the quote price, queue position, and incoming orders during `H`.
+
+### 6.6 Capacity when providing liquidity
+
+For a fixed quoting policy and deadline, let `g_H` be the average net P&L per filled unit under a specified exit rule, including fees or rebates. Set the contribution to zero on unfilled orders. Expected net P&L at quoted size `Q` is
+
+```
+net_passive(Q) = E[F_H · g_H]
+```
+
+The expectation keeps fill quantity and subsequent P&L together. A bid may fill more size on paths where price continues to fall. If additional quoted units never fill, expected profit plateaus. If they fill on average at a loss, expected profit falls. Passive capacity therefore depends on what the marginal fills earn, and the fill rate alone cannot determine an optimal size.
 
 ## 7. Status of each result
 
@@ -211,4 +229,4 @@ An interior optimum in size. Past `Q*`, the actor pays the market more than it e
 
 5. **Multi-position generalization.** The rung-3 DP assumes one position at a time. Extending to concurrent positions, portfolio constraints, and shared capital is unsolved and interacts with §6.
 
-6. **Where the volume ceiling begins to bind.** For small participation, naive P_Max is correct and the §6 machinery is unnecessary. Computing the capital threshold at which impact becomes material is a prerequisite to knowing when this layer matters.
+6. **Where the volume ceiling begins to bind.** For liquidity-taking orders, at what size does impact become material? For resting quotes, how much intended size fills before the opportunity expires, and what do those fills earn?

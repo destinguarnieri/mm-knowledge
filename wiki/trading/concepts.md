@@ -27,19 +27,10 @@ Mass, velocity, trajectory, gravity, electical charges, not limited to, are all 
 ## A Portfolio of Strategies
 
 Key Principle: Strategies can disagree and both make money.
-Stay flexible
-
-## SubAccounts
-
-In crypto there is concept of subaccounts on exchanges that are NOT cross collateralized and ABSOLUTELY can hold the same universe of assets in arbitrary combinations or directions.
-
-This is the mechanism which enpowers the portfolio of strategies.
-
-## Margin: Cross and Isolated Semantics
-
-Each position in a sub account can be either Cross Margined or Isolated.
-
-Across the portfolio this enables maximum isolation , maximal capital efficiency, or likely a balance between the extremes.
+Think Internal Podshop
 
 
-
+## What Determines Profitability?
+Signal, Sizing, Execution.
+Attribute 1/3 of value to each.
+Being skilled at one and not the other two leaves 66% of value on the table.

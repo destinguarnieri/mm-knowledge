@@ -4,9 +4,11 @@ Status: in progress
 
 Compacted: 2026-11-23. These are the latest **recorded** states, not a fresh code/runtime audit or an instruction to resume every topic. Follow the current request; [[goals|Goals]] owns selected outcomes. Recheck code, branches, migrations, and ticket status before relying on older observations.
 
-## Research journal — 2026-12-02
+## Research journal — 2026-12-04
 
-The local application database is on `8c0f61ac9375`. The [[projects/research-journal-schema|journal schema]], API, frontend and MCP support structured documents, comparisons, pins, finding reviews and focused charts.
+Resume plain EMAC 10/200 in the [EMAC 10/200 journal](http://localhost:5173/research-journal?itemId=090e9376-3d95-59a5-8b08-c1e281ce2e78). Its current pickup is broader frozen vanilla 4H coverage. Its pinned results cover the 13-asset baseline, BTC 15m window test and matched execution overlays. The [EMA slope study](http://localhost:5173/research-journal?itemId=bc87a786-1339-557c-8acc-31c5842e6a32) is a separate paused study with five verified candle datasets and the BTC/ETH exit comparisons.
+
+The local application database is on `c8df960d6c21`. Shared study ordering is active in the schema. All five studies retained their prior list order, versions and update timestamps. The [[projects/research-journal-schema|journal schema]], API, frontend and MCP support structured documents, comparisons, pins, finding reviews and focused charts.
 
 Resume Opposite Bid research in the [Opposite Bid Trend journal](http://localhost:5173/research-journal?itemId=e1aa4599-dfcf-575a-ac79-357e03d99823). The study has two sections (Static with 15 entries and Dynamic with 14), 54 distinct saved-run IDs, 8 documents, 1 comparison, 1 focused chart, 4 finding reviews and 2 overview pins. The [[research/trading/opposite_bid_trend/opposite-bid-trend|wiki note]] preserves the original source.
 

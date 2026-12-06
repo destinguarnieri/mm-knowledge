@@ -33,22 +33,6 @@ For this phase:
 
 Destin's live experience is strong prior evidence when evaluating a discretionary strategy, but it does not automatically outrank other evidence. Likewise, a promising systematic backtest is a lead rather than a deployment verdict until costs, robustness, and execution are tested.
 
-## Current North Star
-
-Produce positive net realized live P&L after costs over an active founder-set proof period.
-
-The immediate loop is:
-
-1. decompose current programs into independent, reviewable workstreams
-2. let separate agents execute non-colliding workstreams in parallel
-3. use simple one-signal / one-position strategies as controls while also advancing market-state, forecasting, position-control, execution, and portfolio layers
-4. require each workstream to produce a promote, narrow, continue, reject, or blocked-on-specific-decision result
-5. route only true ambiguities, cross-workstream conflicts, and promotion decisions to Destin
-6. test realistic costs, robustness, deployability, and shadow execution as the evidence warrants
-7. launch only with Destin's explicit capital and risk authorization
-8. measure live net realized P&L after costs, update the portfolio, and repeat
-
-Tickets, infrastructure, documents, and raw agent activity are inputs or costs, not the proof. Backtests are the tool that surfaces edge: a backtest that reveals a real or promising edge is progress to pursue, even though it is not yet the live-P&L proof. Do not treat a promising result as a cost to minimize.
 
 ## System Reality
 

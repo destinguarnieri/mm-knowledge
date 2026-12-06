@@ -2,6 +2,18 @@
 
 Historical record, not an active agenda. The 2026-10-06 research reset remains in force. This compact digest routes to durable evidence; [the full pre-compaction log](../../archive/history-compaction-2026-11-23/session-change-log.md) preserves every original entry, run ID, and verification caveat.
 
+## 2026-12-04 — Shared journal study priority
+
+Implemented persistent study ordering across journal views. Reorder mode supports dragging a study by its handle, dropping across page boundaries, and keyboard moves. Both layouts passed browser drag tests with mock data. The [[projects/research-journal-schema|journal schema]] records the migration and visibility rules. Fourteen journal API tests passed on disposable PostgreSQL. Browser checks with mock data covered both layouts and promotion from page two. Applied `c8df960d6c21` to the local app database and verified all five existing studies retained their order, versions and update timestamps.
+
+## 2026-12-03 — EMAC and slope journal reconstruction
+
+Verified both top-level study overviews in the UI. [EMAC 10/200](http://localhost:5173/research-journal?itemId=090e9376-3d95-59a5-8b08-c1e281ce2e78) contains pinned cohort results, historical entries and six saved-run comparisons. The [EMA slope study](http://localhost:5173/research-journal?itemId=bc87a786-1339-557c-8acc-31c5842e6a32) owns its full source, BTC/ETH exit data and all five candle-level files. Four July batch IDs were unavailable on readback and remain attributed to the historical source.
+
+## 2026-12-03 — EMAC 10/200 journal adoption
+
+Verified the full source Markdown and four research sections in the [EMAC 10/200 journal](http://localhost:5173/research-journal?itemId=090e9376-3d95-59a5-8b08-c1e281ce2e78). The wiki document preserves the historical source.
+
 ## 2026-12-03 — Opposite Bid study review
 
 Updated the study overview and Dynamic findings, added related-document summaries to section reads, and verified the [[projects/research-journal-v2|journal handoff]] against study version 43.

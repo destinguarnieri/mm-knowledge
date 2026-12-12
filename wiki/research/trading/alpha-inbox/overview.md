@@ -79,6 +79,22 @@ Purpose: capture potentially valuable trading ideas without interrupting funded 
 
 ![Hyperliquid Delta Volume histogram showing per-candle VD](../../../../raw/research/alpha-inbox/2026-11-29-vd-divergence.png)
 
+### AI-20261208-01 — Feature-to-portfolio pipeline (vol-scaled weights vs ridge + constrained MVO)
+
+- **Captured:** 2026-12-08
+- **Status:** inbox; untested
+- **Observation:** Whiteboard sketch from an X discussion laying out two ways to move from features to portfolio weights on a 1–7d return horizon: direct volatility-scaled feature-to-weight heuristics (`Features -> Weight`) versus a structured expected-return and portfolio-optimization pipeline (`Signals -> E[r] -> optimizer`, with end-to-end optimization also noted).
+- **Whiteboard concepts:**
+  - **Direct feature-to-weight heuristics:** Compute `w = rank(feature) / vol` per feature and average across features (`w_meta = mean(w)`). Also contrasts `w = signal / vol` (using 7-day vol) with `w = signal / vol^2` when `signal = 7 day return` (diagonal mean-variance scaling when the signal is in return units).
+  - **Alpha + risk model pipeline:** `Alpha model (expected returns for each feature) -> Ridge optimization` combined with `Risk factor model -> covariance`, feeding into `MVO optimization with constraints -> final positions for execution`.
+  - **Example convex optimizer:** `Max return - lambda * sum(w^2)` subject to `vol < 10%`, `w <= 2% (INSURANCE)` (single-asset cap), and `factor exposure < 2%`.
+- **Why it might work:** Separates signal combination (ridge shrinkage across features) from risk control (covariance, vol cap, concentration cap, factor neutrality), while giving a simple vol-scaled rank-ensemble baseline (`w_meta`) to test whether full covariance + constrained MVO improves net after-cost performance.
+- **Source context:** Third-party Excalidraw whiteboard from X; universe, asset class, rebalance cadence, exact ridge target/formulation, signed vs absolute weight/factor bounds, and turnover/cost terms are unspecified.
+- **Pickup:** If auditioned later, specify universe, rebalance cadence vs 1–7d horizon, causal feature/vol/covariance definitions, turnover/transaction-cost penalty, and compare the simple `w_meta` baseline against ridge + constrained MVO out of sample after costs.
+- **Evidence:** Original whiteboard preserved below.
+
+![Feature-to-portfolio whiteboard comparing direct vol-scaled weights, convex optimizer constraints, and alpha/risk-model MVO pipeline](../../../../raw/research/alpha-inbox/Feature_Pipeline.jpeg)
+
 ### AI-YYYYMMDD-01 — Short descriptive name
 
 - **Captured:** YYYY-MM-DD

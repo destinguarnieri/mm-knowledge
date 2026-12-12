@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans, system-ui, -apple-system, sans-serif);
+    color: var(--foreground);
+    font-size: 12px;
+    line-height: 1.4;
+  }
+  .stack { display: flex; flex-direction: column; gap: 16px; }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius, 8px);
+    padding: 16px;
+  }
+  .panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .title { font-size: 13px; font-weight: 600; color: var(--foreground); }
+  .sub { font-size: 11px; color: var(--muted-foreground); }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 11px;
+    color: var(--muted-foreground);
+    margin-bottom: 8px;
+  }
+  .leg-item { display: inline-flex; align-items: center; gap: 5px; }
+  .swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+  .swatch-line { width: 14px; height: 2.5px; display: inline-block; border-radius: 1px; }
+  svg { display: block; width: 100%; overflow: visible; }
+  .axis-text { fill: var(--muted-foreground); font-size: 10px; font-family: var(--font-mono, monospace); }
+  .grid-line { stroke: var(--border); stroke-width: 1; opacity: 0.65; }
+  .ref-line { stroke: var(--muted-foreground); stroke-width: 1; stroke-dasharray: 4 3; opacity: 0.7; }
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .kpi {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius, 8px);
+    padding: 12px;
+  }
+  .kpi-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted-foreground); }
+  .kpi-val { font-size: 17px; font-weight: 700; margin-top: 3px; font-family: var(--font-mono, monospace); }
+  .kpi-note { font-size: 10.5px; color: var(--muted-foreground); margin-top: 2px; }
+  .tabs { display: inline-flex; gap: 4px; }
+  .tab {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted-foreground);
+    border-radius: 5px;
+    padding: 2px 8px;
+    font-size: 11px;
+    cursor: pointer;
+    font-family: var(--font-mono, monospace);
+  }
+  .tab.active {
+    background: var(--primary);
+    color: var(--primary-foreground);
+    border-color: var(--primary);
+  }
+  @media (max-width: 520px) {
+    .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>
+</head>
+<body>
+<div class="stack">
+  <div class="kpi-row">
+    <div class="kpi">
+      <div class="kpi-label">Stage 1 · BTC 1m Fixed</div>
+      <div class="kpi-val" style="color:var(--chart-1)">69.31%</div>
+      <div class="kpi-note">26 slices · Part 1 (72.95%) was max</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Top-10 1m · Q10/Q90</div>
+      <div class="kpi-val" style="color:var(--chart-2)">80.1–80.6%</div>
+      <div class="kpi-note">5.24M bars · std 0.88–1.42 pp</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">&gt;2× Shock Rescue (Dual)</div>
+      <div class="kpi-val" style="color:var(--chart-3)">78.0–80.6%</div>
+      <div class="kpi-note">vs 48–58% fixed / 60–72% ATR14-Q</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">TF Ladder · Fixed ATR14</div>
+      <div class="kpi-val" style="color:var(--chart-4)">69% → 77%</div>
+      <div class="kpi-note">Peaks 15m–1h (k troughs 1.05–1.06)</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head">
+      <div class="title">Stage 1 · BTCUSDT 1m Whole-Candle Coverage Across 26 Contiguous Fortnights</div>
+      <div class="sub">Rolling 60d train → 14d test · 524,160 bars · Slice 26 = Part 1 holdout</div>
+    </div>
+    <div class="legend">
+      <span class="leg-item"><span class="swatch-line" style="background:var(--chart-1)"></span>Close ± ATR(14) (69.3%)</span>
+      <span class="leg-item"><span class="swatch-line" style="background:var(--chart-2)"></span>Q10/Q90 ATR(14) (80.3%)</span>
+      <span class="leg-item"><span class="swatch-line" style="background:var(--chart-3)"></span>Q10/Q90 Dual ATR (80.2%)</span>
+      <span class="leg-item"><span class="swatch-line" style="background:var(--chart-4)"></span>Calibrated k×ATR(14) (80.0%)</span>
+    </div>
+    <svg id="chart1" viewBox="0 0 696 205" height="205"></svg>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head">
+      <div class="title">Stage 2 · Top-10 Perps on 1m: Overall Coverage vs &gt;2× Volatility-Shock Regime</div>
+      <div class="sub">26 slices each · 5.24M total bars · 0 gaps</div>
+    </div>
+    <div class="legend">
+      <span class="leg-item"><span class="swatch" style="background:var(--chart-1)"></span>Fixed ATR(14)</span>
+      <span class="leg-item"><span class="swatch" style="background:var(--chart-2)"></span>Q10/Q90 ATR(14)</span>
+      <span class="leg-item"><span class="swatch" style="background:var(--chart-3)"></span>Q10/Q90 Dual ATR</span>
+      <span class="leg-item"><span class="swatch-line" style="background:var(--chart-5)"></span>Fixed ATR(14) on &gt;2× bars</span>
+      <span class="leg-item"><span class="swatch-line" style="background:var(--chart-3); border-top: 2px dashed var(--chart-3)"></span>Dual ATR on &gt;2× bars</span>
+    </div>
+    <svg id="chart2" viewBox="0 0 696 225" height="225"></svg>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head">
+      <div class="title">Stage 3 · Timeframe Ladder (1m → 1d): Fixed Coverage, 80% Bands &amp; &gt;2× Shock Rescue</div>
+      <div class="tabs" id="tfTabs">
+        <button class="tab active" data-sym="BTC">BTC</button>
+        <button class="tab" data-sym="ETH">ETH</button>
+        <button class="tab" data-sym="SOL">SOL</button>
+      </div>
+    </div>
+    <div class="legend">
+      <span class="leg-item"><span class="swatch-line" style="background:var(--chart-1)"></span>Fixed ATR(14) (all bars)</span>
+      <span class="leg-item"><span class="swatch-line" style="background:var(--chart-2)"></span>Q10/Q90 ATR(14) (all bars)</span>
+      <span class="leg-item"><span class="swatch-line" style="background:var(--chart-4)"></span>Calibrated k×ATR(14) (all bars)</span>
+      <span class="leg-item"><span class="swatch-line" style="background:var(--chart-5)"></span>Fixed ATR(14) (&gt;2× shocks)</span>
+      <span class="leg-item"><span class="swatch-line" style="background:var(--chart-3)"></span>Q10/Q90 Dual ATR (&gt;2× shocks)</span>
+    </div>
+    <svg id="chart3" viewBox="0 0 696 215" height="215"></svg>
+  </div>
+</div>
+
+<script>
+const D = {"s1_labels": ["2025-11-30", "2025-12-14", "2025-12-28", "2026-01-11", "2026-01-25", "2026-02-08", "2026-02-22", "2026-03-08", "2026-03-22", "2026-04-05", "2026-04-19", "2026-05-03", "2026-05-17", "2026-05-31", "2026-06-14", "2026-06-28", "2026-07-12", "2026-07-26", "2026-08-09", "2026-08-23", "2026-09-06", "2026-09-20", "2026-10-04", "2026-10-18", "2026-11-01", "2026-11-15"], "s1": {"fixed_atr14": [70.08, 68.69, 67.24, 68.03, 70.67, 71.46, 71.32, 70.62, 71.15, 70.06, 69.24, 67.7, 68.11, 71.14, 70.08, 70.15, 67.58, 67.44, 67.55, 69.33, 67.78, 68.86, 67.59, 68.01, 69.24, 72.95], "q10_q90_atr14": [81.18, 80.13, 80.73, 81.34, 78.48, 79.9, 79.45, 80.08, 81.65, 80.93, 81.5, 81.01, 80.41, 78.69, 79.82, 80.28, 81.26, 81.56, 81.14, 79.52, 78.95, 80.12, 80.07, 79.98, 79.87, 79.97], "calibrated_sym_atr14": [80.6, 77.49, 76.29, 78.06, 82.78, 83.49, 82.56, 80.82, 79.78, 78.65, 78.42, 77.74, 78.84, 82.94, 80.8, 80.47, 77.52, 76.95, 77.55, 81.64, 79.79, 81.13, 79.08, 79.87, 81.21, 85.12], "q10_q90_dual_atr": [80.84, 80.45, 81.07, 81.33, 77.97, 79.39, 79.39, 80.25, 81.68, 81.26, 81.61, 81.03, 80.64, 78.49, 79.6, 80.15, 81.15, 81.47, 81.6, 79.28, 78.91, 80.3, 79.93, 80.12, 79.37, 79.2]}, "s2": [{"sym": "BTC", "fix": 69.31, "q": 80.31, "cal": 79.98, "dual": 80.25, "k": 1.24, "fix2x": 48.3, "q2x": 64.4, "dual2x": 79.1}, {"sym": "ETH", "fix": 71.42, "q": 80.29, "cal": 79.94, "dual": 80.28, "k": 1.19, "fix2x": 48.3, "q2x": 60.5, "dual2x": 79.3}, {"sym": "XRP", "fix": 72.2, "q": 80.22, "cal": 79.96, "dual": 80.23, "k": 1.159, "fix2x": 53.5, "q2x": 63.6, "dual2x": 79.3}, {"sym": "BNB", "fix": 69.39, "q": 80.19, "cal": 79.74, "dual": 80.21, "k": 1.233, "fix2x": 52.0, "q2x": 66.0, "dual2x": 79.8}, {"sym": "SOL", "fix": 73.21, "q": 80.25, "cal": 79.95, "dual": 80.23, "k": 1.134, "fix2x": 52.4, "q2x": 61.2, "dual2x": 78.7}, {"sym": "TRX", "fix": 69.28, "q": 80.58, "cal": 79.81, "dual": 80.6, "k": 1.395, "fix2x": 58.4, "q2x": 72.1, "dual2x": 80.6}, {"sym": "DOGE", "fix": 72.91, "q": 80.26, "cal": 79.96, "dual": 80.24, "k": 1.142, "fix2x": 54.1, "q2x": 62.5, "dual2x": 79.4}, {"sym": "ADA", "fix": 74.28, "q": 80.12, "cal": 80.12, "dual": 80.13, "k": 1.104, "fix2x": 55.2, "q2x": 62.9, "dual2x": 78.0}, {"sym": "HYPE", "fix": 72.64, "q": 80.27, "cal": 79.87, "dual": 80.3, "k": 1.144, "fix2x": 57.5, "q2x": 66.7, "dual2x": 79.4}, {"sym": "LINK", "fix": 71.45, "q": 80.13, "cal": 79.84, "dual": 80.07, "k": 1.173, "fix2x": 53.6, "q2x": 63.7, "dual2x": 79.0}], "s3": {"BTC": [{"tf": "1m", "fix": 69.31, "q": 80.31, "cal": 79.98, "dual": 80.25, "k": 1.24, "fix2x": 48.3, "dual2x": 79.1}, {"tf": "5m", "fix": 74.29, "q": 80.24, "cal": 79.93, "dual": 80.16, "k": 1.119, "fix2x": 46.4, "dual2x": 77.6}, {"tf": "15m", "fix": 77.0, "q": 80.18, "cal": 79.84, "dual": 80.06, "k": 1.061, "fix2x": 44.0, "dual2x": 79.8}, {"tf": "30m", "fix": 77.25, "q": 80.25, "cal": 79.84, "dual": 80.24, "k": 1.059, "fix2x": 45.0, "dual2x": 80.3}, {"tf": "1h", "fix": 77.09, "q": 80.25, "cal": 79.78, "dual": 80.53, "k": 1.076, "fix2x": 48.4, "dual2x": 81.8}, {"tf": "4h", "fix": 76.24, "q": 80.64, "cal": 79.82, "dual": 80.86, "k": 1.091, "fix2x": 61.1, "dual2x": 82.5}, {"tf": "1d", "fix": 74.67, "q": 80.49, "cal": 78.97, "dual": 81.61, "k": 1.106, "fix2x": 48.6, "dual2x": 77.1}], "ETH": [{"tf": "1m", "fix": 71.42, "q": 80.29, "cal": 79.94, "dual": 80.28, "k": 1.19, "fix2x": 48.3, "dual2x": 79.3}, {"tf": "5m", "fix": 75.62, "q": 80.26, "cal": 80.0, "dual": 80.25, "k": 1.095, "fix2x": 48.4, "dual2x": 77.8}, {"tf": "15m", "fix": 77.69, "q": 80.17, "cal": 79.95, "dual": 80.05, "k": 1.053, "fix2x": 48.2, "dual2x": 79.9}, {"tf": "30m", "fix": 77.29, "q": 80.15, "cal": 79.87, "dual": 80.08, "k": 1.059, "fix2x": 50.7, "dual2x": 81.9}, {"tf": "1h", "fix": 77.28, "q": 80.41, "cal": 79.87, "dual": 80.4, "k": 1.065, "fix2x": 53.9, "dual2x": 80.8}, {"tf": "4h", "fix": 76.2, "q": 80.56, "cal": 79.96, "dual": 80.49, "k": 1.085, "fix2x": 60.3, "dual2x": 80.4}, {"tf": "1d", "fix": 76.39, "q": 80.16, "cal": 79.63, "dual": 79.96, "k": 1.067, "fix2x": 60.3, "dual2x": 82.5}], "SOL": [{"tf": "1m", "fix": 73.21, "q": 80.25, "cal": 79.95, "dual": 80.23, "k": 1.134, "fix2x": 52.4, "dual2x": 78.7}, {"tf": "5m", "fix": 76.28, "q": 80.24, "cal": 80.03, "dual": 80.3, "k": 1.075, "fix2x": 51.1, "dual2x": 78.1}, {"tf": "15m", "fix": 77.34, "q": 80.22, "cal": 79.97, "dual": 80.25, "k": 1.05, "fix2x": 49.9, "dual2x": 81.2}, {"tf": "30m", "fix": 77.63, "q": 80.3, "cal": 79.92, "dual": 80.32, "k": 1.049, "fix2x": 49.4, "dual2x": 80.3}, {"tf": "1h", "fix": 77.34, "q": 80.33, "cal": 79.78, "dual": 80.41, "k": 1.053, "fix2x": 51.6, "dual2x": 82.5}, {"tf": "4h", "fix": 77.24, "q": 80.92, "cal": 79.74, "dual": 81.08, "k": 1.054, "fix2x": 60.9, "dual2x": 83.0}, {"tf": "1d", "fix": 76.92, "q": 83.47, "cal": 79.96, "dual": 82.47, "k": 1.044, "fix2x": 55.4, "dual2x": 82.4}]}};
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, attrs, parent, text) {
+  const n = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs || {})) n.setAttribute(k, v);
+  if (text !== undefined) n.textContent = text;
+  if (parent) parent.appendChild(n);
+  return n;
+}
+
+// --- CHART 1: Stage 1 BTC 1m 26 slices ---
+(function() {
+  const svg = document.getElementById("chart1");
+  const m = {l: 38, r: 16, t: 12, b: 28}, W = 696 - m.l - m.r, H = 205 - m.t - m.b;
+  const g = el("g", {transform: `translate(${m.l},${m.t})`}, svg);
+  const yMin = 64, yMax = 88;
+  const sx = i => (i / (D.s1_labels.length - 1)) * W;
+  const sy = v => H - ((v - yMin) / (yMax - yMin)) * H;
+
+  // Highlight slice 26 (Part 1)
+  const x25 = sx(24.5), x26 = sx(25);
+  el("rect", {x: x25, y: 0, width: Math.max(12, W - x25 + 6), height: H, fill: "var(--accent)", opacity: 0.22, rx: 3}, g);
+  el("text", {x: x26 - 2, y: 11, "text-anchor": "end", class: "axis-text", fill: "var(--foreground)"}, g, "Part 1");
+
+  [65, 70, 75, 80, 85].forEach(yv => {
+    const y = sy(yv);
+    el("line", {x1: 0, x2: W, y1: y, y2: y, class: yv === 80 ? "ref-line" : "grid-line"}, g);
+    el("text", {x: -6, y: y + 3, "text-anchor": "end", class: "axis-text"}, g, yv + "%");
+  });
+
+  [0, 5, 10, 15, 20, 25].forEach(i => {
+    el("text", {x: sx(i), y: H + 16, "text-anchor": "middle", class: "axis-text"}, g, D.s1_labels[i].slice(2, 7));
+  });
+
+  const specs = [
+    ["calibrated_sym_atr14", "var(--chart-4)", 1.6, "4 2"],
+    ["q10_q90_dual_atr", "var(--chart-3)", 1.8, ""],
+    ["q10_q90_atr14", "var(--chart-2)", 2.2, ""],
+    ["fixed_atr14", "var(--chart-1)", 2.2, ""],
+  ];
+  specs.forEach(([key, col, sw, dash]) => {
+    const pts = D.s1[key].map((v, i) => `${sx(i).toFixed(1)},${sy(v).toFixed(1)}`).join(" ");
+    const attrs = {fill: "none", stroke: col, "stroke-width": sw, points: pts};
+    if (dash) attrs["stroke-dasharray"] = dash;
+    el("polyline", attrs, g);
+    // Dot on Part 1 slice 26
+    const lastV = D.s1[key][25];
+    el("circle", {cx: sx(25), cy: sy(lastV), r: 3, fill: col}, g);
+  });
+})();
+
+// --- CHART 2: Stage 2 Top-10 1m ---
+(function() {
+  const svg = document.getElementById("chart2");
+  const m = {l: 38, r: 14, t: 12, b: 30}, W = 696 - m.l - m.r, H = 225 - m.t - m.b;
+  const g = el("g", {transform: `translate(${m.l},${m.t})`}, svg);
+  const yMin = 45, yMax = 85;
+  const sy = v => H - ((v - yMin) / (yMax - yMin)) * H;
+
+  [50, 60, 70, 80].forEach(yv => {
+    const y = sy(yv);
+    el("line", {x1: 0, x2: W, y1: y, y2: y, class: yv === 80 ? "ref-line" : "grid-line"}, g);
+    el("text", {x: -6, y: y + 3, "text-anchor": "end", class: "axis-text"}, g, yv + "%");
+  });
+
+  const n = D.s2.length, slot = W / n, bw = 12;
+  const fix2xPts = [], dual2xPts = [];
+  D.s2.forEach((row, i) => {
+    const cx = slot * (i + 0.5);
+    const bars = [
+      [row.fix, "var(--chart-1)", -bw * 1.15],
+      [row.q, "var(--chart-2)", -bw * 0.05],
+      [row.dual, "var(--chart-3)", bw * 1.05],
+    ];
+    bars.forEach(([v, col, dx]) => {
+      const y = sy(v);
+      el("rect", {x: cx + dx - bw/2, y, width: bw - 1.5, height: H - y, fill: col, rx: 2, opacity: 0.85}, g);
+    });
+    fix2xPts.push(`${cx.toFixed(1)},${sy(row.fix2x).toFixed(1)}`);
+    dual2xPts.push(`${cx.toFixed(1)},${sy(row.dual2x).toFixed(1)}`);
+    el("text", {x: cx, y: H + 15, "text-anchor": "middle", class: "axis-text"}, g, row.sym);
+  });
+  el("polyline", {fill: "none", stroke: "var(--chart-5)", "stroke-width": 2.1, points: fix2xPts.join(" ")}, g);
+  el("polyline", {fill: "none", stroke: "var(--chart-3)", "stroke-width": 2.1, "stroke-dasharray": "4 3", points: dual2xPts.join(" ")}, g);
+  D.s2.forEach((row, i) => {
+    const cx = slot * (i + 0.5);
+    el("circle", {cx, cy: sy(row.fix2x), r: 3.2, fill: "var(--chart-5)"}, g);
+    el("circle", {cx, cy: sy(row.dual2x), r: 3.2, fill: "var(--chart-3)", stroke: "var(--card)", "stroke-width": 1}, g);
+  });
+})();
+
+// --- CHART 3: Stage 3 Timeframe Ladder ---
+function renderChart3(sym) {
+  const svg = document.getElementById("chart3");
+  svg.innerHTML = "";
+  const rows = D.s3[sym];
+  const m = {l: 38, r: 18, t: 14, b: 36}, W = 696 - m.l - m.r, H = 215 - m.t - m.b;
+  const g = el("g", {transform: `translate(${m.l},${m.t})`}, svg);
+  const yMin = 40, yMax = 88;
+  const sx = i => (i / (rows.length - 1)) * W;
+  const sy = v => H - ((v - yMin) / (yMax - yMin)) * H;
+
+  [45, 55, 65, 75, 80, 85].forEach(yv => {
+    const y = sy(yv);
+    el("line", {x1: 0, x2: W, y1: y, y2: y, class: yv === 80 ? "ref-line" : "grid-line"}, g);
+    el("text", {x: -6, y: y + 3, "text-anchor": "end", class: "axis-text"}, g, yv + "%");
+  });
+
+  rows.forEach((r, i) => {
+    el("text", {x: sx(i), y: H + 15, "text-anchor": "middle", class: "axis-text"}, g, r.tf);
+    el("text", {x: sx(i), y: H + 28, "text-anchor": "middle", class: "axis-text", opacity: 0.75}, g, "k=" + r.k.toFixed(2));
+  });
+
+  const lines = [
+    ["fix2x", "var(--chart-5)", 2.0, "4 2"],
+    ["dual2x", "var(--chart-3)", 2.2, "4 2"],
+    ["cal", "var(--chart-4)", 1.7, "2 2"],
+    ["q", "var(--chart-2)", 2.2, ""],
+    ["fix", "var(--chart-1)", 2.4, ""],
+  ];
+  lines.forEach(([k, col, sw, dash]) => {
+    const pts = rows.map((r, i) => `${sx(i).toFixed(1)},${sy(r[k]).toFixed(1)}`).join(" ");
+    const attrs = {fill: "none", stroke: col, "stroke-width": sw, points: pts};
+    if (dash) attrs["stroke-dasharray"] = dash;
+    el("polyline", attrs, g);
+    rows.forEach((r, i) => {
+      el("circle", {cx: sx(i), cy: sy(r[k]), r: 3, fill: col}, g);
+    });
+  });
+}
+renderChart3("BTC");
+document.querySelectorAll("#tfTabs .tab").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#tfTabs .tab").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderChart3(btn.dataset.sym);
+  });
+});
+</script>
+</body>
+</html>

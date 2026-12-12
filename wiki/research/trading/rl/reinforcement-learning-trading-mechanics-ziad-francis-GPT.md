@@ -6,7 +6,7 @@ Purpose: record the mechanical layer of the reinforcement-learning trading imple
 
 This is a GPT-authored external implementation analysis. It is not a Money Machine architecture decision, evidence that reinforcement learning is profitable, or approval of the repository's reported results.
 
-Related: [[concepts/supervised-trading-labels|Supervised Trading Labels]], [[research/trading/research_process_v2|Research Process V2]], [[trading/pmax|P_Max]]
+Related: [[research/trading/rl/supervised-trading-labels|Supervised Trading Labels]], [[research/trading/research_process_v2|Research Process V2]], [[concepts/pmax|P_Max]]
 
 Source snapshot: [`ZiadFrancis/Reinforcement_Trading_Part_2`](https://github.com/ZiadFrancis/Reinforcement_Trading_Part_2/tree/7615a58c33802c298ae147b14137ff36ca130590) at commit `7615a58c33802c298ae147b14137ff36ca130590`, reviewed 2026-08-30. The repository does not include its XAUUSD dataset or trained model artifacts, so the code and stored notebook outputs can be inspected but the training run cannot be independently reproduced from the repository alone.
 
@@ -370,7 +370,7 @@ The first implementation question is therefore not “Should Money Machine use P
 
 The raw *Hands-On AI Trading* extracts already cover the conceptual RL vocabulary—state, action, policy, reward, simulation, and chronological validation:
 
-- [RL hedging and the state/action/reward contract](../../raw/research/book-extracts/hands-on-ai-trading/07-better-hedging-with-reinforcement-learning.md)
-- [Problem definition across objective, target, features, scope, and constraints](../../raw/research/book-extracts/hands-on-ai-trading/03-step-1-problem-definition.md)
+- [RL hedging and the state/action/reward contract](../../../../raw/research/book-extracts/hands-on-ai-trading/07-better-hedging-with-reinforcement-learning.md)
+- [Problem definition across objective, target, features, scope, and constraints](../../../../raw/research/book-extracts/hands-on-ai-trading/03-step-1-problem-definition.md)
 
 Ziad Francis's repository adds the implementation-level bridge those extracts do not fully specify: a concrete trading environment, decomposed action space, risk-relative reward, randomized trajectory training, normalization artifact, checkpoint selection, and rolling policy replacement. This page records that bridge while keeping its source-specific weaknesses out of Money Machine's default design.

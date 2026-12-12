@@ -1,0 +1,263 @@
+{
+  "symbol": "BTCUSDT",
+  "interval": "15m",
+  "gap_count": 0,
+  "archive_count": 40,
+  "models": {
+    "fixed_atr14": {
+      "slices": 36,
+      "total_bars": 96768,
+      "pooled_coverage": 0.769955,
+      "slice_cov_min": 0.741443,
+      "slice_cov_q25": 0.764044,
+      "slice_cov_median": 0.770275,
+      "slice_cov_q75": 0.776228,
+      "slice_cov_max": 0.795759,
+      "slice_cov_std": 0.010415,
+      "worst_slice": "2025-09-07..2025-10-04",
+      "best_slice": "2024-03-24..2024-04-20",
+      "pooled_low_breach": 0.119606,
+      "pooled_high_breach": 0.114945,
+      "pooled_both_breach": 0.004506,
+      "pooled_width_bps": 66.303,
+      "pooled_actual_hl_bps": 33.1538,
+      "width_to_actual_ratio": 1.9999,
+      "pooled_endpoint_mae_bps": 20.7988,
+      "k_median": 1.0,
+      "k_min": 1.0,
+      "k_max": 1.0
+    },
+    "fixed_atr1": {
+      "slices": 36,
+      "total_bars": 96768,
+      "pooled_coverage": 0.681331,
+      "slice_cov_min": 0.646577,
+      "slice_cov_q25": 0.671596,
+      "slice_cov_median": 0.680432,
+      "slice_cov_q75": 0.691685,
+      "slice_cov_max": 0.706845,
+      "slice_cov_std": 0.014028,
+      "worst_slice": "2025-09-07..2025-10-04",
+      "best_slice": "2024-11-03..2024-11-30",
+      "pooled_low_breach": 0.166636,
+      "pooled_high_breach": 0.1612,
+      "pooled_both_breach": 0.009166,
+      "pooled_width_bps": 66.3125,
+      "pooled_actual_hl_bps": 33.1538,
+      "width_to_actual_ratio": 2.0002,
+      "pooled_endpoint_mae_bps": 21.1854,
+      "k_median": 1.0,
+      "k_min": 1.0,
+      "k_max": 1.0
+    },
+    "q10_q90_atr14": {
+      "slices": 36,
+      "total_bars": 96768,
+      "pooled_coverage": 0.801753,
+      "slice_cov_min": 0.779018,
+      "slice_cov_q25": 0.797526,
+      "slice_cov_median": 0.801525,
+      "slice_cov_q75": 0.805804,
+      "slice_cov_max": 0.816592,
+      "slice_cov_std": 0.008163,
+      "worst_slice": "2024-02-25..2024-03-23",
+      "best_slice": "2025-12-28..2026-01-24",
+      "pooled_low_breach": 0.100395,
+      "pooled_high_breach": 0.101221,
+      "pooled_both_breach": 0.003369,
+      "pooled_width_bps": 69.6248,
+      "pooled_actual_hl_bps": 33.1538,
+      "width_to_actual_ratio": 2.1001,
+      "pooled_endpoint_mae_bps": 22.0982
+    },
+    "q10_q90_atr14_centered": {
+      "slices": 36,
+      "total_bars": 96768,
+      "pooled_coverage": 0.802135,
+      "slice_cov_min": 0.78125,
+      "slice_cov_q25": 0.798456,
+      "slice_cov_median": 0.801525,
+      "slice_cov_q75": 0.807664,
+      "slice_cov_max": 0.819196,
+      "slice_cov_std": 0.007798,
+      "worst_slice": "2024-02-25..2024-03-23",
+      "best_slice": "2025-12-28..2026-01-24",
+      "pooled_low_breach": 0.10302,
+      "pooled_high_breach": 0.098183,
+      "pooled_both_breach": 0.003338,
+      "pooled_width_bps": 69.6248,
+      "pooled_actual_hl_bps": 33.1538,
+      "width_to_actual_ratio": 2.1001,
+      "pooled_endpoint_mae_bps": 22.0975
+    },
+    "calibrated_sym_atr14": {
+      "slices": 36,
+      "total_bars": 96768,
+      "pooled_coverage": 0.798373,
+      "slice_cov_min": 0.779762,
+      "slice_cov_q25": 0.79269,
+      "slice_cov_median": 0.799107,
+      "slice_cov_q75": 0.802455,
+      "slice_cov_max": 0.820685,
+      "slice_cov_std": 0.008382,
+      "worst_slice": "2025-09-07..2025-10-04",
+      "best_slice": "2024-03-24..2024-04-20",
+      "pooled_low_breach": 0.105024,
+      "pooled_high_breach": 0.100136,
+      "pooled_both_breach": 0.003534,
+      "pooled_width_bps": 70.3331,
+      "pooled_actual_hl_bps": 33.1538,
+      "width_to_actual_ratio": 2.1214,
+      "pooled_endpoint_mae_bps": 22.3895,
+      "k_median": 1.0608,
+      "k_min": 1.0399,
+      "k_max": 1.0935
+    },
+    "q10_q90_dual_atr": {
+      "slices": 36,
+      "total_bars": 96768,
+      "pooled_coverage": 0.800595,
+      "slice_cov_min": 0.763393,
+      "slice_cov_q25": 0.795201,
+      "slice_cov_median": 0.802083,
+      "slice_cov_q75": 0.808129,
+      "slice_cov_max": 0.816964,
+      "slice_cov_std": 0.011837,
+      "worst_slice": "2024-02-25..2024-03-23",
+      "best_slice": "2025-12-28..2026-01-24",
+      "pooled_low_breach": 0.100395,
+      "pooled_high_breach": 0.101376,
+      "pooled_both_breach": 0.002366,
+      "pooled_width_bps": 69.3122,
+      "pooled_actual_hl_bps": 33.1538,
+      "width_to_actual_ratio": 2.0906,
+      "pooled_endpoint_mae_bps": 21.6333
+    },
+    "q50_atr14": {
+      "slices": 36,
+      "total_bars": 96768,
+      "pooled_coverage": 0.138817,
+      "slice_cov_min": 0.099702,
+      "slice_cov_q25": 0.129836,
+      "slice_cov_median": 0.139323,
+      "slice_cov_q75": 0.14574,
+      "slice_cov_max": 0.164435,
+      "slice_cov_std": 0.015363,
+      "worst_slice": "2025-11-02..2025-11-29",
+      "best_slice": "2024-06-16..2024-07-13",
+      "pooled_low_breach": 0.498347,
+      "pooled_high_breach": 0.500455,
+      "pooled_both_breach": 0.137618,
+      "pooled_width_bps": 24.9375,
+      "pooled_actual_hl_bps": 33.1538,
+      "width_to_actual_ratio": 0.7522,
+      "pooled_endpoint_mae_bps": 10.9316
+    }
+  },
+  "regimes": {
+    "fixed_atr14": {
+      "up to 0.5x": {
+        "n": 8736,
+        "pooled_coverage": 0.864125,
+        "pooled_width_bps": 61.7622,
+        "pooled_actual_hl_bps": 23.8535
+      },
+      "0.5x to 1x": {
+        "n": 52100,
+        "pooled_coverage": 0.820576,
+        "pooled_width_bps": 66.3459,
+        "pooled_actual_hl_bps": 29.6383
+      },
+      "1x to 2x": {
+        "n": 31505,
+        "pooled_coverage": 0.706428,
+        "pooled_width_bps": 67.0091,
+        "pooled_actual_hl_bps": 37.9459
+      },
+      "above 2x": {
+        "n": 4427,
+        "pooled_coverage": 0.440479,
+        "pooled_width_bps": 69.7334,
+        "pooled_actual_hl_bps": 58.7757
+      }
+    },
+    "q10_q90_atr14": {
+      "up to 0.5x": {
+        "n": 8736,
+        "pooled_coverage": 0.891598,
+        "pooled_width_bps": 65.1638,
+        "pooled_actual_hl_bps": 23.8535
+      },
+      "0.5x to 1x": {
+        "n": 52100,
+        "pooled_coverage": 0.849155,
+        "pooled_width_bps": 69.6699,
+        "pooled_actual_hl_bps": 29.6383
+      },
+      "1x to 2x": {
+        "n": 31505,
+        "pooled_coverage": 0.742581,
+        "pooled_width_bps": 70.3143,
+        "pooled_actual_hl_bps": 37.9459
+      },
+      "above 2x": {
+        "n": 4427,
+        "pooled_coverage": 0.487689,
+        "pooled_width_bps": 72.9898,
+        "pooled_actual_hl_bps": 58.7757
+      }
+    },
+    "calibrated_sym_atr14": {
+      "up to 0.5x": {
+        "n": 8736,
+        "pooled_coverage": 0.884501,
+        "pooled_width_bps": 65.5691,
+        "pooled_actual_hl_bps": 23.8535
+      },
+      "0.5x to 1x": {
+        "n": 52100,
+        "pooled_coverage": 0.8462,
+        "pooled_width_bps": 70.3728,
+        "pooled_actual_hl_bps": 29.6383
+      },
+      "1x to 2x": {
+        "n": 31505,
+        "pooled_coverage": 0.739248,
+        "pooled_width_bps": 71.0737,
+        "pooled_actual_hl_bps": 37.9459
+      },
+      "above 2x": {
+        "n": 4427,
+        "pooled_coverage": 0.486334,
+        "pooled_width_bps": 73.9957,
+        "pooled_actual_hl_bps": 58.7757
+      }
+    },
+    "q10_q90_dual_atr": {
+      "up to 0.5x": {
+        "n": 8736,
+        "pooled_coverage": 0.784913,
+        "pooled_width_bps": 50.3932,
+        "pooled_actual_hl_bps": 23.8535
+      },
+      "0.5x to 1x": {
+        "n": 52100,
+        "pooled_coverage": 0.802764,
+        "pooled_width_bps": 62.5107,
+        "pooled_actual_hl_bps": 29.6383
+      },
+      "1x to 2x": {
+        "n": 31505,
+        "pooled_coverage": 0.801682,
+        "pooled_width_bps": 78.7699,
+        "pooled_actual_hl_bps": 37.9459
+      },
+      "above 2x": {
+        "n": 4427,
+        "pooled_coverage": 0.798283,
+        "pooled_width_bps": 119.3846,
+        "pooled_actual_hl_bps": 58.7757
+      }
+    }
+  }
+}

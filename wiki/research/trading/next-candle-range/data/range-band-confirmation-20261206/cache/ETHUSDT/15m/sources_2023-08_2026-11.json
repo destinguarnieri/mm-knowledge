@@ -1,0 +1,202 @@
+[
+  {
+    "file": "ETHUSDT-15m-2023-08.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-08.zip",
+    "sha256": "b8e1882d9bf4ca6755794b20e8631fe2f030a05e252d0c94d14d4f0638aa33bf"
+  },
+  {
+    "file": "ETHUSDT-15m-2023-09.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-09.zip",
+    "sha256": "a4f6804bd2edb66ff385d70a029a52447e68f31d94cccc803aafe34bb537d8ce"
+  },
+  {
+    "file": "ETHUSDT-15m-2023-10.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-10.zip",
+    "sha256": "ecd769121c93962daf9cd5ebfc251e44466db72cf9e1487ce343888056dfadd4"
+  },
+  {
+    "file": "ETHUSDT-15m-2023-11.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-11.zip",
+    "sha256": "cd0ddd41ffd597a7c886cc84406c7e12d8de1d1a330680e9f47fe50f474f46ec"
+  },
+  {
+    "file": "ETHUSDT-15m-2023-12.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2023-12.zip",
+    "sha256": "8df8f98f81eda3ffc0a3514d9b643c0701c433fb2ee2241dac4e04abe6d312c1"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-01.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-01.zip",
+    "sha256": "297428b35c676c697975fb7e9e9d3ca4c00f89ac7796df5560854822764b0d1c"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-02.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-02.zip",
+    "sha256": "ace924d4afcd55ee43df9ed33423196099ffa83df6043c1310a110df0b3752d5"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-03.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-03.zip",
+    "sha256": "9f3b2fc59cc0e30fe2baf0d27dd1f561672f1daf9575b0e7b24fab22e0231734"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-04.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-04.zip",
+    "sha256": "e9c10a021e622dd6728b6114dab2c3549e3d52d7d75ca9aea4530cf8e1313413"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-05.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-05.zip",
+    "sha256": "b29d1019e7c8e01eaf9ef096b7e85932918ec652e7b67afeee86e877de6453e6"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-06.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-06.zip",
+    "sha256": "8185a2fec997ba390b15af9c10bfcd1373c9e2cea18eec0e1a24f2380e99de36"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-07.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-07.zip",
+    "sha256": "c2fded10ec36eddc4e87df6850c87d7e0d2d8b21992eb6ab693ee7913e3dd426"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-08.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-08.zip",
+    "sha256": "9dbda411a4624f5546de5f42c7f49fdc50e91878d59fcd1f0cf331cb42f8a3d8"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-09.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-09.zip",
+    "sha256": "57e07af5a0862da969e4b69e8ea0f9d303a7fb691e3b75280ed4e919aa09001a"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-10.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-10.zip",
+    "sha256": "43e59e7052b1851de4718a041695d437b7d1839382db260002c5c184823dbf95"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-11.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-11.zip",
+    "sha256": "f44d3cbcc68e41841d473bcd04394b3479fa0ebbe7390395294f1fd177f1420c"
+  },
+  {
+    "file": "ETHUSDT-15m-2024-12.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2024-12.zip",
+    "sha256": "9a6a745d78d3820463c93eb39e8d566f399cd6632facc5331333d8820c1ee16c"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-01.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-01.zip",
+    "sha256": "e4583eaeb9f60a36f51edc0c420c5dae46ada08a95a2e187cc37a6d4ca01da2c"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-02.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-02.zip",
+    "sha256": "0ffea7062a8ddcce2cc352a37f0329cdb172cab2128da90f00d4e4faa276e70b"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-03.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-03.zip",
+    "sha256": "b85a8fdf1e969d04b4035672b2f3e04e42dfbadf2697e103f1ce8556c9df33ba"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-04.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-04.zip",
+    "sha256": "e0425f5d963857b2a66ed2a5a8da635182633a33d8388c723fe9e255ae9e783a"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-05.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-05.zip",
+    "sha256": "08a8b62945c67b1c6cb7852290865421033e6b629585d222d0120927938b3c0e"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-06.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-06.zip",
+    "sha256": "9cf0b46281a62106d755ca9ee79b91b456dd71fad45f9e63d967f1e59fe44955"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-07.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-07.zip",
+    "sha256": "474a1539ea3341ecd1225144d447a0e465a5bdf104a773d1466b2a69b9b285a9"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-08.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-08.zip",
+    "sha256": "22be96c56c387830ba231b125faef3d5dca790d5bba400be1c7943e76828859f"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-09.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-09.zip",
+    "sha256": "a13d3ec67f1d3a3a0f64958c0ebf44408f586c0763b98ad61d5a053b38e4140b"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-10.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-10.zip",
+    "sha256": "791ea1d15568f9654251e133166b5811ed9dd2a870d0430a1f770ae1d4be9634"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-11.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-11.zip",
+    "sha256": "c990b42346cfa801272495c3eab589298df0f53df7bf503b64c6407c8148e87e"
+  },
+  {
+    "file": "ETHUSDT-15m-2025-12.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2025-12.zip",
+    "sha256": "976ec3149859d3dfcb1fad77e61765fa54e515b16191c0acc068c68a8410f344"
+  },
+  {
+    "file": "ETHUSDT-15m-2026-01.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2026-01.zip",
+    "sha256": "447a9db9356fac7d162cf485d5ac4488a587dc053ac0a59f35f24cae84e6403d"
+  },
+  {
+    "file": "ETHUSDT-15m-2026-02.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2026-02.zip",
+    "sha256": "71de116aeb4643bad5eba4537673f1b1aea22f33064780bf6fa636429f63415a"
+  },
+  {
+    "file": "ETHUSDT-15m-2026-03.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2026-03.zip",
+    "sha256": "8070870b512ab7c312329a7fc1a45217fc7aff5ed7bbb4f805d96caf7c99fd5d"
+  },
+  {
+    "file": "ETHUSDT-15m-2026-04.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2026-04.zip",
+    "sha256": "d9974b77eb5b1b37c1b6b82f064a4edbb8c0b2a0531fbee487e3a34e519da6be"
+  },
+  {
+    "file": "ETHUSDT-15m-2026-05.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2026-05.zip",
+    "sha256": "3db40bf90a856aa0977bcac53c46750c174b58c9e0a438ea9803948e81d42260"
+  },
+  {
+    "file": "ETHUSDT-15m-2026-06.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2026-06.zip",
+    "sha256": "d4d7c7087b6813c219c39c1cfcb7b3f5c493551b94d33a8d7c6ee0b7201f010a"
+  },
+  {
+    "file": "ETHUSDT-15m-2026-07.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2026-07.zip",
+    "sha256": "6d35d18663150fc242eec9fb2f4d3ed220081c849994020f728e93556f7a9f50"
+  },
+  {
+    "file": "ETHUSDT-15m-2026-08.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2026-08.zip",
+    "sha256": "468f78cf3a11df085e538ae44edfe73ad9bf69ba8ab7bed83788aad26ad538bb"
+  },
+  {
+    "file": "ETHUSDT-15m-2026-09.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2026-09.zip",
+    "sha256": "1dc572ea53979b37c55d950b2a8ad337eb3846cdcfd85864a609c70c526d934a"
+  },
+  {
+    "file": "ETHUSDT-15m-2026-10.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2026-10.zip",
+    "sha256": "364819225740c57472bace9e2199ad02a581c9dad815994efaac1df10cfe19d2"
+  },
+  {
+    "file": "ETHUSDT-15m-2026-11.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/15m/ETHUSDT-15m-2026-11.zip",
+    "sha256": "728a097b83370d36c3c286e3d8f8211e791b79c9939bfcce780adfe41bbe95fb"
+  }
+]

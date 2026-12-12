@@ -212,7 +212,7 @@ Status: in progress; committed at Destin’s request as `68b667c6`.
 
 BacktestStrategy now owns a sizing snapshot dictionary, populated only by callers opting into periodic sizing. At most one immutable SizingSnapshot is retained per configured asset: anchor/capture timestamps, elapsed period index, interval seconds and PositionSizing (reference units plus optional maximum units). Rollover replaces the prior entry; no per-candle sizing history is retained. Space is O(configured assets) per strategy instance, independent of run length. Continuous mode removes any entry and uses fresh sizing; fresh runs start empty. No mid-run persistence/recovery was added.
 
-Example, Kitchen Sink, MACD and Combo opt in through SIZING_REFRESH_INTERVAL_SECONDS (positive seconds; null continuous default). Kitchen Sink refreshes before its execution gate; all four retain current signal, post-mapping volatility adjustment and execution behavior. Capital and broker accounting remain live. Calculation failures do not replace retained state. Details and verification: [sizing.md](../../raw/research/concepts/sizing.md#elapsed-unit-snapshots--2026-11-12).
+Example, Kitchen Sink, MACD and Combo opt in through SIZING_REFRESH_INTERVAL_SECONDS (positive seconds; null continuous default). Kitchen Sink refreshes before its execution gate; all four retain current signal, post-mapping volatility adjustment and execution behavior. Capital and broker accounting remain live. Calculation failures do not replace retained state. Details and verification: [sizing.md](../research/trading/sizing/sizing.md#elapsed-unit-snapshots--2026-11-12).
 
 ## ATR v1 feature state — 2026-11-16
 

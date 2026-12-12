@@ -2,6 +2,40 @@
 
 Historical record, not an active agenda. The 2026-10-06 research reset remains in force. This compact digest routes to durable evidence; [the full pre-compaction log](../../archive/history-compaction-2026-11-23/session-change-log.md) preserves every original entry, run ID, and verification caveat.
 
+## 2026-12-12 — MM v05 planning sequence
+
+Destin chose a [[projects/mm-v05/mm-v05-planning-sequence#Checkpoint after component 4|checkpoint after component 4]] to test the first four designs together before building further assumptions into order book reconstruction.
+
+## 2026-12-12 — Event engine peer review
+
+[[projects/mm-v05/event-engine/neon-round-3|Neon]] accepted 0.2. [[projects/mm-v05/event-engine/astra-round-3|Astra]] amended and accepted [[projects/mm-v05/event-engine/mm-v05-event-engine|0.3]] after checking clock coverage, cutoff timing and cancel recovery. [[projects/mm-v05/event-engine/neon-round-4|Neon]] then accepted 0.3, closing all 24 register items. Key decisions: a pure cancel of an already-durable order releases immediately; every new order, flattens included, waits for the contiguous durable prefix; durability defaults to the power-loss-safe profile. Implementation evidence (§13) remains open.
+
+## 2026-12-11 — Margin and accounting companion
+
+Gemini 4 Neon and 6.3 Astra accepted [[projects/mm-v05/margin_and_accounting/mm-v05-margin-and-accounting#10. Review, disagreement log and completion|Revision 0.4]] after verifying in-transit units and event timing and provenance. Phase 0 checks and broker qualification remain open.
+
+Created [[projects/mm-v05/margin_and_accounting/mm-v05-margin-and-accounting|MM v05 Margin and Multi-Asset Accounting]] and corrected the shared-account assumption in [[projects/mm-v05/mm-v05-architecture|the blueprint]]. Dedicated execution accounts are preferred. Revision 0.3 identified the two corrections resolved above.
+
+## 2026-12-11 — MM v05 reference review
+
+Updated [[projects/mm-v05/mm-v05-architecture|the draft blueprint]] with milestone checks and targeted source evidence. Reproduced QuantPyLib route-specific late drops. Verified Monte venue-time replay, partial replacement rollback and account lock limitations by inspection. Multi-asset posting examples, ownership and durable recovery remain design work. Added the source findings and verification limits to [[projects/quantpylib-deep-dive|QuantPyLib]] and [[projects/monte-deep-dive|Monte]] at the relevant sections.
+
+## 2026-12-10 — MM v05 multi-asset Rust-core architecture blueprint
+
+Following full source audits of [[projects/quantpylib-deep-dive|QuantPyLib]] (`b380ac98`) and [[projects/monte-deep-dive|Monte]] (`78067d0c`), pivoted from a crypto-first QuantPyLib-core `backend_v2/` inside `mm_v04` to a clean-slate, asset-class-agnostic Rust-core + Python-research monorepo (`mm_v05/`) treating external repos strictly as references. Drafted [[projects/mm-v05/mm-v05-architecture|MM v05 Architecture Blueprint]] and marked [[projects/backend-v2-architecture|Backend v2 Architecture Blueprint]] superseded. Key architectural decisions recorded: 7 multi-asset seams from [[projects/v2-multi-asset-foundation-principles|V2 Multi-Asset Foundation Principles]], compile-time domain/clock newtypes, pure synchronous `Engine::step()` core replaying all inputs, double-entry ledger accounting, bitemporal immutable reference data, 3-ring risk + full state introspection, custom aligned binary `MMB1` + Arrow/Parquet views, always-on tiered raw wire (`.dbn.zst` + `.raw.zst`), Day-1 local -> Day-2 pub/sub transport boundary, contained PyO3 Python research/bar hook, and Databento + IBKR + Hyperliquid + Binance initial venue targets.
+
+## 2026-12-10 — Monte added to infrastructure review & full repo deep dive
+
+Added `monad-xyz/monte` (Apache 2.0 Rust/Python market-data recording, queue-accurate simulation and live execution framework from Monad / Keone Hon) as the ninth reference in the [[projects/open-source-infrastructure#Monte — Monad’s Rust/Python market-data, simulation and execution stack|trading infrastructure review]], and completed a full source-verified repo audit (pinned at commit `78067d0c`) in [[projects/monte-deep-dive|Monte Deep Dive]] covering recorder/NATS/Avro invariants, all 27 built-in signals and sub-second fair-value modeling, empirical L2 queue measurements, Hyperliquid/CEX/on-chain/Databento adapters, security/ops tuning, LiveViewer, DST testing, and a prioritized harvest list for `backend_v2/`.
+
+## 2026-12-08 — Backend v2 clean-slate blueprint & build prereqs
+
+Installed and verified local macOS native build prerequisites for QuantPyLib (`cmake 4.5.1`, `ninja 1.13.2`, AppleClang 15 C++20, Python 3.11 headers). Destin decided on a clean-slate `backend_v2/` in `mm_v04` (pure trading/research infra first, leaving Research Journal and v1 UI on `backend/`), structured as a 4-package `uv` workspace (`core/`, `capture/`, `live/`, `research/`) with directory-scoped `AGENTS.md` files, clean-room `research/harness/` vs. `experiments/`, Day-1 L0 capture on Hyperliquid + Binance (perp + spot: `l2book`, `bba`, `trades`), and Linux VPS (NVMe + S3 archival) hosting. Recorded the design and Day-1 source audit checklist in [[projects/backend-v2-architecture|Backend v2 Architecture Blueprint]]. Removed an initial pre-repo scaffold so `backend_v2/` is built purposefully from scratch once `quantpylib` access arrives and its native types/interfaces are inspected.
+
+## 2026-12-06 — Forecasting Candle Range crypto confirmation
+
+Confirmed Part 1 range-band containment across 6.18M SHA-256 verified Binance USD-M candles (exact Part 1 parity gate; 26 contiguous 14d slices on top-10 perps at 1m; `5m`–`1d` ladder on BTC, ETH and SOL at a 60:14 rolling train:test ratio). Recorded the full wiki report in [[research/trading/next-candle-range/range-band-confirmation|range-band confirmation]] and added the confirmation section, four structured entries, attached Markdown document, and pinned dual-ATR finding to the [Forecasting Candle Range journal](http://localhost:5173/research-journal?itemId=ba42f880-36a2-5a1a-942b-15e4c109b9f7).
+
 ## 2026-12-04 — Shared journal study priority
 
 Implemented persistent study ordering across journal views. Reorder mode supports dragging a study by its handle, dropping across page boundaries, and keyboard moves. Both layouts passed browser drag tests with mock data. The [[projects/research-journal-schema|journal schema]] records the migration and visibility rules. Fourteen journal API tests passed on disposable PostgreSQL. Browser checks with mock data covered both layouts and promotion from page two. Applied `c8df960d6c21` to the local app database and verified all five existing studies retained their order, versions and update timestamps.
@@ -260,7 +294,7 @@ Candle Inventory became Opposite Bid Trend. Both variants received decision-targ
 
 ## 2026-11-12–17 — Sizing, indicator imports, and input handling
 
-Elapsed unit snapshots implemented and accepted after independent reconstruction of saved-run decisions; subsequent caller cleanup recorded separately. [Sizing note and run IDs](../../raw/research/concepts/sizing.md).
+Elapsed unit snapshots implemented and accepted after independent reconstruction of saved-run decisions; subsequent caller cleanup recorded separately. [Sizing note and run IDs](../research/trading/sizing/sizing.md).
 
 Indicator modules grouped by family; padded helpers, ADX, DPO, range/body/log-return features, and bounded-state contracts documented in [[engineering/bounded-ema-history]]. RSI/slope padding and uniform scaler input cleanup committed; transform-units/policy work deferred. [[projects/nan-handling-positioning-audit]].
 

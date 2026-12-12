@@ -254,7 +254,7 @@ The current patch retains portfolio sizing capital × instrument_weight × instr
 The related notes broaden the possible decision interface:
 
 - [[inventory-conditioned-signals-and-marginal-edge]]: ask whether another unit is worthwhile given existing inventory; preserve forecast edge, inventory penalty, and execution cost separately.
-- [Inventory-risk condensation](inventory_risk%5B1105.3115%5D_CONDENSE.md): distinguish desired inventory from the price, probability, and speed of acquiring or reducing it; recomputation and order modification can have different clocks.
+- [Inventory-risk condensation](../../../../raw/research/concepts/inventory_risk%5B1105.3115%5D_CONDENSE.md): distinguish desired inventory from the price, probability, and speed of acquiring or reducing it; recomputation and order modification can have different clocks.
 - [[from-position-targets-to-transition-kernels]]: evaluate actions through their possible future inventory paths, persistence, and exit difficulty.
 
 These are research inputs, not adopted production models. A normalized EMAC score is not automatically a monetary edge that can be compared directly with transaction costs; units and horizon must be defined before doing that.

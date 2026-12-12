@@ -1,0 +1,33 @@
+# MM v05 planning sequence
+
+Status: in progress
+
+**Pause the design roundtables after component 4.** Before starting component 5, run a small offline test that exercises the first four designs together. This is the first point where we can check whether instrument identity, stored market data, event ordering and accounting agree on the same history.
+
+The reviewers accepted [[projects/mm-v05/margin_and_accounting/mm-v05-margin-and-accounting|Accounting Rev 0.4]] and [[projects/mm-v05/event-engine/mm-v05-event-engine|Event Engine Rev 0.3]] at the design level. Executable verification remains open.
+
+| Order | Functional component | Primary references |
+| --- | --- | --- |
+| 1 | Multi-asset margin and accounting | MM original design, broker and exchange specifications |
+| 2 | Deterministic event engine, time and replay | Monte + QPL |
+| 3 | Instrument identity, security master and reference data | Databento, IBKR, Monte |
+| 4 | Market data capture, storage and recovery | QPL QBN2, Monte, Databento DBN |
+| **Pause** | **Test components 1–4 together** | See checkpoint below |
+| 5 | Order book reconstruction and feed integrity | Monte, QPL, exchange specifications |
+| 6 | Order management and execution lifecycle | Monte + QPL |
+| 7 | Exchange simulation and fill modeling | Monte + QPL |
+| 8 | Signal graph, feature computation and strategy lifecycle | Monte primarily |
+| 9 | Research framework, model fitting and deployment parity | Monte + QPL |
+| 10 | Live runtime, recovery and operational infrastructure | Monte primarily |
+
+## Checkpoint after component 4
+
+Use one crypto instrument and one listed future. Start with a short, fixed input history for each.
+
+1. Resolve each instrument against the reference data available at the time. Write the market events to `MMB1` and read them back. Check identities, timestamps and packet boundaries against the originals.
+2. Replay the events through the engine with a timer and a scripted fill. Check the order of observations and the resulting ledger postings against hand-worked expectations.
+3. Repeat from the start and from a checkpoint taken before the fill. Require identical ordered outputs and final state in all three runs.
+
+**Before resuming with component 5**, record what ran, which assumptions failed and what remains untested. Resolve any disagreement between the four designs that would change how the order book consumes events.
+
+The scripted fill leaves matching and order management for later. The [[projects/mm-v05/mm-v05-architecture#9. Phased Delivery Roadmap|Phase 2 trading proof]] still covers risk, order management, simulated execution, accounting and Python readback. The [[projects/mm-v05/event-engine/mm-v05-event-engine#13. Implementation and evidence checklist|event engine verification checklist]] remains open.

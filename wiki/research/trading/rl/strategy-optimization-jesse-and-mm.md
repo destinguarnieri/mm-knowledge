@@ -4,7 +4,7 @@ Status: draft
 
 Purpose: record exactly how Jesse currently searches strategy parameters, identify the useful mechanics independent of Jesse's platform, and specify a Money Machine version that treats optimization as bounded search plus robustness testing rather than as a machine for finding the highest historical score.
 
-Related: [[concepts/supervised-trading-labels|Supervised Trading Labels]], [[research/trading/research_process_v2|Research Process V2]], [[trading/pmax|P_Max]]
+Related: [[research/trading/rl/supervised-trading-labels|Supervised Trading Labels]], [[research/trading/research_process_v2|Research Process V2]], [[concepts/pmax|P_Max]]
 
 Source snapshot: Jesse `master` at commit [`d53f6d1`](https://github.com/jesse-ai/jesse/tree/d53f6d16446e61284f7d0ad297dfb5a70b1d1ae0), reviewed 2026-08-30. The implementation may change after this commit.
 
@@ -28,7 +28,7 @@ store and rank the completed trial
 
 Jesse imports Optuna and creates an Optuna study, but Optuna does not generate the candidate parameters. Jesse samples parameters directly with NumPy and adds the completed result to Optuna afterward. Ray supplies parallel execution. In this implementation, Optuna is principally a trial schema, persistence layer, and best-trial index—not the search algorithm.
 
-This is separate from supervised model training. Optimization searches control settings by evaluating complete strategy runs. Supervised training fits a function from point-in-time features to later-resolved labels. An optimizer can wrap a supervised pipeline, but it does not replace the feature/label/model-fitting lifecycle described in [[concepts/supervised-trading-labels|Supervised Trading Labels]].
+This is separate from supervised model training. Optimization searches control settings by evaluating complete strategy runs. Supervised training fits a function from point-in-time features to later-resolved labels. An optimizer can wrap a supervised pipeline, but it does not replace the feature/label/model-fitting lifecycle described in [[research/trading/rl/supervised-trading-labels|Supervised Trading Labels]].
 
 ## Part I — What exactly Jesse is doing
 

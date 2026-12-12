@@ -3,7 +3,7 @@
 Status: draft
 Updated: 2026-11-30
 
-A running note on how we enter, adjust, and exit positions. The companion [Sizing note](sizing.md) covers how we choose a target position. The execution question is how and when to trade from current inventory toward that target.
+A running note on how we enter, adjust, and exit positions. The companion [Sizing note](../sizing/sizing.md) covers how we choose a target position. The execution question is how and when to trade from current inventory toward that target.
 
 ## Shared markout principle
 
@@ -39,7 +39,7 @@ Provide liquidity between the current price and the chosen trend line. With a lo
 
 After a fill, quote the inventory back **away from the trend line**, using the shared markout distance measured from the fill. A filled bid becomes an offer above the buy price. A filled offer becomes a bid below the sell price.
 
-![Bid Trend chart with shaded areas showing where limit orders could be placed](bid-trend-limit-order-zones.png)
+![Bid Trend chart with shaded areas showing where limit orders could be placed](../../../../raw/research/concepts/bid-trend-limit-order-zones.png)
 
 ### Range Maker
 

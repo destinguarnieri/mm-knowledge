@@ -4,7 +4,7 @@ Status: current
 
 Purpose: the named set of event-study shapes available to Money Machine research. Choose from this menu. Do not pattern-match the nearest existing study file — that is how a wrong instrument propagates from one program to the next.
 
-Related: [[trading/pmax|P_Max]] · [[research/trading/research_index|Research Board]]
+Related: [[concepts/pmax|P_Max]] · [[research/trading/research_index|Research Board]]
 
 ## Choosing a shape
 

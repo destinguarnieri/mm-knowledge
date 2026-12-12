@@ -6,7 +6,6 @@ Purpose: Money Machine's foundational model of market opportunity. P_Max asserts
 
 This is an asset-class-agnostic theory. Nothing below depends on a particular venue, instrument, or market structure.
 
-Related: [[trading/concepts|Trading Concepts]] · [[trading/catalog_v1|Trading Catalog]]
 
 ---
 
@@ -40,7 +39,7 @@ This is the standard Money Machine research protocol. An agent that returns a ve
 |---|---|
 | `T` | length of the evaluation window |
 | `Δt` | action resolution — the shortest interval at which a decision can be made *and executed* |
-| `σ` | volatility per unit time |
+| `σ` | return volatility (standard deviation of return per `√time`) |
 | `c` | round-trip transaction cost, as a fraction of price (fees + spread) |
 | `φ` | policy efficiency — fraction of each available move the strategy actually captures |
 | `Q` | position size |
@@ -56,7 +55,7 @@ This is the standard Money Machine research protocol. An agent that returns a ve
 The original phrasing — *"the maximum extractable value"* — is unbounded as written. Summing absolute price movements is the **total variation** of the path, and for any diffusion-like process total variation diverges as sampling resolution goes to zero:
 
 ```
-TV(Δt)  =  (T/Δt) · E|ΔP|  =  (T/Δt) · σ√Δt · √(2/π)  =  σT√(2/π) · Δt^(−1/2)   →   ∞   as Δt → 0
+TV(Δt)  =  (T/Δt) · E|ΔP/P|  =  (T/Δt) · σ√Δt · √(2/π)  =  σT√(2/π) · Δt^(−1/2)   →   ∞   as Δt → 0
 ```
 
 (First-order variation diverges; quadratic variation converges, which is realized volatility. They are different objects.)
@@ -73,14 +72,16 @@ Consequence worth stating plainly: **P_Max is not a property of the price series
 
 ### 4.2 Costs create an interior optimum
 
-Gross opportunity grows as resolution gets finer, but so does the number of round trips:
+Gross opportunity grows as resolution gets finer. Under the simplifying assumption of one round-trip transaction per `Δt` interval, total cost grows faster:
 
 ```
 gross(Δt)  =  φ · σT√(2/π) · Δt^(−1/2)        grows as Δt^(−1/2)
 cost(Δt)   =  c · T · Δt^(−1)                 grows as Δt^(−1)
 ```
 
-Cost diverges faster. Net value therefore rises, peaks, and collapses. Setting `d/dΔt [gross − cost] = 0`:
+*(Note: charging `c` on every `Δt` bar is a forced-turnover idealization, not a physical law. A policy that holds across consecutive same-sign moves pays less per bar — e.g., flipping only on sign changes of a symmetric walk halves cost and shifts `Δt*` by a constant factor of `1/4` without changing any scaling laws — and an optimal policy with `c > 0` skips moves smaller than `c` altogether, as in §5.2.)*
+
+Because cost diverges faster under forced per-bar turnover, net value rises, peaks, and collapses. Setting `d/dΔt [gross − cost] = 0`:
 
 ```
                     2π c²
@@ -97,7 +98,7 @@ Worked example — 50% annualized volatility, 5bp round-trip cost, `φ = 1`:
 Δt*     = 2π(0.0005)² / (0.0262)²  =  0.0023 days  ≈  3.3 minutes
 ```
 
-At 1bp round-trip cost the same asset optimizes near 8 seconds. At 100% annualized volatility and 5bp, near 50 seconds. The formula behaves correctly in both directions: **more volatile → trade faster; more expensive → trade slower.**
+At 1bp round-trip cost the same asset optimizes near 8 seconds. At 100% annualized volatility and 5bp, near 50 seconds. Varying capture efficiency shows the `1/φ²` leverage: at `φ = 0.5` the 3.3-minute optimum moves to ~13 minutes, and at `φ = 0.05` it moves out to ~22 hours. The formula behaves correctly in every direction: **more volatile → trade faster; more expensive → trade slower; higher `φ` → trade faster.**
 
 ### 4.3 Policy efficiency compounds into speed
 
@@ -159,7 +160,7 @@ Under the square-root impact law, with volume proportional to time (`V ≈ v·Δ
 impact  ≈  k · σ√Δt · √(Q / (v·Δt))  =  k · σ · √(Q/v)
 ```
 
-The `Δt` cancels. **Impact per round trip is independent of timeframe** — it depends only on size relative to the volume rate. Total impact over the window still scales as `Δt^(−1)`, the same exponent as fixed costs, so impact folds cleanly into an effective cost:
+The `Δt` cancels. **Impact per round trip is independent of timeframe** — it depends only on size relative to the volume rate. *(Domain of validity: the square-root law holds in the small-participation regime `Q / (v·Δt) ≪ 1` when execution is sliced across `Δt`; crossing the book instantaneously as `Δt → 0` breaks the approximation as participation exceeds bar volume.)* Total impact over the window still scales as `Δt^(−1)`, the same exponent as fixed costs, so impact folds cleanly into an effective cost:
 
 ```
 c_eff  =  c  +  k · σ · √(Q/v)
@@ -170,20 +171,32 @@ c_eff  =  c  +  k · σ · √(Q/v)
 Substituting `c_eff` into §4.2, in the regime where impact dominates fees:
 
 ```
-Δt*  ∝  Q / v
+                 2π k²     Q
+        Δt*  =  ─────── · ───   ∝   Q / v
+                  φ²       v
 ```
 
-**Optimal timeframe scales linearly with size relative to market volume.** Double the position, halve the speed. The theory reproduces a known structural fact — large funds trade slower than small ones — from first principles, and establishes that position size and trading frequency cannot be chosen independently.
+Volatility `σ` cancels out completely — higher volatility raises gross opportunity and market impact by the same factor. **Optimal timeframe scales linearly with size relative to market volume.** Double the position, halve the speed. The theory reproduces a known structural fact — large funds trade slower than small ones — from first principles, and establishes that position size and trading frequency cannot be chosen independently.
 
 ### 6.4 Capacity when taking liquidity
 
-Gross scales linearly in `Q`. Impact cost scales as `Q^(3/2)` — more size per trip, and each trip more expensive:
+At a fixed timeframe `Δt`, gross profit scales linearly in `Q` while impact cost scales as `Q^(3/2)` — more size per trip, and each trip more expensive:
 
 ```
 net(Q)  =  a·Q  −  b·Q^(3/2)         →         Q*  =  4a² / 9b²
 ```
 
-An interior optimum in size. Past `Q*`, the marginal impact cost exceeds the marginal gross profit. This is the strategy's **capacity**.
+An interior optimum in size. Past `Q*`, the marginal impact cost exceeds the marginal gross profit. This is the strategy's **fixed-timeframe capacity**.
+
+If `Δt` is instead allowed to adjust jointly with `Q` via `Δt*(Q)` from §6.3, substituting `Δt*(Q)` back into net dollar profit yields:
+
+```
+                           φ² σ² T            Q
+Net_dollar(Q, Δt*(Q))  =  ───────── · ─────────────────────   ∼   √Q   (large Q)
+                             2π         c + k·σ·√(Q/v)
+```
+
+With fixed `φ`, total dollar profit grows as `√Q` without peaking because the actor can keep slowing `Δt*` down to absorb larger `Q`. Under joint `(Q, Δt)` optimization, capacity binds at the minimal physical ceiling `Δt*(Q) ≤ T` (you cannot hold slower than the evaluation window) or where `φ(Δt)` decays at slower horizons.
 
 ### 6.5 Fill rate when providing liquidity
 
@@ -200,10 +213,10 @@ A bid for 100 units that fills 30 before the price rises captures the move on 30
 For a fixed quoting policy and deadline, let `g_H` be the average net P&L per filled unit under a specified exit rule, including fees or rebates. Set the contribution to zero on unfilled orders. Expected net P&L at quoted size `Q` is
 
 ```
-net_passive(Q) = E[F_H · g_H]
+net_passive(Q)  =  E[F_H · g_H]  =  E[F_H] · E[g_H]  +  Cov(F_H, g_H)
 ```
 
-The expectation keeps fill quantity and subsequent P&L together. A bid may fill more size on paths where price continues to fall. If additional quoted units never fill, expected profit plateaus. If they fill on average at a loss, expected profit falls. Passive capacity therefore depends on what the marginal fills earn, and the fill rate alone cannot determine an optimal size.
+The expectation keeps fill quantity and subsequent P&L together; the `Cov(F_H, g_H)` term isolates **adverse selection**. A bid may fill more size on paths where price continues to fall (making `Cov(F_H, g_H) < 0`). If additional quoted units never fill, expected profit plateaus. If they fill on average at a loss, expected profit falls. Passive capacity therefore depends on what the marginal fills earn, and the fill rate alone cannot determine an optimal size.
 
 ## 7. Status of each result
 
@@ -211,11 +224,11 @@ The expectation keeps fill quantity and subsequent P&L together. A bid may fill 
 |---|---|
 | total variation diverges as `Δt → 0` | proven for diffusions; holds broadly |
 | `P_Max(Δt, c)` computable by DP | exact, constructive |
-| `Δt* = 2πc²/(φ²σ²)` | derived under diffusive scaling and fixed `φ`; idealized |
+| `Δt* = 2πc²/(φ²σ²)` | derived under diffusive scaling, fixed `φ`, and forced per-bar turnover; idealized |
 | `Δt* ∝ 1/φ²` | follows from the above |
-| impact resolution-independence | derived from square-root law; law is empirical, not theoretical |
-| `Δt* ∝ Q/v` | derived; inherits the square-root assumption |
-| `Q* = 4a²/9b²` | derived; inherits the square-root assumption |
+| impact resolution-independence | derived from square-root law (`Q/(v·Δt) ≪ 1`); law is empirical, not theoretical |
+| `Δt* = (2πk²/φ²)(Q/v)` | derived; `σ` cancels; inherits the square-root assumption |
+| `Q* = 4a²/9b²` | derived at fixed `Δt`; under joint `(Q, Δt)`, bounded by `Δt*(Q) ≤ T` or `φ(Δt)` decay |
 
 ## 8. Open problems
 

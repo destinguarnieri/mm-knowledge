@@ -4,7 +4,7 @@ Status: draft
 
 Purpose: explain the mechanical contract that turns future market outcomes into supervised-learning targets without leaking those outcomes into model inputs. This is framework-independent; Jesse is one concrete reference implementation, not the concept itself.
 
-Related: [[research/trading/research_process_v2|Research Process V2]], [[concepts/strategy-optimization-jesse-and-mm|Strategy Optimization: Jesse Mechanics and Money Machine Design]], [[concepts/reinforcement-learning-trading-mechanics-ziad-francis-GPT|RL Trading Mechanics — Ziad Francis (GPT)]]
+Related: [[research/trading/research_process_v2|Research Process V2]], [[research/trading/rl/strategy-optimization-jesse-and-mm|Strategy Optimization: Jesse Mechanics and Money Machine Design]], [[research/trading/rl/reinforcement-learning-trading-mechanics-ziad-francis-GPT|RL Trading Mechanics — Ziad Francis (GPT)]]
 
 ## Core idea
 
@@ -160,12 +160,12 @@ This page synthesizes mechanics that were previously scattered across raw extern
 
 Raw sources:
 
-- [Problem definition: features and target variables](../../raw/research/book-extracts/hands-on-ai-trading/03-step-1-problem-definition.md)
-- [Model choice, fitting, and evaluation](../../raw/research/book-extracts/hands-on-ai-trading/05-step-3-model-choice-training-and-application.md)
-- [Time-safe forward-label alignment](../../raw/research/book-extracts/hands-on-ai-trading/06-applied-machine-learning.md)
-- [Corrective AI and conditional forward-outcome rows](../../raw/research/book-extracts/hands-on-ai-trading/08-ai-for-risk-management-and-optimization.md)
-- [Meta-labeling research framing](../../raw/research/book-extracts/hands-on-ai-trading/classification-07-09.md)
-- [Forecasts paired with subsequent risk-adjusted returns](../../raw/research/book-extracts/advanced-futures-trading/chapters/12-adjusted-trend.md)
+- [Problem definition: features and target variables](../../../../raw/research/book-extracts/hands-on-ai-trading/03-step-1-problem-definition.md)
+- [Model choice, fitting, and evaluation](../../../../raw/research/book-extracts/hands-on-ai-trading/05-step-3-model-choice-training-and-application.md)
+- [Time-safe forward-label alignment](../../../../raw/research/book-extracts/hands-on-ai-trading/06-applied-machine-learning.md)
+- [Corrective AI and conditional forward-outcome rows](../../../../raw/research/book-extracts/hands-on-ai-trading/08-ai-for-risk-management-and-optimization.md)
+- [Meta-labeling research framing](../../../../raw/research/book-extracts/hands-on-ai-trading/classification-07-09.md)
+- [Forecasts paired with subsequent risk-adjusted returns](../../../../raw/research/book-extracts/advanced-futures-trading/chapters/12-adjusted-trend.md)
 
 External implementation references:
 

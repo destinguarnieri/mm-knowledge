@@ -1,0 +1,257 @@
+[
+  {
+    "file": "BTCUSDT-30m-2022-09.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2022-09.zip",
+    "sha256": "7cbec8cd55d95696854ddcc5936dfc64f25fed16d98bf1b547adb7c43517f70a"
+  },
+  {
+    "file": "BTCUSDT-30m-2022-10.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2022-10.zip",
+    "sha256": "41065885486536160cb29162cc3e73eda51eaad47d502bbb25dcddd6317dcce3"
+  },
+  {
+    "file": "BTCUSDT-30m-2022-11.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2022-11.zip",
+    "sha256": "9bc908fab2a5fd498aae7b5abb2f3ccfef30c63e17ba3bf3733f6cf24efb02bd"
+  },
+  {
+    "file": "BTCUSDT-30m-2022-12.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2022-12.zip",
+    "sha256": "0c9f27108cfdaef1da6f176da2a644405f5073b5cc87082194db7266fd57f17d"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-01.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-01.zip",
+    "sha256": "e65ca1d3ac4f0520446466fc7783d4d116ca82bf19e8249f898dd67bdcdff6cb"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-02.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-02.zip",
+    "sha256": "c10d4dfc44cb83acceac99b189942e269582c634433d54fa95c5e79597daf05a"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-03.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-03.zip",
+    "sha256": "bc642237bcb571ff7ecd44ca1e2f42e3cd31527c45774984e0a3c8cb2b97a127"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-04.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-04.zip",
+    "sha256": "a622cb620d81c5ed6b3e9ba120efee409ddf6cf3c0adde2593fc59bc851661dc"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-05.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-05.zip",
+    "sha256": "53c6c49cd68c426f26f65b8ee0929d711a2afd617e7913ab9d558a4759de519e"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-06.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-06.zip",
+    "sha256": "0366c7f239414039394b6a9b06f2ec4f71525023fa4f1fdba91fdf0b5e813adc"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-07.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-07.zip",
+    "sha256": "4a55b53e430bf3b91880cb4ef25ac137428042f4537583d6c75b6ef441a2ded4"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-08.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-08.zip",
+    "sha256": "4db769884b65b936e7f05572d5de06986d611cbdd70b8bbe1a1019ddc34be5d6"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-09.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-09.zip",
+    "sha256": "a0406375c87915fe23453fb1f3381b43b4fab8208e0e7aa9445534ef1587ac07"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-10.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-10.zip",
+    "sha256": "9dd93c6ca4c03425bb23a2e5a8df98ae05ca2854a3a3ae2502da19f17be29835"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-11.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-11.zip",
+    "sha256": "053b076b89305eac7f23a8647ab054801c6b874ab601e005409c4bb467233cab"
+  },
+  {
+    "file": "BTCUSDT-30m-2023-12.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2023-12.zip",
+    "sha256": "11531a9a1dcc14ee9fa82347c44134a2d4b2f18b94e36773086b920d6f10a1d8"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-01.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-01.zip",
+    "sha256": "cb71cae550994ad149ca2140b2de1b135f6e81d3d7f2e91e36655cf5baa3b7d6"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-02.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-02.zip",
+    "sha256": "149cf3d55e27440a65f67d9019ce90925d567b998353d68aeb8b635f06ce8148"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-03.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-03.zip",
+    "sha256": "a69c66353be21692e7b50cf00efc7db45f74f56bb66d62f7b0effa7537b323f4"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-04.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-04.zip",
+    "sha256": "3dafc0107b60fd360cca8d3efa7fe2a3832a4735969e4fcbda43a4bdcb507aef"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-05.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-05.zip",
+    "sha256": "1add208b72701272693b53aab29b3ce93c3d963ca3f05aa7229b9e8873616d51"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-06.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-06.zip",
+    "sha256": "ea0a9b525fc4faa0577631bde5d360422b59cf63ea5c57cda57ecac415ad98c7"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-07.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-07.zip",
+    "sha256": "a9418dfeac42fceb65b5e65527db1c29a926d5e5243a8936b5afd1a456e0978f"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-08.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-08.zip",
+    "sha256": "380e223b7fe349aafca11a6ba484ae89e3e734aff3274e9670d06fc7c4e1a283"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-09.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-09.zip",
+    "sha256": "d32fc8d93582cc43b43d0e614aa7da71b2ad644bb728bb1dfc4d27030d51dc8d"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-10.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-10.zip",
+    "sha256": "3608eab4e79efd8f3c17afc32d9ef5945205bcdc7a03eaf696eab3b6407e9df6"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-11.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-11.zip",
+    "sha256": "cc82f49b42125a262cbe4918819c5f6a2dbd85c5e4f8e080c749fee0b24dc84c"
+  },
+  {
+    "file": "BTCUSDT-30m-2024-12.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2024-12.zip",
+    "sha256": "d3b1b04c8e2ed07c572c62278e358dbdc334a8e2737510170fc6c6b5148e8d34"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-01.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-01.zip",
+    "sha256": "f482ce331068bab7d83b284e2e549e8363720a7786a60c96dcc5745eb69c224f"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-02.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-02.zip",
+    "sha256": "69af061e008eb48a57c0792ad32153eb7f4b672e2283a65b3f729f81cc37e3c0"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-03.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-03.zip",
+    "sha256": "65c6fc7c536e837c077ea33a56075ac0e6bf5f342bd9e279b8cca06b93d0c621"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-04.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-04.zip",
+    "sha256": "441be21a7760553ec6a36c65d3dde7fae2a85100f752d957f2e54ad4e7f1c329"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-05.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-05.zip",
+    "sha256": "3c274219cfd39509786eecb50c588c49420e45325b11337399a979eae9b21422"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-06.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-06.zip",
+    "sha256": "4381be43ed116d3cd1fc0cd5e93535b7e869b4441ac84d2a841f2c1e71f5995a"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-07.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-07.zip",
+    "sha256": "ad61f54f8dbca3a857778885c5f239d53229cbab004d7cf9e3206df56e8c9235"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-08.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-08.zip",
+    "sha256": "e7b0c08afafb2039c228840775abda3aa80d99a693e2d319a1b8cc1b0a018e7a"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-09.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-09.zip",
+    "sha256": "e7eeb19106cff09d9835b7eef5a781a75822d379739238d5feaec2ac18b1ab43"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-10.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-10.zip",
+    "sha256": "8f1f43245e9c52964ffe24064951525c26219a874f120dd7043a5c53c4fb3563"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-11.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-11.zip",
+    "sha256": "7a57a71f030ec5cd101a1bf88c50271265dcd7801a01253486dcc146b99575aa"
+  },
+  {
+    "file": "BTCUSDT-30m-2025-12.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2025-12.zip",
+    "sha256": "b69ef963cbe8402dd5e313132d44ab82800ec9edee7208159bc9dc27b1dd4d23"
+  },
+  {
+    "file": "BTCUSDT-30m-2026-01.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2026-01.zip",
+    "sha256": "e4492fbd88dec96d13ab89b76ef05bf08f5697d95e5396a8bf59342ce4effa0a"
+  },
+  {
+    "file": "BTCUSDT-30m-2026-02.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2026-02.zip",
+    "sha256": "962ad02cd2e0c0058af2b287e9e193429547a6e2189140e3688b77874b130025"
+  },
+  {
+    "file": "BTCUSDT-30m-2026-03.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2026-03.zip",
+    "sha256": "b43c89a48cefca583531ebc0cacc7a09caec52c29982ce1ef21f2bebee7ddc1a"
+  },
+  {
+    "file": "BTCUSDT-30m-2026-04.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2026-04.zip",
+    "sha256": "352904c674ac7f730166e0d72c824e511164245eaabe703ee0c8a54a539ce491"
+  },
+  {
+    "file": "BTCUSDT-30m-2026-05.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2026-05.zip",
+    "sha256": "f6e54b434678f658e401402f428c080016a3a0e6833b29b013af06f6e0909434"
+  },
+  {
+    "file": "BTCUSDT-30m-2026-06.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2026-06.zip",
+    "sha256": "333ef42322b9eb91797addfeb81b37abfb1b22911f72762660fe3942f7a570d6"
+  },
+  {
+    "file": "BTCUSDT-30m-2026-07.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2026-07.zip",
+    "sha256": "d07ca814a336037494af09317bf7d0d1913af00945c3cedff103d41338d7eab5"
+  },
+  {
+    "file": "BTCUSDT-30m-2026-08.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2026-08.zip",
+    "sha256": "10807fab984cedb4637f0111c3d0edcfb404f1417536c13d90f3acb7b945dcce"
+  },
+  {
+    "file": "BTCUSDT-30m-2026-09.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2026-09.zip",
+    "sha256": "ad0ede96c4a0a089109ce97d632a67cdafc126daae221a223b7e53c7f14fb61e"
+  },
+  {
+    "file": "BTCUSDT-30m-2026-10.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2026-10.zip",
+    "sha256": "c01e634369085690b91357aec8d47b27f125ff1aee445646a08a3bfc1c55e14d"
+  },
+  {
+    "file": "BTCUSDT-30m-2026-11.zip",
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/30m/BTCUSDT-30m-2026-11.zip",
+    "sha256": "4d21e918638ff54fdef7936cdac5393715f5f75092631016f492850f68417bd7"
+  }
+]

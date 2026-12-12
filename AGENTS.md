@@ -6,7 +6,7 @@ Money Machine Labs' durable project knowledge: an Obsidian-compatible markdown w
 
 Start from Destin's current request. `wiki/index.md` is an optional directory, not required reading. Do not load the index, goals, checkpoint, and changelog as a startup bundle.
 
-- Planning or prioritization: read `wiki/goals.md` for desired outcomes and completion criteria.
+
 - Resuming work: read the relevant section of `wiki/sessions/current-checkpoint.md` and its linked project page.
 - Architecture, behavior, or procedures: search QMD for the specific question, then read the matching source pages. Follow links only when needed to resolve the question.
 - Past decisions or verification: search `wiki/sessions/session-change-log.md`; do not read the full log by default.
@@ -14,7 +14,7 @@ Start from Destin's current request. `wiki/index.md` is an optional directory, n
 
 ## Goals, state, and history
 
-- `wiki/goals.md` records forward-looking outcomes selected by Destin, their priority, and what counts as done. Keep it short; link to project detail and Linear rather than copying a backlog.
+
 - `wiki/sessions/current-checkpoint.md` records where relevant work stands, verification, blockers, and the next pickup action. Replace superseded state for the same topic instead of stacking progress reports.
 - `wiki/sessions/session-change-log.md` records material changes and decisions over time.
 - Domain pages hold reusable knowledge; `wiki/projects/` holds bounded project plans. Linear remains the execution/backlog system.
@@ -23,14 +23,7 @@ Start from Destin's current request. `wiki/index.md` is an optional directory, n
 
 Money Machine's operating objective is positive net realized live P&L after costs over the active founder-set proof period. Preserve context when it helps that objective; documentation volume is not progress.
 
-## Historical boundary and safety
 
-Destin reset the research agenda on **2026-10-06**. No pre-reset program, hypothesis, experiment, review request, or ticket carries forward as an active commitment. This boundary supersedes historical agenda/process instructions elsewhere in this repo.
-
-- Do not auto-resume or repopulate work from old active/ready/in-progress/next-action labels, including Linear and session logs.
-- Retrieve older evidence only when relevant; preserve its limitations and verify current implementation claims. Historical reading and reconciliation are not prerequisites for new work.
-- Only Destin's explicit selection activates a research focus. Record the selected outcome in goals and relevant research/project context, with pickup state in the checkpoint, without reviving unrelated obligations.
-- Existing external tickets remain unchanged until explicitly addressed. Live/capital authorization, correctness, and evidence-integrity constraints remain in force; follow `mm_v04/AGENTS.md` for code and runtime work.
 
 ## Maintain only material changes
 

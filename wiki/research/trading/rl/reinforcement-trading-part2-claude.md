@@ -6,7 +6,7 @@ Purpose: extract the reusable mechanisms from a third-party reinforcement-learni
 
 Reviewer tag: `claude` (one of several parallel agent write-ups of the same source).
 
-Related: [[concepts/supervised-trading-labels|Supervised Trading Labels]] · [[research/trading/study-menu|Study Menu]] · [[research/trading/research_process_v2|Research Process V2]]
+Related: [[research/trading/rl/supervised-trading-labels|Supervised Trading Labels]] · [[research/trading/study-menu|Study Menu]] · [[research/trading/research_process_v2|Research Process V2]]
 
 ## Source
 
@@ -19,7 +19,7 @@ Related: [[concepts/supervised-trading-labels|Supervised Trading Labels]] · [[r
 
 A PPO agent trades gold through bracket orders. Unlike a supervised setup there is no label: the agent acts, the environment returns a scalar reward, and the policy updates toward more reward. The training data does not exist until the policy generates it by acting, which is why the reward function — not a label resolver — is the artifact that specifies what gets learned.
 
-Relation to [[concepts/supervised-trading-labels|Supervised Trading Labels]]: the reward function occupies the role the label resolver occupies there, and the leakage boundary relocates from the feature vector into the environment. The observation at bar `t` may expose only bar-`t` information; the reward paid at `t` may depend only on what has resolved by `t`. There is no `resolved_at` — episodes overlap continuously and credit assignment belongs to the algorithm, not the data schema.
+Relation to [[research/trading/rl/supervised-trading-labels|Supervised Trading Labels]]: the reward function occupies the role the label resolver occupies there, and the leakage boundary relocates from the feature vector into the environment. The observation at bar `t` may expose only bar-`t` information; the reward paid at `t` may depend only on what has resolved by `t`. There is no `resolved_at` — episodes overlap continuously and credit assignment belongs to the algorithm, not the data schema.
 
 ## Reward function
 
@@ -133,7 +133,7 @@ The folds are evidence that the **procedure** generalizes; they do not select th
 
 Ranked by what MM currently lacks.
 
-1. **Mechanical causality assertion.** MM states the point-in-time invariant in [[concepts/supervised-trading-labels|Supervised Trading Labels]] but has no executable test of it. `assert_feature_stability_when_future_appended` is the invariant in runnable form, applies to any feature pipeline, and is ~30 lines.
+1. **Mechanical causality assertion.** MM states the point-in-time invariant in [[research/trading/rl/supervised-trading-labels|Supervised Trading Labels]] but has no executable test of it. `assert_feature_stability_when_future_appended` is the invariant in runnable form, applies to any feature pipeline, and is ~30 lines.
 2. **Maximin checkpoint selection with a do-nothing guard.** MM has no documented model-selection rule anywhere. The pattern generalizes past RL: score on two slices, select on the weaker leg, and guard against the degenerate solution the scoring function invites.
 3. **Pre-registered deployment gate with quarantine on failure.** Breadth + floor + mean, thresholds fixed in config before the run, with artifact handling automated so a failed gate cannot quietly ship. This is the concrete form of the symmetric kill/upside framing in [[research/trading/research_process_v2|Research Process V2]].
 4. **Pessimistic intrabar tie-break.** Direct answer to the both-barriers-touched case in [[research/trading/study-menu|Study Menu]] Shape 1.

@@ -11,13 +11,11 @@ The fund is inteded to be a public vehicle that trades on an American Exchange.(
 # Composition Example
 50% US Indexes(QQQ,SPY,SMH)
 20% International Indexes
-
-10% Venture LP
-5% Bluechip Corporate Bonds(AAPL,GOOG,AMZN)
+10% Bonds and Cash Equivalents
+10% Venture LPs
 5% Infrastructure
-4% Real Estate
-3% Gold
-2% Metals
+3% Real Estate
+1% Gold
 1% BTC
 
 

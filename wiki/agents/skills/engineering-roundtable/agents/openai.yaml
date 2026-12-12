@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Roundtable"
+  short_description: "Coordinate peer design reviews and shared specifications"
+  default_prompt: "Use $engineering-roundtable to resume my assigned turn from the component folder and report the next handoff."

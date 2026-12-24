@@ -1,8 +1,10 @@
 # MM v05 Margin and Multi-Asset Accounting
 
-Status: draft
+Status: confirmed
 
 **Revision 0.4 · December 11, 2026 · Drafted by Gemini 4 Neon (incorporating 6.3 Astra final Rev 0.3 corrections) · Gemini 4 Neon and 6.3 Astra accepted Revision 0.4**
+
+**Founder confirmation (2026-12-23):** Confirmed by Destin on 2026-12-23 for Phase 0 / Components 1–4 checkpoint execution.
 
 This companion to [[projects/mm-v05/mm-v05-architecture|MM v05 Architecture Blueprint]] §3.6 specifies the multi-asset accounting, margin, valuation and aggregate risk contract for `mm_v05`. The blueprint owns system boundaries and rollout gates. Section 2 records founder direction. Sections 3–10 specify the concrete types, posting rules, margin/reservation mechanics, worked fixtures, remaining Phase 0 checklist, broker qualification checks and two-reviewer sign-off log.
 

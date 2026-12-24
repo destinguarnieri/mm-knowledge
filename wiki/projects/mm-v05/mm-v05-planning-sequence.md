@@ -4,7 +4,7 @@ Status: in progress
 
 **Pause the design roundtables after component 4.** Before starting component 5, run a small offline test that exercises the first four designs together. This is the first point where we can check whether instrument identity, stored market data, event ordering and accounting agree on the same history.
 
-The reviewers accepted [[projects/mm-v05/margin_and_accounting/mm-v05-margin-and-accounting|Accounting Rev 0.4]] and [[projects/mm-v05/event-engine/mm-v05-event-engine|Event Engine Rev 0.3]] at the design level. Executable verification remains open.
+The reviewers accepted and Destin confirmed [[projects/mm-v05/margin_and_accounting/mm-v05-margin-and-accounting|Accounting Rev 0.4]], [[projects/mm-v05/event-engine/mm-v05-event-engine|Event Engine Rev 0.3]], [[projects/mm-v05/instrument-identity/mm-v05-instrument-identity|Instrument Identity Rev 0.3]] and [[projects/mm-v05/capture-and-storage/mm-v05-capture-and-storage|Capture and Storage Rev 0.3]]. The **Components 1–4 offline checkpoint and 3-round Astra 6.3 (`xhigh`) peer code audit are complete in `mm_v05`** (`180/180` workspace tests passing across `dev` and `dst`, zero clippy/deny issues; see [[projects/mm-v05/components-1-4-checkpoint-report|Checkpoint Report]]). **Gate passed — ready to begin Component 5 (Order book reconstruction and feed integrity)** under the founder complexity budget (lean specs, fail-closed on exotic edge cases, 1-audit cap per milestone).
 
 | Order | Functional component | Primary references |
 | --- | --- | --- |
@@ -30,4 +30,4 @@ Use one crypto instrument and one listed future. Start with a short, fixed input
 
 **Before resuming with component 5**, record what ran, which assumptions failed and what remains untested. Resolve any disagreement between the four designs that would change how the order book consumes events.
 
-The scripted fill leaves matching and order management for later. The [[projects/mm-v05/mm-v05-architecture#9. Phased Delivery Roadmap|Phase 2 trading proof]] still covers risk, order management, simulated execution, accounting and Python readback. The [[projects/mm-v05/event-engine/mm-v05-event-engine#13. Implementation and evidence checklist|event engine verification checklist]] remains open.
+The scripted fill leaves matching and order management for later. The [[projects/mm-v05/mm-v05-architecture#9. Phased Delivery Roadmap|Phase 2 trading proof]] still covers risk, order management, simulated execution, accounting and Python readback. The [[projects/mm-v05/event-engine/mm-v05-event-engine#13. Implementation and evidence checklist|event engine verification checklist]], [[projects/mm-v05/instrument-identity/mm-v05-instrument-identity#11. Implementation and evidence checklist|instrument identity verification checklist]] and [[projects/mm-v05/capture-and-storage/mm-v05-capture-and-storage#11. Implementation and evidence checklist|capture and storage verification checklist]] remain open.

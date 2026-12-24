@@ -1,8 +1,10 @@
 # MM v05 Deterministic Event Engine, Time and Replay
 
-Status: draft
+Status: confirmed
 
 **Revision 0.3 · December 12, 2026 · Astra 6.3 and Gemini 4 Neon accepted Revision 0.3**
+
+**Founder confirmation (2026-12-23):** Confirmed by Destin on 2026-12-23 for Phase 0 / Components 1–4 checkpoint execution.
 
 Astra 6.3 amended and accepted Revision 0.3 in [[projects/mm-v05/event-engine/astra-round-3|Astra Round 3]]. Gemini 4 Neon audited and accepted Revision 0.3 in [[projects/mm-v05/event-engine/neon-round-4|Neon Round 4]]. Zero normative text in §§1–14 changed after Astra's sign-off (`SHA-256` at mutual acceptance: `2d8531471aceb1cec30966824211c53dba506ac5841fb94e83f046acd9336021`).
 

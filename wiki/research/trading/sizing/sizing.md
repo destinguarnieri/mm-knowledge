@@ -1,7 +1,15 @@
 # Sizing, capital feedback, and explicit position management
 
 Status: in progress
-Updated: 2026-11-12
+Updated: 2026-12-27 UTC
+
+## Backtest sizing update — 2026-12-27 UTC
+
+Both modes now use `MAX = 2 × BASE` in instrument units. Allocation keeps the leveraged allocation maximum and sets BASE to half that amount. Volatility targeting still derives BASE from normal risk. Signal mapping and hard limits use MAX. A 10% rebalance buffer spans 5% of MAX on each side of the target. Target-relative deadbands are unchanged.
+
+Both Opposite Bid backtests size fixed and pyramid adds from BASE. Profit-taking fractions still use remaining inventory. With unchanged settings, scheduled adds in both modes and allocation buffer widths are half their prior sizes. Saved runs remain historical. To match an old 10% of MAX fixed clip, use 20% of BASE. No automatic conversion was applied. Range Ratio and cycle-based clip adaptation remain research ideas.
+
+The original November design follows for historical context.
 
 Working synthesis of Destin’s positioning discussion. This records observations and a framework for further design, with a V1 baseline pinned on 2026-11-12 and V2 still under discussion. It is not authorization to change the trading runtime. Kept at the explicitly requested concept-note path.
 

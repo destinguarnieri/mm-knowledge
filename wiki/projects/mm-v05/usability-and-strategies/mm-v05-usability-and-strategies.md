@@ -7,12 +7,12 @@ Status: confirmed
 | Field | Current value |
 | --- | --- |
 | Revision | `0.2` |
-| Phase | Confirmed (Revision `0.2`); Phase U1 complete & audited; ready for Phase U2 |
+| Phase | Confirmed (Revision `0.2`); Phase U1 + Phase U2 complete, audited & verified |
 | Equal peers | Astra 6.3 (`xhigh`) and Gemini Neon (`XHigh`) |
-| Last completed action | Phase U1 (Wave 1 + Wave 2 + Neon `XHigh` audit + Astra surgical fix) independently verified (`460/460` Rust dev/dst, `5/5` `mm-ingest`, `35/35` `mm-py`, `154/154` Python) |
-| Open decisions | None for U1/U2 design (`P-01`–`P-04` confirmed by founder). Phase U2 (`U2-A` funded S1 `F8`, `U2-B` two-venue S3 `F9`), U1-c real-data calibration, and Component 10 remain next. |
-| Next participant | **Founder (Destin)** / **Astra 6.3 (`high`)** |
-| Next action | Commit Phase U1 checkpoint and begin Phase U2 (`U2-A` funded shared-collateral S1 + `U2-B` two-venue S3) when authorized. |
+| Last completed action | Phase U2 (`U2-A` `F8` + `U2-B` `F9`/composite `v5` `F10` + Neon `XHigh` audit + Astra surgical fix) independently verified (`476/476` Rust dev/dst, `5/5` `mm-ingest`, `48/48` `mm-py`, `179/179` Python) |
+| Open decisions | None for U1/U2 design (`P-01`–`P-04` confirmed by founder). Entitled real-data qualification (`U1-c`) and Component 10 live connectors/runtime remain next. |
+| Next participant | **Founder (Destin)** |
+| Next action | Commit Phase U2 checkpoint, then run hands-on real-data provider tests (`U1-c`) and/or kick off Component 10 (`mm-capture`, `mm-venues`, `mm-live`). |
 
 ## 1. Objectives, boundaries and dependencies
 
